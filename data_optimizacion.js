@@ -1,5 +1,5 @@
 window.OPTIMIZACION_DATA = {
- "actualizado": "01/12/2026 09:22",
+ "actualizado": "01/12/2026 10:19",
  "periodo": "2026-11-24 a 2026-11-30 (7 días) + fatiga mes en curso (2026-12-01 a 2026-12-01)",
  "items": [
   {
@@ -11,9 +11,9 @@ window.OPTIMIZACION_DATA = {
    "campaign_id": "120246377733880730",
    "adset_id": "120252756778410730",
    "ad_id": "120252770755630730",
-   "gasto_7d": 2351.27,
+   "gasto_7d": 2352.01,
    "resultados_7d": 92,
-   "costo_resultado": 25.56,
+   "costo_resultado": 25.57,
    "tipo_resultado": "lead",
    "frecuencia": 1.24,
    "pct_nuevos": null,
@@ -33,9 +33,9 @@ window.OPTIMIZACION_DATA = {
    "campaign_id": "120246377733880730",
    "adset_id": "120252756778410730",
    "ad_id": "120252770721200730",
-   "gasto_7d": 1902.34,
+   "gasto_7d": 1902.93,
    "resultados_7d": 74,
-   "costo_resultado": 25.71,
+   "costo_resultado": 25.72,
    "tipo_resultado": "lead",
    "frecuencia": 1.36,
    "pct_nuevos": null,
@@ -99,9 +99,9 @@ window.OPTIMIZACION_DATA = {
    "campaign_id": "120243818119160209",
    "adset_id": "120243818119170209",
    "ad_id": "120251509459660209",
-   "gasto_7d": 587.13,
+   "gasto_7d": 587.43,
    "resultados_7d": 4,
-   "costo_resultado": 146.78,
+   "costo_resultado": 146.86,
    "tipo_resultado": "lead",
    "frecuencia": 1.53,
    "pct_nuevos": null,
@@ -177,6 +177,28 @@ window.OPTIMIZACION_DATA = {
    "nivel_accion": "CAMPAÑA (CBO, reasigna si solo pausas 1 anuncio)",
    "formato_actual": "OTRO",
    "formato_sugerido": null
+  },
+  {
+   "clinica": "Lindavista",
+   "grupo": "franquicia",
+   "campana": "",
+   "adset": "Publicación: \"🎉 ¡Ya llegamos a Lindavista! ¿Llevas tiempo con...\"",
+   "anuncio": "Publicación: \"🎉 ¡Ya llegamos a Lindavista! ¿Llevas tiempo con...\"",
+   "campaign_id": "",
+   "adset_id": "",
+   "ad_id": "",
+   "gasto_7d": 702,
+   "resultados_7d": 15,
+   "costo_resultado": 47,
+   "tipo_resultado": "lead",
+   "frecuencia": 1.09,
+   "pct_nuevos": null,
+   "diagnostico": "RINDE BIEN",
+   "accion_sugerida": "ESCALAR — subir presupuesto",
+   "detalle": "Frecuencia baja (1.09x) + costo/resultado mejor que su cuenta + volumen decente.",
+   "nivel_accion": "AD SET",
+   "formato_actual": "OTRO",
+   "formato_sugerido": null
   }
  ],
  "resumen": {
@@ -184,7 +206,7 @@ window.OPTIMIZACION_DATA = {
   "n_cambiar_publico": 0,
   "n_contenido_nuevo": 0,
   "n_vigilar": 0,
-  "n_escalar": 0,
+  "n_escalar": 1,
   "gasto_liberable_estimado_dia": 0
  }
 };
