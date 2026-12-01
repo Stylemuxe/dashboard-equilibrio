@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1796145598"></script>
-<script src="data_meta_2026-06.js?v=1796145598"></script>
-<script src="data_meta_2026-07.js?v=1796145598"></script>
-<script src="data_meta_2026-08.js?v=1796145598"></script>
-<script src="data_meta_2026-09.js?v=1796145598"></script>
-<script src="data_meta_2026-10.js?v=1796145598"></script>
-<script src="data_meta_2026-11.js?v=1796145598"></script>
-<script src="data_meta_2026-12.js?v=1796145598"></script>
-<script src="data_months.js?v=1796145598"></script>
+<script src="data_meta_2026-05.js?v=1796148400"></script>
+<script src="data_meta_2026-06.js?v=1796148400"></script>
+<script src="data_meta_2026-07.js?v=1796148400"></script>
+<script src="data_meta_2026-08.js?v=1796148400"></script>
+<script src="data_meta_2026-09.js?v=1796148400"></script>
+<script src="data_meta_2026-10.js?v=1796148400"></script>
+<script src="data_meta_2026-11.js?v=1796148400"></script>
+<script src="data_meta_2026-12.js?v=1796148400"></script>
+<script src="data_months.js?v=1796148400"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -1626,10 +1626,16 @@ function renderKPIs() {
     }
   })();
 
-  // Desglose gasto por sede y por franquicia (incluye Orgánico como fila más de Sedes)
-  const sConOrganico = Object.assign({}, s, organico.gasto > 0
-    ? { 'Promociones (Orgánico)': { gasto_mes: organico.gasto, leads_mes: organico.leads } }
-    : {});
+  // Desglose gasto por sede y por franquicia (incluye Orgánico como filas más de Sedes).
+  // 1-dic-2026: una fila por campaña de Pauta Orgánica (1.0, 2.0…) en vez de un solo
+  // renglón "Promociones (Orgánico)", para que la 2.0 se vea por su nombre (pedido del
+  // usuario: "promociones orgánico 2.0 no está en el dashboard"). El total no cambia.
+  const sConOrganico = Object.assign({}, s);
+  Object.keys(DATA.promociones_organico || {}).sort().forEach(function(nombre) {
+    const v = DATA.promociones_organico[nombre] || {};
+    if ((v.gasto || 0) > 0 || (v.leads || 0) > 0)
+      sConOrganico['Promociones · ' + nombre] = { gasto_mes: v.gasto || 0, leads_mes: v.leads || 0 };
+  });
   renderGastoDesglose('gastoSedesDetalle', sConOrganico, 'cyan');
   renderGastoDesglose('gastoFranqDetalle', f, 'purple');
 }
