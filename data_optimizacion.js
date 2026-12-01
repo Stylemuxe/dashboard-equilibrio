@@ -1,5 +1,5 @@
 window.OPTIMIZACION_DATA = {
- "actualizado": "01/12/2026 12:29",
+ "actualizado": "01/12/2026 13:24",
  "periodo": "2026-11-24 a 2026-11-30 (7 días) + fatiga mes en curso (2026-12-01 a 2026-12-01)",
  "items": [
   {
@@ -33,7 +33,7 @@ window.OPTIMIZACION_DATA = {
    "campaign_id": "120246377733880730",
    "adset_id": "120252756778410730",
    "ad_id": "120252770721200730",
-   "gasto_7d": 1903.95,
+   "gasto_7d": 1904.18,
    "resultados_7d": 74,
    "costo_resultado": 25.73,
    "tipo_resultado": "lead",
@@ -129,7 +129,7 @@ window.OPTIMIZACION_DATA = {
    "pct_nuevos": null,
    "diagnostico": "CPL/CPR ALTO (targeting o creativo débil, no es fatiga)",
    "accion_sugerida": "APAGAR o BAJAR PRESUPUESTO",
-   "detalle": "Costo por resultado 2.6x el promedio de Tepeyac ($221) en los últimos 7 días, con frecuencia baja (1.5x) — no es fatiga, el problema es targeting/creativo desde el inicio.",
+   "detalle": "Costo por resultado 5.0x el promedio de Tepeyac ($112) en los últimos 7 días, con frecuencia baja (1.5x) — no es fatiga, el problema es targeting/creativo desde el inicio.",
    "nivel_accion": "CAMPAÑA (CBO, reasigna si solo pausas 1 anuncio)",
    "formato_actual": "OTRO",
    "formato_sugerido": null
@@ -187,15 +187,15 @@ window.OPTIMIZACION_DATA = {
    "campaign_id": "",
    "adset_id": "",
    "ad_id": "",
-   "gasto_7d": 877,
+   "gasto_7d": 927,
    "resultados_7d": 18,
-   "costo_resultado": 49,
+   "costo_resultado": 52,
    "tipo_resultado": "lead",
-   "frecuencia": 1.11,
+   "frecuencia": 1.1,
    "pct_nuevos": null,
    "diagnostico": "RINDE BIEN",
    "accion_sugerida": "ESCALAR — subir presupuesto",
-   "detalle": "Frecuencia baja (1.11x) + costo/resultado mejor que su cuenta + volumen decente.",
+   "detalle": "Frecuencia baja (1.1x) + costo/resultado mejor que su cuenta + volumen decente.",
    "nivel_accion": "AD SET",
    "formato_actual": "OTRO",
    "formato_sugerido": null
