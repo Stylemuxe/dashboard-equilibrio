@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "01/12/2026 10:17",
+ "actualizado": "01/12/2026 11:20",
  "periodo": "2026-12-01 a 2026-12-01",
  "diagnostico": [],
  "exitosos": [
@@ -7,9 +7,9 @@ window.FATIGA_DATA = {
    "cuenta": "Lindavista",
    "ad": "Publicación: \"🎉 ¡Ya llegamos a Lindavista! ¿Llevas tiempo con...\"",
    "adset": "Publicación: \"🎉 ¡Ya llegamos a Lindavista! ¿Llevas tiempo con...\"",
-   "freq": 1.09,
-   "gasto": 702,
-   "leads": 15,
+   "freq": 1.12,
+   "gasto": 793,
+   "leads": 17,
    "cpl": 47
   }
  ],
