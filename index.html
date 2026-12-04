@@ -501,78 +501,87 @@ th{color:var(--petroleo)}
 .nav-item.gero-nav.active{background:#f2c342;color:#1E1E1E}
 </style>
 <style id="tema-liquid-glass">
-/* ══ Rediseño «liquid glass» (4-dic-2026): vidrio esmerilado sobre fondo profundo, al estilo de
-   Pinea Tree Farm OS (@felvrabr), solo con la paleta del manual ETH. Para volver al diseño
-   anterior basta con borrar este bloque <style id="tema-liquid-glass">. ══ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+/* ══ Rediseño estilo «Pinea · Tree Farm OS» (@felvrabr), 4-dic-2026, a pedido del usuario (sin paleta de marca):
+   foto aérea de bosque nevado, vidrio gris azulado, texto blanco y acentos azul hielo.
+   Foto: Unsplash (licencia libre), photo-1515274533087-a86b9e915d98.
+   Para volver al diseño anterior basta con borrar este bloque <style id="tema-liquid-glass">. ══ */
 :root{
-  --bg:#152B45; --bg2:rgba(244,237,227,.06); --bg3:rgba(244,237,227,.10);
-  --card:rgba(244,237,227,.07); --card2:rgba(244,237,227,.11);
-  --border:rgba(244,237,227,.13); --border2:rgba(244,237,227,.24);
-  --text:#F4EDE3; --text2:#DADADA; --text3:rgba(218,218,218,.62);
-  --coral:#A7BA8D; --cyan:#A7BA8D; --orange:#A7BA8D;
-  --violet:#9DBFC7; --purple:#9DBFC7; --teal:#9DBFC7;
-  --green:#A7BA8D; --gold:#D9B565; --yellow:#D9B565; --pink:#E0927E;
-  --success-light:rgba(167,186,141,.14); --warning-light:rgba(244,237,227,.06);
-  --danger-light:rgba(224,146,126,.16); --info-light:rgba(157,191,199,.16);
-  --primary-50:rgba(63,122,137,.14); --primary-100:rgba(63,122,137,.20);
-  --radius:22px; --radius-sm:14px;
-  --shadow:0 18px 40px -20px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.09);
-  --glass:linear-gradient(150deg,rgba(244,237,227,.11),rgba(244,237,227,.035));
+  --bg:#141C25; --bg2:rgba(255,255,255,.06); --bg3:rgba(255,255,255,.10);
+  --card:rgba(22,32,44,.42); --card2:rgba(255,255,255,.08);
+  --border:rgba(255,255,255,.12); --border2:rgba(255,255,255,.22);
+  --text:#EEF3F7; --text2:#B4C0CC; --text3:#83919F;
+  --hielo:#8EC5FF; --hielo2:#C7E1FF;
+  --coral:#8EC5FF; --cyan:#8EC5FF; --orange:#8EC5FF; --violet:#C9D7E3; --purple:#C9D7E3; --teal:#C9D7E3;
+  --green:#8FD9B6; --gold:#F3C969; --yellow:#F3C969; --pink:#F4978E;
+  --marfil:#EEF3F7; --oliva:#EEF3F7; --petroleo:#8EC5FF; --profundo:#C9D7E3; --carbon:#0F1720;
+  --success-light:rgba(143,217,182,.14); --warning-light:rgba(255,255,255,.06);
+  --danger-light:rgba(244,151,142,.14); --info-light:rgba(142,197,255,.14);
+  --primary-50:rgba(142,197,255,.10); --primary-100:rgba(142,197,255,.16);
+  --radius:24px; --radius-sm:14px;
+  --shadow:0 22px 50px -24px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.10);
+  --glass:linear-gradient(155deg,rgba(40,54,70,.52),rgba(18,26,36,.38));
 }
-html,body{background:#152B45}
+*{font-family:'Inter',system-ui,-apple-system,sans-serif!important}
+html,body{background:#141C25}
 body{color:var(--text);background:
-  radial-gradient(1100px 650px at 88% -8%,rgba(63,122,137,.62),transparent 62%),
-  radial-gradient(900px 600px at -12% 108%,rgba(167,186,141,.20),transparent 60%),
-  radial-gradient(700px 500px at 45% 55%,rgba(31,58,95,.55),transparent 70%),
-  linear-gradient(165deg,#1F3A5F 0%,#152B45 48%,#1E1E1E 100%);background-attachment:fixed}
+  linear-gradient(180deg,rgba(12,18,26,.50) 0%,rgba(12,18,26,.72) 55%,rgba(10,15,22,.88) 100%),
+  url('https://images.unsplash.com/photo-1515274533087-a86b9e915d98?auto=format&fit=crop&w=2400&q=70') center/cover no-repeat;
+  background-attachment:fixed}
 /* Paneles de vidrio */
 .kpi-card,.card,.aud-card,.chart-card,.table-wrap,.pace-card,.aud-box,#login-card{
   background:var(--glass)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;
-  -webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);
+  -webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);
   box-shadow:var(--shadow)!important;color:var(--text)}
 .kpi-card:hover,.chart-card:hover,.aud-card:hover{border-color:var(--border2)!important;transform:translateY(-2px)}
-.kpi-card::after{opacity:.35}
-/* Números grandes y delgados, etiquetas en mayúsculas espaciadas */
-.kpi-val,.pace-stat .val,.top-ad-leads{font-weight:300!important;letter-spacing:-.035em!important;color:var(--marfil)!important}
-.kpi-val{font-size:clamp(28px,2.6vw,38px)!important;line-height:1.05}
+.kpi-card::after{display:none}
+/* Números grandes y delgados, etiquetas pequeñas en mayúsculas */
+.kpi-val,.pace-stat .val,.top-ad-leads{font-weight:300!important;letter-spacing:-.04em!important;color:#fff!important}
+.kpi-val{font-size:clamp(30px,2.7vw,40px)!important;line-height:1.05}
 .kpi-label,.chart-title,.sec-title,th,.pace-title{letter-spacing:.14em!important;text-transform:uppercase}
 .kpi-label,.kpi-sub,.header-title p,.topbar-title p,.header-date{color:var(--text3)!important}
-.kpi-label{font-size:10.5px!important;font-weight:600!important}
-.kpi-icon{display:inline-flex!important;align-items:center;justify-content:center;width:40px;height:40px;font-size:18px!important;
-  opacity:1!important;background:rgba(244,237,227,.10)!important;border:1px solid var(--border);border-radius:14px!important}
-.sec-title{color:var(--marfil)!important;font-size:12px!important;font-weight:700!important}
-.chart-title{color:var(--text2)!important;font-size:11px!important;font-weight:700!important}
-.header-title h1,.topbar-title h2{color:var(--marfil)!important;font-weight:300!important;letter-spacing:-.02em}
-/* Barra lateral y superior translúcidas */
-.sidebar{background:rgba(14,28,46,.55)!important;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
-  border-right:1px solid var(--border)}
-.topbar,.header{background:rgba(21,43,69,.45)!important;-webkit-backdrop-filter:blur(20px) saturate(150%);
-  backdrop-filter:blur(20px) saturate(150%);border-bottom:1px solid var(--border)}
-.nav-item{color:rgba(244,237,227,.72)}
+.kpi-label{font-size:10.5px!important;font-weight:600!important;color:var(--text2)!important}
+.kpi-icon{display:inline-flex!important;align-items:center;justify-content:center;width:38px;height:38px;font-size:17px!important;
+  opacity:1!important;background:rgba(255,255,255,.10)!important;border:1px solid var(--border);border-radius:50%!important}
+.sec-title{color:#fff!important;font-size:12px!important;font-weight:600!important}
+.chart-title{color:var(--text2)!important;font-size:11px!important;font-weight:600!important}
+.header-title h1,.topbar-title h2,.sidebar-brand h1{color:#fff!important;font-weight:500!important;letter-spacing:-.02em}
+/* Barra lateral y superior */
+.sidebar{background:rgba(14,21,30,.55)!important;-webkit-backdrop-filter:blur(28px) saturate(160%);
+  backdrop-filter:blur(28px) saturate(160%);border-right:1px solid var(--border)}
+.topbar,.header{background:rgba(14,21,30,.38)!important;-webkit-backdrop-filter:blur(24px) saturate(160%);
+  backdrop-filter:blur(24px) saturate(160%);border-bottom:1px solid var(--border)}
+.nav-list{padding:0 12px!important}
+.nav-item{color:rgba(238,243,247,.70);border-radius:14px!important}
+.nav-item:hover{background:rgba(255,255,255,.08)!important;color:#fff}
+.nav-item.active,.nav-item.gero-nav.active{background:rgba(255,255,255,.92)!important;color:#0F1720!important;box-shadow:0 6px 18px -8px rgba(0,0,0,.6)}
 /* Tablas */
-th{color:var(--oliva)!important;background:transparent!important;font-size:10.5px!important;font-weight:700!important;
+th{color:var(--text2)!important;background:transparent!important;font-size:10.5px!important;font-weight:600!important;
   border-bottom:1px solid var(--border2)!important}
-td{color:var(--text);border-bottom:1px solid rgba(244,237,227,.07)!important;background:transparent}
-tr:hover td{background:rgba(244,237,227,.05)!important}
-.sum-row td{background:rgba(167,186,141,.10)!important;color:var(--marfil)!important}
-/* Controles */
-select,input,textarea,.filter-select{background:rgba(244,237,227,.08)!important;color:var(--text)!important;
-  border:1px solid var(--border)!important;border-radius:12px!important}
-option{color:#1E1E1E;background:#F4EDE3}
-.tab-btn,.toggle-btn{border-radius:999px!important;border:1px solid var(--border)!important;background:rgba(244,237,227,.06)!important;color:var(--text2)!important}
-.tab-btn.active,.toggle-btn.active{background:var(--oliva)!important;color:var(--carbon)!important;border-color:var(--oliva)!important}
-.prog-wrap,.pace-track-wrap,.prog-bar{background:rgba(244,237,227,.10)!important;border-radius:999px}
+td{color:var(--text);border-bottom:1px solid rgba(255,255,255,.06)!important;background:transparent}
+tr:hover td{background:rgba(255,255,255,.05)!important}
+.sum-row td{background:rgba(142,197,255,.10)!important;color:#fff!important}
+/* Controles: píldoras de vidrio; lo seleccionado en blanco */
+select,input,textarea,.filter-select{background:rgba(255,255,255,.08)!important;color:var(--text)!important;
+  border:1px solid var(--border)!important;border-radius:999px!important}
+option{color:#0F1720;background:#EEF3F7}
+.tab-btn,.toggle-btn{border-radius:999px!important;border:1px solid var(--border)!important;background:rgba(255,255,255,.07)!important;
+  color:var(--text2)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tab-btn.active,.toggle-btn.active{background:rgba(255,255,255,.92)!important;color:#0F1720!important;border-color:transparent!important}
+.prog-wrap,.pace-track-wrap,.prog-bar{background:rgba(255,255,255,.10)!important;border-radius:999px}
+::selection{background:var(--hielo);color:#0F1720}
 /* Login */
-#login{background:radial-gradient(900px 600px at 80% 0%,rgba(63,122,137,.6),transparent 60%),linear-gradient(165deg,#1F3A5F,#1E1E1E)!important}
-#login-card h2{color:var(--marfil)!important;font-weight:300!important}
-#login-card button{background:var(--oliva)!important;color:var(--carbon)!important;border-radius:999px!important}
-::-webkit-scrollbar{width:9px;height:9px} ::-webkit-scrollbar-thumb{background:rgba(244,237,227,.18);border-radius:9px}
-/* Gerontología conserva su tema retro claro (submarca Autonomía con sentido) */
-#tab-gero,#geroCpaDetalle{--text:#1E1E1E;--text2:#4A5560;--text3:#7C868D;--card:#FFFDF8;--card2:#FBF5EA}
-#tab-gero .kpi-card,#tab-gero .card,#tab-gero .table-wrap,#tab-gero .chart-card{background:#FFFDF8!important;
-  -webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(87,149,160,.22)!important;color:#1E1E1E}
-#tab-gero .kpi-val{color:#5795a0!important;font-weight:700!important}
-#tab-gero td{color:#1E1E1E} #tab-gero th{color:#5795a0!important}
+#login{background:linear-gradient(180deg,rgba(12,18,26,.45),rgba(10,15,22,.85)),
+  url('https://images.unsplash.com/photo-1515274533087-a86b9e915d98?auto=format&fit=crop&w=2400&q=70') center/cover!important}
+#login-card h2{color:#fff!important;font-weight:400!important}
+#login-card button{background:rgba(255,255,255,.92)!important;color:#0F1720!important;border-radius:999px!important}
+::-webkit-scrollbar{width:9px;height:9px} ::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:9px}
+/* Gerontología: mismo vidrio, conserva su barra de colores y la tipografía de su submarca */
+#tab-gero{background:transparent!important;padding:0!important}
+#tab-gero .kpi-card{border-top:1px solid var(--border)!important}
+#tab-gero .sec-title,#tab-gero .kpi-val{font-family:'Fraunces',Georgia,serif!important}
+#tab-gero .kpi-val{color:#fff!important}
+#tab-gero th{color:var(--text2)!important}
 </style>
 </head>
 <body>
@@ -1331,7 +1340,15 @@ function init() {
     Chart.defaults.font.family = "'Montserrat', system-ui";
     Chart.defaults.font.weight = "400";
     Chart.defaults.color = "#DADADA";                       // 4-dic-2026: tema liquid glass (fondo oscuro)
-    Chart.defaults.borderColor = "rgba(244,237,227,0.10)";
+    Chart.defaults.borderColor = "rgba(255,255,255,0.08)";
+    Chart.defaults.color = "#B4C0CC"; Chart.defaults.font.family = "'Inter', system-ui";
+    // 4-dic-2026: tema Pinea — cambia los colores de marca de las gráficas por azul hielo / gris claro / menta
+    (function(){ var M = [[/63, ?122, ?137/g,"142,197,255"],[/#3F7A89/gi,"#8EC5FF"],[/31, ?58, ?95/g,"201,215,227"],[/#1F3A5F/gi,"#C9D7E3"],
+      [/167, ?186, ?141/g,"143,217,182"],[/#A7BA8D/gi,"#8FD9B6"],[/20, ?40, ?70/g,"201,215,227"]];
+      function f(c){ if (typeof c === "string") { M.forEach(function(m){ c = c.replace(m[0], m[1]); }); } return c; }
+      Chart.register({ id: "temaPinea", beforeUpdate: function(ch){ (ch.data.datasets || []).forEach(function(ds){
+        ["backgroundColor","borderColor","pointBackgroundColor","pointBorderColor"].forEach(function(k){
+          if (Array.isArray(ds[k])) ds[k] = ds[k].map(f); else ds[k] = f(ds[k]); }); }); } }); })();
     Chart.defaults.animation = { duration: 1200, easing: 'easeOutQuart' };
   }
   renderCcStaleBanner();
