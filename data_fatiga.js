@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "04/12/2026 02:20",
+ "actualizado": "04/12/2026 03:19",
  "periodo": "2026-12-01 a 2026-12-04",
  "diagnostico": [],
  "exitosos": [
@@ -7,8 +7,8 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
-   "freq": 1.13,
-   "gasto": 586,
+   "freq": 1.14,
+   "gasto": 587,
    "leads": 121,
    "cpl": 5
   },
@@ -17,7 +17,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.13,
-   "gasto": 628,
+   "gasto": 629,
    "leads": 44,
    "cpl": 14
   },
@@ -26,7 +26,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.21,
-   "gasto": 3879,
+   "gasto": 3882,
    "leads": 166,
    "cpl": 23
   },
@@ -34,8 +34,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1 - Copia",
    "adset": "PROMOCIONES EDOMEX - Copia",
-   "freq": 1.34,
-   "gasto": 2789,
+   "freq": 1.33,
+   "gasto": 2795,
    "leads": 122,
    "cpl": 23
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.11,
-   "gasto": 699,
+   "gasto": 701,
    "leads": 24,
    "cpl": 29
   },
@@ -70,9 +70,18 @@ window.FATIGA_DATA = {
    "cuenta": "Tepeyac",
    "ad": "EST - HOMBRO JUN · WA",
    "adset": "Hombro",
-   "freq": 1.18,
-   "gasto": 1590,
-   "leads": 47,
+   "freq": 1.19,
+   "gasto": 1605,
+   "leads": 48,
+   "cpl": 33
+  },
+  {
+   "cuenta": "Pachuca",
+   "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
+   "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
+   "freq": 1.28,
+   "gasto": 1506,
+   "leads": 44,
    "cpl": 34
   },
   {
@@ -89,17 +98,8 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO PADECIMIENTO - OCT",
    "adset": "Neuropatia",
    "freq": 1.26,
-   "gasto": 1925,
+   "gasto": 1929,
    "leads": 55,
-   "cpl": 35
-  },
-  {
-   "cuenta": "Pachuca",
-   "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
-   "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
-   "freq": 1.28,
-   "gasto": 1504,
-   "leads": 43,
    "cpl": 35
   },
   {
@@ -107,7 +107,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.26,
-   "gasto": 1292,
+   "gasto": 1293,
    "leads": 36,
    "cpl": 36
   },
@@ -116,7 +116,7 @@ window.FATIGA_DATA = {
    "ad": "EST - RODILLA - OCT - 6 OCT",
    "adset": "RODILLA",
    "freq": 1.38,
-   "gasto": 3901,
+   "gasto": 3903,
    "leads": 101,
    "cpl": 39
   },
@@ -125,7 +125,7 @@ window.FATIGA_DATA = {
    "ad": "VID - RODILLA PADECIMIENTO - OCT",
    "adset": "Rodilla",
    "freq": 1.2,
-   "gasto": 1324,
+   "gasto": 1326,
    "leads": 34,
    "cpl": 39
   },
@@ -134,7 +134,7 @@ window.FATIGA_DATA = {
    "ad": "NEZA V1 ORIGINAL - 10 NOV",
    "adset": "NEZA ZONA 25-65+",
    "freq": 1.23,
-   "gasto": 3974,
+   "gasto": 3980,
    "leads": 102,
    "cpl": 39
   },
@@ -143,7 +143,7 @@ window.FATIGA_DATA = {
    "ad": "CLAVERÍA V5 CAMA 3D VOZ RENATA - 27 NOV",
    "adset": "NUEVOS 26 NOV · 7 KM 25-65+",
    "freq": 1.32,
-   "gasto": 1175,
+   "gasto": 1177,
    "leads": 30,
    "cpl": 39
   },
@@ -170,7 +170,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO",
    "freq": 1.14,
-   "gasto": 2024,
+   "gasto": 2027,
    "leads": 48,
    "cpl": 42
   },
@@ -178,7 +178,7 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID_ NEUROPATIA REMARKETING _ OCT - 19 OCT",
    "adset": "Tropicalizados",
-   "freq": 1.23,
+   "freq": 1.24,
    "gasto": 760,
    "leads": 18,
    "cpl": 42
@@ -188,7 +188,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "adset": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "freq": 1.17,
-   "gasto": 1455,
+   "gasto": 1456,
    "leads": 35,
    "cpl": 42
   },
@@ -196,8 +196,8 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautitlan",
    "ad": "VID_ RODILLA PADECIMIENTO _ OCT - 16 OCT",
    "adset": "Directo",
-   "freq": 1.23,
-   "gasto": 1787,
+   "freq": 1.24,
+   "gasto": 1788,
    "leads": 43,
    "cpl": 42
   },
@@ -214,8 +214,8 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
-   "freq": 1.36,
-   "gasto": 749,
+   "freq": 1.37,
+   "gasto": 750,
    "leads": 17,
    "cpl": 44
   },
@@ -224,7 +224,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO CHECK",
    "freq": 1.14,
-   "gasto": 3100,
+   "gasto": 3103,
    "leads": 67,
    "cpl": 46
   }
