@@ -507,7 +507,24 @@ th{color:var(--petroleo)}
   var t = m === 12 || m <= 2 ? 'invierno' : m <= 5 ? 'primavera' : m <= 8 ? 'verano' : 'otono';
   var q = (location.search.match(/[?&]temporada=(invierno|primavera|verano|otono)/) || [])[1];
   var r = document.documentElement; r.setAttribute('data-temporada', q || t);
-  r.setAttribute('data-hora', h >= 19 || h < 7 ? 'noche' : 'dia'); })();
+  r.setAttribute('data-hora', h >= 19 || h < 7 ? 'noche' : 'dia');
+  /* modo día / noche: ?modo= > el que eligió el usuario (localStorage) > según la hora */
+  var qm = (location.search.match(/[?&]modo=(dia|noche)/) || [])[1], g = null;
+  try { g = localStorage.getItem('eqdash_modo'); } catch (e) {}
+  r.setAttribute('data-modo', qm || g || (h >= 7 && h < 19 ? 'dia' : 'noche'));
+  /* colores de Sedes / Franquicias según modo y temporada, leídos al dibujar (los paneles les agregan transparencia en hex) */
+  function cv(n, d){ var v = getComputedStyle(r).getPropertyValue(n).trim(); return /^#[0-9a-fA-F]{6}$/.test(v) ? v : d; }
+  window.colAcento = function(){ return cv('--acento', '#8EC5FF'); };
+  window.colSec = function(){ return cv('--purple', '#C9D7E3'); };
+  document.addEventListener('DOMContentLoaded', function(){
+    var bt = document.createElement('button'); bt.id = 'btnModo'; bt.type = 'button';
+    function pinta(){ var dia = r.getAttribute('data-modo') === 'dia'; bt.textContent = dia ? '🌙' : '☀️';
+      bt.title = dia ? 'Cambiar a modo noche' : 'Cambiar a modo día'; bt.setAttribute('aria-label', bt.title); }
+    bt.onclick = function(){ var m = r.getAttribute('data-modo') === 'dia' ? 'noche' : 'dia'; r.setAttribute('data-modo', m);
+      try { localStorage.setItem('eqdash_modo', m); } catch (e) {} pinta();
+      if (window.aplicarModoGraficas) window.aplicarModoGraficas();
+      if (typeof window.renderAll === 'function') { try { window.renderAll(); } catch (e) { console.warn('renderAll', e); } } };
+    pinta(); document.body.appendChild(bt); }); })();
 </script>
 <style id="tema-liquid-glass">
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
@@ -559,7 +576,7 @@ html[data-hora="noche"]{--noche:linear-gradient(rgba(4,7,12,.32),rgba(4,7,12,.32
 .kpi-card::after{display:none}
 /* Números grandes y delgados, etiquetas pequeñas en mayúsculas */
 .kpi-val,.pace-stat .val,.top-ad-leads{font-weight:300!important;letter-spacing:-.04em!important;color:#fff!important}
-.kpi-val{font-size:clamp(30px,2.7vw,40px)!important;line-height:1.05}
+.kpi-val{font-size:clamp(24px,2.15vw,34px)!important;line-height:1.05;white-space:nowrap}
 .kpi-label,.chart-title,.sec-title,th,.pace-title{letter-spacing:.14em!important;text-transform:uppercase}
 .kpi-label,.kpi-sub,.header-title p,.topbar-title p,.header-date{color:var(--text3)!important}
 .kpi-label{font-size:10.5px!important;font-weight:600!important;color:var(--text2)!important}
@@ -645,6 +662,62 @@ option{color:#0F1720;background:#EEF3F7}
   #proyRow [style*="display:flex"],#proyRow [style*="display: flex"]{flex-wrap:wrap!important}
   #proyRow [style*="min-width"]{min-width:0!important}
 }
+/* ── Modo día / noche (data-modo en <html>; por defecto según la hora, el botón ☀️/🌙 lo cambia y se recuerda) ── */
+html[data-modo="dia"]{
+  --text:#132130; --text2:#3B4A59; --text3:#5F6C79;
+  --border:rgba(255,255,255,.70); --border2:rgba(19,33,48,.16);
+  --glass:linear-gradient(155deg,rgba(255,255,255,.80),rgba(255,255,255,.58));
+  --shadow:0 18px 40px -22px rgba(19,33,48,.45), inset 0 1px 0 rgba(255,255,255,.95);
+  --card:rgba(255,255,255,.66); --card2:rgba(255,255,255,.50); --bg2:rgba(19,33,48,.05); --bg3:rgba(19,33,48,.08);
+  --velo:linear-gradient(180deg,rgba(236,242,248,.18) 0%,rgba(236,242,248,.40) 55%,rgba(236,242,248,.62) 100%);
+  --noche:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0));
+  --green:#2E8A5E; --gold:#A87410; --yellow:#A87410; --pink:#C2473A; --violet:#47607A; --purple:#47607A; --teal:#47607A;
+  --marfil:#132130; --oliva:#132130;
+  --acento:#2F78C8; --acento-rgb:47,120,200;
+}
+html[data-modo="dia"][data-temporada="primavera"]{--acento:#C2457B;--acento-rgb:194,69,123}
+html[data-modo="dia"][data-temporada="verano"]{--acento:#97700F;--acento-rgb:151,112,15}
+html[data-modo="dia"][data-temporada="otono"]{--acento:#C0601C;--acento-rgb:192,96,28}
+html[data-modo="dia"] .kpi-val,html[data-modo="dia"] .pace-stat .val,html[data-modo="dia"] .top-ad-leads,
+html[data-modo="dia"] .sec-title,html[data-modo="dia"] .header-title h1,html[data-modo="dia"] .topbar-title h2,
+html[data-modo="dia"] .sidebar-brand h1,html[data-modo="dia"] #login-card h2,html[data-modo="dia"] .sum-row td,
+html[data-modo="dia"] #tab-gero .kpi-val{color:#0F1720!important}
+html[data-modo="dia"] .sidebar{background:rgba(255,255,255,.55)!important}
+html[data-modo="dia"] .topbar,html[data-modo="dia"] .header{background:rgba(255,255,255,.42)!important}
+html[data-modo="dia"] .sidebar-brand p{color:#5F6C79!important}
+html[data-modo="dia"] .nav-item{color:#3B4A59}
+html[data-modo="dia"] .nav-item:hover{background:rgba(19,33,48,.07)!important;color:#0F1720}
+html[data-modo="dia"] .nav-item.active,html[data-modo="dia"] .nav-item.gero-nav.active,html[data-modo="dia"] .tab-btn.active,
+html[data-modo="dia"] .toggle-btn.active,html[data-modo="dia"] #login-card button{background:#0F1720!important;color:#fff!important}
+html[data-modo="dia"] td{border-bottom-color:rgba(19,33,48,.07)!important}
+html[data-modo="dia"] tr:hover td{background:rgba(19,33,48,.04)!important}
+html[data-modo="dia"] .kpi-icon,html[data-modo="dia"] select,html[data-modo="dia"] input,html[data-modo="dia"] textarea,
+html[data-modo="dia"] .filter-select,html[data-modo="dia"] .tab-btn,html[data-modo="dia"] .toggle-btn{
+  background:rgba(255,255,255,.62)!important;border-color:rgba(19,33,48,.12)!important}
+html[data-modo="dia"] .prog-wrap,html[data-modo="dia"] .pace-track-wrap,html[data-modo="dia"] .prog-bar{background:rgba(19,33,48,.08)!important}
+html[data-modo="dia"] ::-webkit-scrollbar-thumb{background:rgba(19,33,48,.20)}
+@media (max-width:760px){
+  html[data-modo="dia"] .kpi-card,html[data-modo="dia"] .card,html[data-modo="dia"] .aud-card,html[data-modo="dia"] .chart-card,
+  html[data-modo="dia"] .table-wrap,html[data-modo="dia"] .pace-card,html[data-modo="dia"] .aud-box{
+    background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(255,255,255,.72))!important}
+  html[data-modo="dia"] .sidebar{box-shadow:0 18px 40px -14px rgba(19,33,48,.45)!important}
+}
+/* Botón ☀️/🌙: abajo a la derecha en escritorio; arriba a la derecha en el celular (abajo va el menú) */
+#btnModo{position:fixed;right:18px;bottom:18px;z-index:80;width:44px;height:44px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;font-size:19px;line-height:1;color:var(--text);
+  border:1px solid var(--border2);background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(160%);
+  backdrop-filter:blur(18px) saturate(160%);box-shadow:var(--shadow);transition:transform .2s}
+#btnModo:hover{transform:scale(1.08)}
+@media (max-width:760px){ #btnModo{top:10px;right:10px;bottom:auto;width:38px;height:38px;font-size:17px} }
+html{transition:background-color .3s}
+/* Texto secundario más claro de noche (las notas en gris casi no se leían sobre el vidrio oscuro) */
+html:not([data-modo="dia"]){--text3:#A3B0BC}
+/* Panel de proyección (no trae clase de tarjeta): mismo vidrio que las tarjetas */
+#proyRow>div{background:var(--glass)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);box-shadow:var(--shadow)!important}
+@media (max-width:760px){ #proyRow>div{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  background:linear-gradient(155deg,rgba(40,54,70,.74),rgba(18,26,36,.64))!important}
+  html[data-modo="dia"] #proyRow>div{background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(255,255,255,.72))!important} }
 </style>
 </head>
 <body>
@@ -1413,6 +1486,16 @@ function init() {
       Chart.register({ id: "temaPinea", beforeUpdate: function(ch){ (ch.data.datasets || []).forEach(function(ds){
         ["backgroundColor","borderColor","pointBackgroundColor","pointBorderColor"].forEach(function(k){
           if (Array.isArray(ds[k])) ds[k] = ds[k].map(f); else ds[k] = f(ds[k]); }); }); } }); })();
+    // 4-dic-2026: ejes, rejilla y leyendas según modo día / noche (al crear cada gráfica y al cambiar de modo)
+    function colModo(){ var dia = document.documentElement.getAttribute('data-modo') === 'dia';
+      return { t: dia ? '#3B4A59' : '#B4C0CC', g: dia ? 'rgba(19,33,48,0.08)' : 'rgba(255,255,255,0.08)' }; }
+    Chart.register({ id: 'modoEjes', beforeUpdate: function(ch){ var c = colModo(), o = ch.options || {};
+      Object.values(o.scales || {}).forEach(function(ax){ if (ax.ticks) ax.ticks.color = c.t; if (ax.grid) ax.grid.color = c.g;
+        if (ax.title) ax.title.color = c.t; });
+      if (o.plugins && o.plugins.legend && o.plugins.legend.labels) o.plugins.legend.labels.color = c.t; } });
+    window.aplicarModoGraficas = function(){ var c = colModo(); Chart.defaults.color = c.t; Chart.defaults.borderColor = c.g;
+      Object.values(Chart.instances || {}).forEach(function(ch){ try { ch.update('none'); } catch (e) {} }); };
+    window.aplicarModoGraficas();
     Chart.defaults.animation = { duration: 1200, easing: 'easeOutQuart' };
   }
   renderCcStaleBanner();
@@ -1735,8 +1818,8 @@ function renderKPIs() {
       +   '<span style="font-size:10.5px;color:var(--text3)">al ritmo del día '+dia+' de '+diasMes+'</span>'
       + '</div>'
       + '<div style="display:flex;flex-wrap:wrap;gap:8px">'
-      + grupo('SEDES', '#3F7A89', proy(pLeadsS), mlS, proy(pAgendS), 'Agendadas', proyGrupo(s, SEDES_REALES), mccS, proy(pGastoS))
-      + grupo('FRANQUICIAS', '#1F3A5F', proy(leadsF), mlF, proy(agendF), 'Agendadas', proyGrupo(f, Object.keys(f)), mccF, proy(gastoF))
+      + grupo('SEDES', colAcento(), proy(pLeadsS), mlS, proy(pAgendS), 'Agendadas', proyGrupo(s, SEDES_REALES), mccS, proy(pGastoS))
+      + grupo('FRANQUICIAS', colSec(), proy(leadsF), mlF, proy(agendF), 'Agendadas', proyGrupo(f, Object.keys(f)), mccF, proy(gastoF))
       + '</div>'
       + proyAsistDetalle()
       + '</div>';
@@ -1776,8 +1859,8 @@ function renderKPIs() {
       return '<div style="margin-top:10px;border-top:1px dashed var(--border);padding-top:8px">'
         + '<div style="font-size:10.5px;color:var(--text3);margin-bottom:6px">'+(PA ? 'Asistidas proyectadas con el ritmo del Contact Center <b>por día de la semana</b>: cada clínica lleva su patrón de '+PA.mes_base+' (el sábado es el pico; en domingo solo cuentan las que abren: '+PA.abren_domingo.join(', ')+'). Corte al día '+diasCC+'. Con la fórmula lineal (÷ '+diasCC+' × '+diasMes+') las sedes darían '+fmtN(PA.totales.sedes.lineal)+'.' : 'Asistidas proyectadas con el ritmo del Contact Center: asistidas al corte ÷ '+diasCC+' días × '+diasMes+'.')+' "Necesita/día" = lo que falta para su meta ÷ días restantes.</div>'
         + '<div style="display:flex;flex-wrap:wrap;gap:14px">'
-        + tabla('SEDES', '#3F7A89', s, sedesN, mccS)
-        + tabla('FRANQUICIAS', '#1F3A5F', f, franqN, mccF)
+        + tabla('SEDES', colAcento(), s, sedesN, mccS)
+        + tabla('FRANQUICIAS', colSec(), f, franqN, mccF)
         + '</div></div>';
     }
   })();
@@ -2436,8 +2519,8 @@ function renderHoy() {
   }
   document.getElementById('hoyKpis').innerHTML =
     '<div style="display:flex;flex-wrap:wrap;gap:10px">'
-    + grupoHoy('SEDES', '#3F7A89', totalLeadsS, totalGastoS, proyecta(totalGastoS), Math.round(proyecta(totalLeadsS)||0))
-    + grupoHoy('FRANQUICIAS', '#1F3A5F', totalLeadsF, totalGastoF, proyecta(totalGastoF), Math.round(proyecta(totalLeadsF)||0))
+    + grupoHoy('SEDES', colAcento(), totalLeadsS, totalGastoS, proyecta(totalGastoS), Math.round(proyecta(totalLeadsS)||0))
+    + grupoHoy('FRANQUICIAS', colSec(), totalLeadsF, totalGastoF, proyecta(totalGastoF), Math.round(proyecta(totalLeadsF)||0))
     + '</div>';
   } catch(e) {
     var el = document.getElementById('hoySedes');
@@ -2777,7 +2860,7 @@ function renderProyecciones(){
       + '<tr style="color:var(--text3);font-size:10px;text-transform:uppercase"><th style="text-align:left;padding:4px 8px">Clínica</th><th>Llevan</th><th>Día semana ⭐</th><th>Últ. 7 días</th><th>Lineal</th><th>Días abiertos</th><th>Meta</th><th>Necesita/día</th><th>Necesita sábado</th></tr>'
       + rows + '</table></div>';
   }
-  var html = grupo('sedes', 'SEDES PROPIAS', '#3F7A89') + grupo('franquicias', 'FRANQUICIAS', '#1F3A5F');
+  var html = grupo('sedes', 'SEDES PROPIAS', colAcento()) + grupo('franquicias', 'FRANQUICIAS', colSec());
   html += '<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:18px">' + tabla('sedes', 'Sedes por clínica') + tabla('franquicias', 'Franquicias por clínica') + '</div>'
     + '<div style="font-size:11px;color:var(--text3);margin:-8px 0 18px">D = abre en domingo. "Necesita sábado" = cuántas tendría que hacer un sábado para ir en camino a su meta, según su patrón (el sábado pesa más que entre semana). Colores: verde ≥100% de la meta, ámbar ≥85%, rosa abajo.</div>';
   var E = P.evento;
