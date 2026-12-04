@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "04/12/2026 04:20",
+ "actualizado": "04/12/2026 05:21",
  "periodo": "2026-12-01 a 2026-12-04",
  "diagnostico": [],
  "exitosos": [
@@ -7,9 +7,9 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
-   "freq": 1.14,
-   "gasto": 589,
-   "leads": 121,
+   "freq": 1.13,
+   "gasto": 590,
+   "leads": 122,
    "cpl": 5
   },
   {
@@ -26,7 +26,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.21,
-   "gasto": 3885,
+   "gasto": 3890,
    "leads": 166,
    "cpl": 23
   },
@@ -35,7 +35,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1 - Copia",
    "adset": "PROMOCIONES EDOMEX - Copia",
    "freq": 1.33,
-   "gasto": 2797,
+   "gasto": 2801,
    "leads": 122,
    "cpl": 23
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.11,
-   "gasto": 702,
+   "gasto": 703,
    "leads": 24,
    "cpl": 29
   },
@@ -61,7 +61,7 @@ window.FATIGA_DATA = {
    "cuenta": "Valle Dorado",
    "ad": "VID_QUIRO ESPALDA",
    "adset": "ESPALDA",
-   "freq": 1.19,
+   "freq": 1.18,
    "gasto": 656,
    "leads": 20,
    "cpl": 33
@@ -71,7 +71,7 @@ window.FATIGA_DATA = {
    "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
    "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
    "freq": 1.28,
-   "gasto": 1507,
+   "gasto": 1510,
    "leads": 44,
    "cpl": 34
   },
@@ -80,7 +80,7 @@ window.FATIGA_DATA = {
    "ad": "EST - HOMBRO JUN · WA",
    "adset": "Hombro",
    "freq": 1.18,
-   "gasto": 1612,
+   "gasto": 1624,
    "leads": 48,
    "cpl": 34
   },
@@ -98,7 +98,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO PADECIMIENTO - OCT",
    "adset": "Neuropatia",
    "freq": 1.26,
-   "gasto": 1933,
+   "gasto": 1937,
    "leads": 55,
    "cpl": 35
   },
@@ -107,7 +107,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.26,
-   "gasto": 1294,
+   "gasto": 1296,
    "leads": 36,
    "cpl": 36
   },
@@ -116,7 +116,7 @@ window.FATIGA_DATA = {
    "ad": "EST - RODILLA - OCT - 6 OCT",
    "adset": "RODILLA",
    "freq": 1.38,
-   "gasto": 3909,
+   "gasto": 3913,
    "leads": 101,
    "cpl": 39
   },
@@ -125,7 +125,7 @@ window.FATIGA_DATA = {
    "ad": "VID - RODILLA PADECIMIENTO - OCT",
    "adset": "Rodilla",
    "freq": 1.2,
-   "gasto": 1327,
+   "gasto": 1330,
    "leads": 34,
    "cpl": 39
   },
@@ -134,8 +134,8 @@ window.FATIGA_DATA = {
    "ad": "NEZA V1 ORIGINAL - 10 NOV",
    "adset": "NEZA ZONA 25-65+",
    "freq": 1.23,
-   "gasto": 3987,
-   "leads": 102,
+   "gasto": 3997,
+   "leads": 103,
    "cpl": 39
   },
   {
@@ -143,7 +143,7 @@ window.FATIGA_DATA = {
    "ad": "CLAVERÍA V5 CAMA 3D VOZ RENATA - 27 NOV",
    "adset": "NUEVOS 26 NOV · 7 KM 25-65+",
    "freq": 1.33,
-   "gasto": 1179,
+   "gasto": 1183,
    "leads": 30,
    "cpl": 39
   },
@@ -161,7 +161,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "adset": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "freq": 1.14,
-   "gasto": 1384,
+   "gasto": 1386,
    "leads": 35,
    "cpl": 40
   },
@@ -170,7 +170,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO",
    "freq": 1.14,
-   "gasto": 2030,
+   "gasto": 2035,
    "leads": 48,
    "cpl": 42
   },
@@ -179,7 +179,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA REMARKETING _ OCT - 19 OCT",
    "adset": "Tropicalizados",
    "freq": 1.24,
-   "gasto": 760,
+   "gasto": 762,
    "leads": 18,
    "cpl": 42
   },
@@ -188,7 +188,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "adset": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "freq": 1.17,
-   "gasto": 1458,
+   "gasto": 1461,
    "leads": 35,
    "cpl": 42
   },
@@ -206,7 +206,7 @@ window.FATIGA_DATA = {
    "ad": "VID _  MANGUITO ROTADOR_ OCT",
    "adset": "HOMBRO",
    "freq": 1.21,
-   "gasto": 2613,
+   "gasto": 2614,
    "leads": 61,
    "cpl": 43
   },
@@ -224,7 +224,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO CHECK",
    "freq": 1.14,
-   "gasto": 3104,
+   "gasto": 3106,
    "leads": 67,
    "cpl": 46
   }
