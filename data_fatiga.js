@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "05/12/2026 04:19",
+ "actualizado": "05/12/2026 05:19",
  "periodo": "2026-12-01 a 2026-12-05",
  "diagnostico": [],
  "exitosos": [
@@ -8,7 +8,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.17,
-   "gasto": 708,
+   "gasto": 709,
    "leads": 147,
    "cpl": 5
   },
@@ -25,8 +25,8 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
-   "freq": 1.14,
-   "gasto": 647,
+   "freq": 1.13,
+   "gasto": 648,
    "leads": 47,
    "cpl": 14
   },
@@ -35,8 +35,8 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.27,
-   "gasto": 4633,
-   "leads": 196,
+   "gasto": 4648,
+   "leads": 197,
    "cpl": 24
   },
   {
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.23,
-   "gasto": 665,
+   "gasto": 668,
    "leads": 24,
    "cpl": 28
   },
@@ -53,7 +53,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.21,
-   "gasto": 597,
+   "gasto": 598,
    "leads": 21,
    "cpl": 28
   },
@@ -71,8 +71,8 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.14,
-   "gasto": 1066,
-   "leads": 35,
+   "gasto": 1068,
+   "leads": 36,
    "cpl": 30
   },
   {
@@ -80,7 +80,7 @@ window.FATIGA_DATA = {
    "ad": "VID_QUIRO ESPALDA",
    "adset": "ESPALDA",
    "freq": 1.2,
-   "gasto": 793,
+   "gasto": 795,
    "leads": 24,
    "cpl": 33
   },
@@ -107,7 +107,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.3,
-   "gasto": 1521,
+   "gasto": 1524,
    "leads": 42,
    "cpl": 36
   },
@@ -116,7 +116,7 @@ window.FATIGA_DATA = {
    "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
    "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
    "freq": 1.3,
-   "gasto": 1746,
+   "gasto": 1748,
    "leads": 48,
    "cpl": 36
   },
@@ -125,7 +125,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "adset": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "freq": 1.17,
-   "gasto": 1649,
+   "gasto": 1651,
    "leads": 45,
    "cpl": 37
   },
@@ -134,7 +134,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO",
    "freq": 1.17,
-   "gasto": 2805,
+   "gasto": 2810,
    "leads": 74,
    "cpl": 38
   },
@@ -143,17 +143,17 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO PADECIMIENTO - OCT",
    "adset": "Neuropatia",
    "freq": 1.28,
-   "gasto": 2592,
+   "gasto": 2602,
    "leads": 68,
    "cpl": 38
   },
   {
-   "cuenta": "Tepeyac",
-   "ad": "EST - HOMBRO JUN · WA",
-   "adset": "Hombro",
-   "freq": 1.21,
-   "gasto": 2692,
-   "leads": 70,
+   "cuenta": "Promo/Compl.",
+   "ad": "NEZA V1 ORIGINAL - 10 NOV",
+   "adset": "NEZA ZONA 25-65+",
+   "freq": 1.26,
+   "gasto": 5341,
+   "leads": 139,
    "cpl": 38
   },
   {
@@ -161,17 +161,8 @@ window.FATIGA_DATA = {
    "ad": "EST - RODILLA - OCT - 6 OCT",
    "adset": "RODILLA",
    "freq": 1.44,
-   "gasto": 4608,
+   "gasto": 4617,
    "leads": 118,
-   "cpl": 39
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "NEZA V1 ORIGINAL - 10 NOV",
-   "adset": "NEZA ZONA 25-65+",
-   "freq": 1.26,
-   "gasto": 5330,
-   "leads": 138,
    "cpl": 39
   },
   {
@@ -179,8 +170,17 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "adset": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "freq": 1.19,
-   "gasto": 585,
+   "gasto": 586,
    "leads": 15,
+   "cpl": 39
+  },
+  {
+   "cuenta": "Tepeyac",
+   "ad": "EST - HOMBRO JUN · WA",
+   "adset": "Hombro",
+   "freq": 1.21,
+   "gasto": 2699,
+   "leads": 70,
    "cpl": 39
   },
   {
@@ -188,7 +188,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO SINTOMAS - OCT",
    "adset": "Neuropatia",
    "freq": 1.13,
-   "gasto": 603,
+   "gasto": 604,
    "leads": 15,
    "cpl": 40
   },
@@ -206,7 +206,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "adset": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "freq": 1.19,
-   "gasto": 1770,
+   "gasto": 1771,
    "leads": 42,
    "cpl": 42
   },
@@ -215,17 +215,17 @@ window.FATIGA_DATA = {
    "ad": "VID-HOMBRODOLOROSO - Copia",
    "adset": "HOMBRO - CHECK",
    "freq": 1.15,
-   "gasto": 1031,
+   "gasto": 1033,
    "leads": 24,
    "cpl": 43
   },
   {
    "cuenta": "Laura (sedes)",
-   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
-   "adset": "Hombro",
-   "freq": 1.41,
-   "gasto": 929,
-   "leads": 21,
+   "ad": "VID _  MANGUITO ROTADOR_ OCT",
+   "adset": "HOMBRO",
+   "freq": 1.32,
+   "gasto": 5219,
+   "leads": 118,
    "cpl": 44
   }
  ],
