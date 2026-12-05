@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1796422807"></script>
-<script src="data_meta_2026-06.js?v=1796422807"></script>
-<script src="data_meta_2026-07.js?v=1796422807"></script>
-<script src="data_meta_2026-08.js?v=1796422807"></script>
-<script src="data_meta_2026-09.js?v=1796422807"></script>
-<script src="data_meta_2026-10.js?v=1796422807"></script>
-<script src="data_meta_2026-11.js?v=1796422807"></script>
-<script src="data_meta_2026-12.js?v=1796422807"></script>
-<script src="data_months.js?v=1796422807"></script>
+<script src="data_meta_2026-05.js?v=1796433845"></script>
+<script src="data_meta_2026-06.js?v=1796433845"></script>
+<script src="data_meta_2026-07.js?v=1796433845"></script>
+<script src="data_meta_2026-08.js?v=1796433845"></script>
+<script src="data_meta_2026-09.js?v=1796433845"></script>
+<script src="data_meta_2026-10.js?v=1796433845"></script>
+<script src="data_meta_2026-11.js?v=1796433845"></script>
+<script src="data_meta_2026-12.js?v=1796433845"></script>
+<script src="data_months.js?v=1796433845"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -662,45 +662,81 @@ option{color:#0F1720;background:#EEF3F7}
   #proyRow [style*="display:flex"],#proyRow [style*="display: flex"]{flex-wrap:wrap!important}
   #proyRow [style*="min-width"]{min-width:0!important}
 }
-/* ── Modo día / noche (data-modo en <html>; por defecto según la hora, el botón ☀️/🌙 lo cambia y se recuerda) ── */
+/* ── Modo día «Haven» (referencia: Dashboard v62 de CodeXr; pedido del usuario el 4-dic-2026).
+   Lienzo Beige Marfil, tarjetas marfil claro sin vidrio ni foto, texto Carbón y acentos de marca
+   (Azul Petróleo, Azul Profundo, Verde Oliva). De noche sigue Pinea con su foto por temporada.
+   data-modo lo pone el script del <head>; el botón ☀️/🌙 lo cambia y se recuerda. ── */
 html[data-modo="dia"]{
-  --text:#132130; --text2:#3B4A59; --text3:#5F6C79;
-  --border:rgba(255,255,255,.70); --border2:rgba(19,33,48,.16);
-  --glass:linear-gradient(155deg,rgba(255,255,255,.80),rgba(255,255,255,.58));
-  --shadow:0 18px 40px -22px rgba(19,33,48,.45), inset 0 1px 0 rgba(255,255,255,.95);
-  --card:rgba(255,255,255,.66); --card2:rgba(255,255,255,.50); --bg2:rgba(19,33,48,.05); --bg3:rgba(19,33,48,.08);
-  --velo:linear-gradient(180deg,rgba(236,242,248,.18) 0%,rgba(236,242,248,.40) 55%,rgba(236,242,248,.62) 100%);
-  --noche:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0));
-  --green:#2E8A5E; --gold:#A87410; --yellow:#A87410; --pink:#C2473A; --violet:#47607A; --purple:#47607A; --teal:#47607A;
-  --marfil:#132130; --oliva:#132130;
-  --acento:#2F78C8; --acento-rgb:47,120,200;
+  --bg:#F4EDE3; --text:#1E1E1E; --text2:#55524C; --text3:#77726A;
+  --border:rgba(30,30,30,.06); --border2:rgba(30,30,30,.12);
+  --glass:#FFFCF8; --card:#FFFCF8; --card2:#F8F2EA; --bg2:rgba(30,30,30,.04); --bg3:rgba(30,30,30,.07);
+  --shadow:0 1px 2px rgba(30,30,30,.04), 0 14px 34px -20px rgba(31,58,95,.24);
+  --green:#55703A; --gold:#9A6F16; --yellow:#9A6F16; --pink:#A44A35;
+  --violet:#1F3A5F; --purple:#1F3A5F; --teal:#1F3A5F; --profundo:#1F3A5F; --hielo2:#3F7A89;
+  --marfil:#1E1E1E; --oliva:#1E1E1E;
+  --acento:#3F7A89; --acento-rgb:63,122,137;
+  --success-light:#E9F0DF; --warning-light:#F6ECD6; --danger-light:#F6E4DD; --info-light:#E3EEF0;
+  --primary-50:#EEF4F5; --primary-100:#E3EEF0; --radius:26px;
 }
-html[data-modo="dia"][data-temporada="primavera"]{--acento:#C2457B;--acento-rgb:194,69,123}
-html[data-modo="dia"][data-temporada="verano"]{--acento:#97700F;--acento-rgb:151,112,15}
-html[data-modo="dia"][data-temporada="otono"]{--acento:#C0601C;--acento-rgb:192,96,28}
+/* Lienzo liso (sin foto), con un brillo oliva y petróleo muy tenue */
+html[data-modo="dia"],html[data-modo="dia"] body{background:#F4EDE3!important}
+html[data-modo="dia"] body::before{background:
+  radial-gradient(1100px 560px at 88% -12%,rgba(167,186,141,.22),transparent 62%),
+  radial-gradient(900px 520px at -8% 108%,rgba(63,122,137,.10),transparent 60%),#F4EDE3}
+/* Tarjetas: marfil claro, esquinas grandes, sombra suave */
+html[data-modo="dia"] .kpi-card,html[data-modo="dia"] .card,html[data-modo="dia"] .aud-card,html[data-modo="dia"] .chart-card,
+html[data-modo="dia"] .table-wrap,html[data-modo="dia"] .pace-card,html[data-modo="dia"] .aud-box,html[data-modo="dia"] #login-card,
+html[data-modo="dia"] #proyRow>div{background:#FFFCF8!important;border:1px solid rgba(30,30,30,.05)!important;
+  border-radius:26px!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:var(--shadow)!important}
+html[data-modo="dia"] .kpi-card:hover,html[data-modo="dia"] .chart-card:hover,html[data-modo="dia"] .aud-card:hover{
+  box-shadow:0 1px 2px rgba(30,30,30,.05),0 22px 42px -22px rgba(31,58,95,.32)!important}
+/* Cifras firmes y etiquetas en minúsculas, como Haven */
 html[data-modo="dia"] .kpi-val,html[data-modo="dia"] .pace-stat .val,html[data-modo="dia"] .top-ad-leads,
-html[data-modo="dia"] .sec-title,html[data-modo="dia"] .header-title h1,html[data-modo="dia"] .topbar-title h2,
-html[data-modo="dia"] .sidebar-brand h1,html[data-modo="dia"] #login-card h2,html[data-modo="dia"] .sum-row td,
-html[data-modo="dia"] #tab-gero .kpi-val{color:#0F1720!important}
-html[data-modo="dia"] .sidebar{background:rgba(255,255,255,.55)!important}
-html[data-modo="dia"] .topbar,html[data-modo="dia"] .header{background:rgba(255,255,255,.42)!important}
-html[data-modo="dia"] .sidebar-brand p{color:#5F6C79!important}
-html[data-modo="dia"] .nav-item{color:#3B4A59}
-html[data-modo="dia"] .nav-item:hover{background:rgba(19,33,48,.07)!important;color:#0F1720}
+html[data-modo="dia"] #tab-gero .kpi-val{color:#1E1E1E!important;font-weight:600!important;letter-spacing:-.035em!important}
+html[data-modo="dia"] .kpi-label{color:#55524C!important;text-transform:none!important;letter-spacing:0!important;font-size:12.5px!important;font-weight:600!important}
+html[data-modo="dia"] .chart-title,html[data-modo="dia"] .sec-title,html[data-modo="dia"] .pace-title{text-transform:none!important;
+  letter-spacing:-.01em!important;color:#1E1E1E!important;font-size:15px!important;font-weight:600!important}
+html[data-modo="dia"] .kpi-sub,html[data-modo="dia"] .header-title p,html[data-modo="dia"] .topbar-title p,html[data-modo="dia"] .header-date{color:#77726A!important}
+/* Íconos en círculos pastel que se alternan (oliva, petróleo, arena) */
+html[data-modo="dia"] .kpi-icon{background:rgba(167,186,141,.26)!important;border:0!important;width:42px;height:42px}
+html[data-modo="dia"] .kpi-card:nth-child(3n+2) .kpi-icon{background:rgba(63,122,137,.14)!important}
+html[data-modo="dia"] .kpi-card:nth-child(3n) .kpi-icon{background:rgba(184,134,43,.15)!important}
+/* Menú lateral claro; la opción activa en negro */
+html[data-modo="dia"] .sidebar{background:#FFFCF8!important;border-right:0!important;
+  box-shadow:1px 0 0 rgba(30,30,30,.05),14px 0 36px -28px rgba(31,58,95,.30)}
+html[data-modo="dia"] .sidebar-brand h1{color:#1E1E1E!important}
+html[data-modo="dia"] .sidebar-brand p,html[data-modo="dia"] .nav-group-label{color:#77726A!important}
+html[data-modo="dia"] .sidebar-brand .logo-circle{filter:none}
+html[data-modo="dia"] .sidebar-brand .logo-circle path{fill:#3F7A89}
+html[data-modo="dia"] .nav-item{color:#55524C}
+html[data-modo="dia"] .nav-item:hover{background:rgba(30,30,30,.05)!important;color:#1E1E1E}
 html[data-modo="dia"] .nav-item.active,html[data-modo="dia"] .nav-item.gero-nav.active,html[data-modo="dia"] .tab-btn.active,
-html[data-modo="dia"] .toggle-btn.active,html[data-modo="dia"] #login-card button{background:#0F1720!important;color:#fff!important}
-html[data-modo="dia"] td{border-bottom-color:rgba(19,33,48,.07)!important}
-html[data-modo="dia"] tr:hover td{background:rgba(19,33,48,.04)!important}
-html[data-modo="dia"] .kpi-icon,html[data-modo="dia"] select,html[data-modo="dia"] input,html[data-modo="dia"] textarea,
-html[data-modo="dia"] .filter-select,html[data-modo="dia"] .tab-btn,html[data-modo="dia"] .toggle-btn{
-  background:rgba(255,255,255,.62)!important;border-color:rgba(19,33,48,.12)!important}
-html[data-modo="dia"] .prog-wrap,html[data-modo="dia"] .pace-track-wrap,html[data-modo="dia"] .prog-bar{background:rgba(19,33,48,.08)!important}
-html[data-modo="dia"] ::-webkit-scrollbar-thumb{background:rgba(19,33,48,.20)}
+html[data-modo="dia"] .toggle-btn.active,html[data-modo="dia"] #login-card button{background:#1E1E1E!important;color:#fff!important;
+  border-color:#1E1E1E!important;box-shadow:0 8px 18px -10px rgba(30,30,30,.55)!important}
+/* Barra superior */
+html[data-modo="dia"] .topbar,html[data-modo="dia"] .header{background:rgba(244,237,227,.84)!important;border-bottom:1px solid rgba(30,30,30,.06)!important}
+html[data-modo="dia"] .header-title h1,html[data-modo="dia"] .topbar-title h2{color:#1E1E1E!important;font-weight:600!important;letter-spacing:-.03em}
+/* Controles */
+html[data-modo="dia"] select,html[data-modo="dia"] input,html[data-modo="dia"] textarea,html[data-modo="dia"] .filter-select,
+html[data-modo="dia"] .tab-btn,html[data-modo="dia"] .toggle-btn{background:#FFFCF8!important;border:1px solid rgba(30,30,30,.10)!important;
+  color:#1E1E1E!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-modo="dia"] .tab-btn,html[data-modo="dia"] .toggle-btn{color:#55524C!important}
+/* Tablas */
+html[data-modo="dia"] th{color:#77726A!important;border-bottom:1px solid rgba(30,30,30,.08)!important}
+html[data-modo="dia"] td{color:#1E1E1E;border-bottom-color:rgba(30,30,30,.06)!important}
+html[data-modo="dia"] tr:hover td{background:rgba(167,186,141,.10)!important}
+html[data-modo="dia"] .sum-row td{background:rgba(167,186,141,.20)!important;color:#1E1E1E!important}
+html[data-modo="dia"] .prog-wrap,html[data-modo="dia"] .pace-track-wrap,html[data-modo="dia"] .prog-bar{background:rgba(30,30,30,.06)!important}
+html[data-modo="dia"] ::-webkit-scrollbar-thumb{background:rgba(30,30,30,.18)}
+html[data-modo="dia"] ::selection{background:#A7BA8D;color:#1E1E1E}
+/* Acceso */
+html[data-modo="dia"] #login{background:#F4EDE3!important}
+html[data-modo="dia"] #login-card h2{color:#1E1E1E!important}
+/* Celular */
 @media (max-width:760px){
-  html[data-modo="dia"] .kpi-card,html[data-modo="dia"] .card,html[data-modo="dia"] .aud-card,html[data-modo="dia"] .chart-card,
-  html[data-modo="dia"] .table-wrap,html[data-modo="dia"] .pace-card,html[data-modo="dia"] .aud-box{
-    background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(255,255,255,.72))!important}
-  html[data-modo="dia"] .sidebar{box-shadow:0 18px 40px -14px rgba(19,33,48,.45)!important}
+  html[data-modo="dia"] .sidebar{background:#FFFCF8!important;border:1px solid rgba(30,30,30,.06)!important;
+    box-shadow:0 18px 40px -14px rgba(31,58,95,.35)!important}
+  html[data-modo="dia"] .kpi-card,html[data-modo="dia"] .chart-card,html[data-modo="dia"] .table-wrap,html[data-modo="dia"] .pace-card{border-radius:22px!important}
 }
 /* Botón ☀️/🌙: abajo a la derecha en escritorio; arriba a la derecha en el celular (abajo va el menú) */
 #btnModo{position:fixed;right:18px;bottom:18px;z-index:80;width:44px;height:44px;border-radius:50%;cursor:pointer;
@@ -717,7 +753,7 @@ html:not([data-modo="dia"]){--text3:#A3B0BC}
   -webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);box-shadow:var(--shadow)!important}
 @media (max-width:760px){ #proyRow>div{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
   background:linear-gradient(155deg,rgba(40,54,70,.74),rgba(18,26,36,.64))!important}
-  html[data-modo="dia"] #proyRow>div{background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(255,255,255,.72))!important} }
+  html[data-modo="dia"] #proyRow>div{background:#FFFCF8!important} }
 </style>
 </head>
 <body>
@@ -1479,16 +1515,21 @@ function init() {
     Chart.defaults.borderColor = "rgba(255,255,255,0.08)";
     Chart.defaults.color = "#B4C0CC"; Chart.defaults.font.family = "'Inter', system-ui";
     // 4-dic-2026: tema Pinea — cambia los colores de marca de las gráficas por azul hielo / gris claro / menta
-    (function(){ var cs = getComputedStyle(document.documentElement), AR = (cs.getPropertyValue("--acento-rgb") || "142,197,255").trim(), AH = (cs.getPropertyValue("--acento") || "#8EC5FF").trim();
-      var M = [[/63, ?122, ?137/g,AR],[/#3F7A89/gi,AH],[/31, ?58, ?95/g,"201,215,227"],[/#1F3A5F/gi,"#C9D7E3"],
-      [/167, ?186, ?141/g,"143,217,182"],[/#A7BA8D/gi,"#8FD9B6"],[/20, ?40, ?70/g,"201,215,227"]];
-      function f(c){ if (typeof c === "string") { M.forEach(function(m){ c = c.replace(m[0], m[1]); }); } return c; }
-      Chart.register({ id: "temaPinea", beforeUpdate: function(ch){ (ch.data.datasets || []).forEach(function(ds){
-        ["backgroundColor","borderColor","pointBackgroundColor","pointBorderColor"].forEach(function(k){
-          if (Array.isArray(ds[k])) ds[k] = ds[k].map(f); else ds[k] = f(ds[k]); }); }); } }); })();
+    (function(){
+      // 4-dic-2026: el mapa se calcula en cada actualización. De noche (Pinea) los colores de marca pasan a los de la temporada;
+      // de día (Haven) se quedan los de marca. Al cambiar de modo, renderAll() vuelve a crear las gráficas con los colores originales.
+      function mapa(){ var r = document.documentElement; if (r.getAttribute('data-modo') === 'dia') return null;
+        var cs = getComputedStyle(r), AR = (cs.getPropertyValue("--acento-rgb") || "142,197,255").trim(), AH = (cs.getPropertyValue("--acento") || "#8EC5FF").trim();
+        return [[/63, ?122, ?137/g,AR],[/#3F7A89/gi,AH],[/31, ?58, ?95/g,"201,215,227"],[/#1F3A5F/gi,"#C9D7E3"],
+          [/167, ?186, ?141/g,"143,217,182"],[/#A7BA8D/gi,"#8FD9B6"],[/20, ?40, ?70/g,"201,215,227"]]; }
+      Chart.register({ id: "temaPinea", beforeUpdate: function(ch){ var M = mapa(); if (!M) return;
+        function f(c){ if (typeof c === "string") { M.forEach(function(m){ c = c.replace(m[0], m[1]); }); } return c; }
+        (ch.data.datasets || []).forEach(function(ds){
+          ["backgroundColor","borderColor","pointBackgroundColor","pointBorderColor"].forEach(function(k){
+            if (Array.isArray(ds[k])) ds[k] = ds[k].map(f); else ds[k] = f(ds[k]); }); }); } }); })();
     // 4-dic-2026: ejes, rejilla y leyendas según modo día / noche (al crear cada gráfica y al cambiar de modo)
     function colModo(){ var dia = document.documentElement.getAttribute('data-modo') === 'dia';
-      return { t: dia ? '#3B4A59' : '#B4C0CC', g: dia ? 'rgba(19,33,48,0.08)' : 'rgba(255,255,255,0.08)' }; }
+      return { t: dia ? '#55524C' : '#B4C0CC', g: dia ? 'rgba(30,30,30,0.07)' : 'rgba(255,255,255,0.08)' }; }
     Chart.register({ id: 'modoEjes', beforeUpdate: function(ch){ var c = colModo(), o = ch.options || {};
       Object.values(o.scales || {}).forEach(function(ax){ if (ax.ticks) ax.ticks.color = c.t; if (ax.grid) ax.grid.color = c.g;
         if (ax.title) ax.title.color = c.t; });
@@ -2278,8 +2319,9 @@ function renderGastoDiario() {
   const gastoC = fechas.map(f => (diarioC[f]||{}).gasto||0);
 
   // Degradado vertical para el relleno del área (estilo mockup)
-  function areaGrad(rgb){
+  function areaGrad(rgbN, rgbDia){   // 4-dic-2026: de día (Haven) el relleno toma el color de su línea
     return function(context){
+      const rgb = (document.documentElement.getAttribute('data-modo') === 'dia' && rgbDia) ? rgbDia : rgbN;
       const chart = context.chart;
       const {ctx, chartArea} = chart;
       if (!chartArea) return 'rgba('+rgb+',0.18)';
@@ -2292,9 +2334,9 @@ function renderGastoDiario() {
   // Siempre los 3 datasets; se ocultan con hidden según el filtro (más estable que filtrar el array)
   const base = {fill:true, tension:0.4, borderWidth:2.5, pointRadius:0, pointHoverRadius:5};
   const datasets = [
-    Object.assign({key:'sedes',        label:'Sedes',        data:gastoS, borderColor:'#1F3A5F', backgroundColor:areaGrad('155,93,229'),  pointBackgroundColor:'#1F3A5F'}, base),
-    Object.assign({key:'franquicias',  label:'Franquicias',  data:gastoF, borderColor:'#3F7A89', backgroundColor:areaGrad('255,96,64'),   pointBackgroundColor:'#3F7A89'}, base),
-    Object.assign({key:'complementos', label:'Complementos', data:gastoC, borderColor:'#B8862B', backgroundColor:areaGrad('244,169,60'),  pointBackgroundColor:'#B8862B'}, base),
+    Object.assign({key:'sedes',        label:'Sedes',        data:gastoS, borderColor:'#1F3A5F', backgroundColor:areaGrad('155,93,229','31,58,95'),  pointBackgroundColor:'#1F3A5F'}, base),
+    Object.assign({key:'franquicias',  label:'Franquicias',  data:gastoF, borderColor:'#3F7A89', backgroundColor:areaGrad('255,96,64','63,122,137'),   pointBackgroundColor:'#3F7A89'}, base),
+    Object.assign({key:'complementos', label:'Complementos', data:gastoC, borderColor:'#B8862B', backgroundColor:areaGrad('244,169,60','184,134,43'),  pointBackgroundColor:'#B8862B'}, base),
   ].map(d => Object.assign(d, {hidden: !gastoDiarioModo.has(d.key)}));
 
   const ctx = document.getElementById('chartGastoDiario').getContext('2d');
