@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "04/12/2026 19:24",
+ "actualizado": "04/12/2026 20:19",
  "periodo": "2026-12-01 a 2026-12-04",
  "diagnostico": [],
  "exitosos": [
@@ -7,9 +7,9 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
-   "freq": 1.15,
-   "gasto": 658,
-   "leads": 136,
+   "freq": 1.16,
+   "gasto": 663,
+   "leads": 139,
    "cpl": 5
   },
   {
@@ -17,9 +17,9 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
    "freq": 1.36,
-   "gasto": 516,
-   "leads": 79,
-   "cpl": 7
+   "gasto": 519,
+   "leads": 80,
+   "cpl": 6
   },
   {
    "cuenta": "Queretaro",
@@ -35,7 +35,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.24,
-   "gasto": 4413,
+   "gasto": 4439,
    "leads": 189,
    "cpl": 23
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 594,
+   "gasto": 597,
    "leads": 23,
    "cpl": 26
   },
@@ -53,7 +53,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.21,
-   "gasto": 574,
+   "gasto": 577,
    "leads": 21,
    "cpl": 27
   },
@@ -62,7 +62,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ ESPALDA CIATICA _ OCT - 16 OCT",
    "adset": "Directo",
    "freq": 1.21,
-   "gasto": 520,
+   "gasto": 529,
    "leads": 18,
    "cpl": 29
   },
@@ -71,7 +71,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.13,
-   "gasto": 986,
+   "gasto": 996,
    "leads": 33,
    "cpl": 30
   },
@@ -79,17 +79,17 @@ window.FATIGA_DATA = {
    "cuenta": "Valle Dorado",
    "ad": "VID_QUIRO ESPALDA",
    "adset": "ESPALDA",
-   "freq": 1.2,
-   "gasto": 768,
+   "freq": 1.19,
+   "gasto": 772,
    "leads": 23,
-   "cpl": 33
+   "cpl": 34
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.24,
-   "gasto": 566,
+   "gasto": 567,
    "leads": 16,
    "cpl": 35
   },
@@ -98,25 +98,16 @@ window.FATIGA_DATA = {
    "ad": "EST - HOMBRO JUN · WA",
    "adset": "Hombro",
    "freq": 1.2,
-   "gasto": 2318,
+   "gasto": 2380,
    "leads": 66,
-   "cpl": 35
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "VID - NEURO PADECIMIENTO - OCT",
-   "adset": "Neuropatia",
-   "freq": 1.28,
-   "gasto": 2336,
-   "leads": 63,
-   "cpl": 37
+   "cpl": 36
   },
   {
    "cuenta": "Pachuca",
    "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
    "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
    "freq": 1.29,
-   "gasto": 1690,
+   "gasto": 1697,
    "leads": 46,
    "cpl": 37
   },
@@ -125,7 +116,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "adset": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "freq": 1.15,
-   "gasto": 1548,
+   "gasto": 1562,
    "leads": 42,
    "cpl": 37
   },
@@ -134,8 +125,17 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.3,
-   "gasto": 1441,
+   "gasto": 1444,
    "leads": 38,
+   "cpl": 38
+  },
+  {
+   "cuenta": "Promo/Compl.",
+   "ad": "VID - NEURO PADECIMIENTO - OCT",
+   "adset": "Neuropatia",
+   "freq": 1.27,
+   "gasto": 2382,
+   "leads": 63,
    "cpl": 38
   },
   {
@@ -143,7 +143,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "adset": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "freq": 1.18,
-   "gasto": 565,
+   "gasto": 568,
    "leads": 15,
    "cpl": 38
   },
@@ -151,18 +151,9 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO",
-   "freq": 1.17,
-   "gasto": 2518,
-   "leads": 65,
-   "cpl": 39
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "EST - RODILLA - OCT - 6 OCT",
-   "adset": "RODILLA",
-   "freq": 1.41,
-   "gasto": 4369,
-   "leads": 111,
+   "freq": 1.16,
+   "gasto": 2592,
+   "leads": 66,
    "cpl": 39
   },
   {
@@ -170,16 +161,25 @@ window.FATIGA_DATA = {
    "ad": "NEZA V1 ORIGINAL - 10 NOV",
    "adset": "NEZA ZONA 25-65+",
    "freq": 1.26,
-   "gasto": 4805,
-   "leads": 124,
+   "gasto": 4896,
+   "leads": 125,
    "cpl": 39
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "EST - RODILLA - OCT - 6 OCT",
+   "adset": "RODILLA",
+   "freq": 1.41,
+   "gasto": 4406,
+   "leads": 111,
+   "cpl": 40
   },
   {
    "cuenta": "Claveria",
    "ad": "CLAVERÍA V5 CAMA 3D VOZ RENATA - 27 NOV",
    "adset": "NUEVOS 26 NOV · 7 KM 25-65+",
-   "freq": 1.36,
-   "gasto": 1464,
+   "freq": 1.37,
+   "gasto": 1488,
    "leads": 36,
    "cpl": 41
   },
@@ -188,16 +188,25 @@ window.FATIGA_DATA = {
    "ad": "VID-HOMBRODOLOROSO - Copia",
    "adset": "HOMBRO - CHECK",
    "freq": 1.16,
-   "gasto": 979,
+   "gasto": 990,
    "leads": 24,
    "cpl": 41
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
+   "adset": "Hombro",
+   "freq": 1.4,
+   "gasto": 846,
+   "leads": 20,
+   "cpl": 42
   },
   {
    "cuenta": "Valle Dorado",
    "ad": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "adset": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "freq": 1.19,
-   "gasto": 1635,
+   "gasto": 1644,
    "leads": 39,
    "cpl": 42
   },
@@ -206,26 +215,17 @@ window.FATIGA_DATA = {
    "ad": "VID - MAMEY",
    "adset": "HOMBRO",
    "freq": 1.24,
-   "gasto": 725,
+   "gasto": 729,
    "leads": 17,
    "cpl": 43
   },
   {
    "cuenta": "Laura (sedes)",
-   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
-   "adset": "Hombro",
-   "freq": 1.39,
-   "gasto": 833,
-   "leads": 19,
-   "cpl": 44
-  },
-  {
-   "cuenta": "Laura (sedes)",
    "ad": "VID _  MANGUITO ROTADOR_ OCT",
    "adset": "HOMBRO",
-   "freq": 1.32,
-   "gasto": 4183,
-   "leads": 93,
+   "freq": 1.34,
+   "gasto": 4337,
+   "leads": 96,
    "cpl": 45
   }
  ],
