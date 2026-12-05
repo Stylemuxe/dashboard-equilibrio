@@ -759,6 +759,442 @@ html:not([data-modo="dia"]){--text3:#A3B0BC}
   background:linear-gradient(155deg,rgba(40,54,70,.74),rgba(18,26,36,.64))!important}
   html[data-modo="dia"] #proyRow>div{background:#FFFCF8!important} }
 </style>
+<style id="motion-haven">
+/* ══ Movimiento e interacción del tablero (5-dic-2026, a pedido del usuario: «le faltan las animaciones,
+   los gráficos, el motion graphics, el UX/UI»). Ritmo tomado del Dashboard v62 de CodeXr (intro con logo,
+   cascada de tarjetas, cifras que cuentan, barras que crecen, resortes al pasar el mouse); el código es propio.
+   Todo vive bajo html.mo, que pone el script «motion-haven» solo si el sistema no pide reducir el movimiento.
+   Si ese script falla, no hay clase .mo y el tablero se ve completo y quieto. ══ */
+:root{
+  --mo-out:cubic-bezier(.22,1,.36,1);       /* entradas: arrancan rápido y aterrizan suave */
+  --mo-spring:cubic-bezier(.34,1.56,.64,1); /* micro-interacciones con un rebote corto */
+  --mo-in:cubic-bezier(.7,0,.84,0);         /* salidas: aceleran al irse */
+}
+@media (prefers-reduced-motion:no-preference){
+
+/* ── 1. Bloques (tarjetas, gráficas, tablas): suben, crecen un poco y, de día, se enfocan ── */
+@keyframes moRise{from{opacity:0;translate:0 18px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+@keyframes moRiseBlur{from{opacity:0;translate:0 18px;scale:.985;filter:blur(6px)}
+  65%{filter:blur(0)}to{opacity:1;translate:0 0;scale:1;filter:blur(0)}}
+html.mo .mo-b{animation:moRise .64s var(--mo-out) backwards;animation-delay:calc(var(--i,0) * 45ms)}
+html.mo[data-modo="dia"] .mo-b:is(.kpi-card,.chart-card,.pace-card,.aud-card){animation-name:moRiseBlur}
+html.mo .kpi-card:not(.mo-b){animation:none}
+/* Fuera de la vista: esperan quietos y entran cuando se llega a ellos */
+html.mo .mo-b.mo-wait{animation:none;opacity:0}
+html.mo .mo-wait tbody tr,html.mo .mo-wait .prog-fill,html.mo .mo-wait .pace-fill{animation:none}
+/* Mientras corre la intro todo espera en su primer cuadro */
+html.mo-hold .mo-b,html.mo-hold .sidebar,html.mo-hold .nav-item,html.mo-hold .topbar,html.mo-hold #btnModo{animation-play-state:paused!important}
+/* Al cambiar de modo (☀️/🌙) las tarjetas nuevas aparecen ya puestas: solo se revela el modo nuevo.
+   (Duración 0 en vez de animation:none, para que al quitar la clase no vuelvan a arrancar.) */
+html.mo-quiet .mo-b,html.mo-quiet tbody tr{animation-duration:0s!important;animation-delay:0s!important}
+
+/* ── 2. Cifras que cuentan ── */
+.mo-counting{font-variant-numeric:tabular-nums}
+
+/* ── 3. Entrada del marco: menú desde la izquierda, barra superior desde arriba ── */
+@keyframes moRail{from{opacity:0;translate:-22px 0}to{opacity:1;translate:0 0}}
+@keyframes moNav{from{opacity:0;translate:-12px 0}to{opacity:1;translate:0 0}}
+@keyframes moDrop{from{opacity:0;translate:0 -12px}to{opacity:1;translate:0 0}}
+@keyframes moDock{from{opacity:0;translate:0 26px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+html.mo-shell .sidebar{animation:moRail .7s var(--mo-out) backwards}
+html.mo-shell .nav-item{animation:moNav .5s var(--mo-out) backwards;animation-delay:calc(140ms + var(--n,0) * 22ms)}
+html.mo-shell .topbar{animation:moDrop .6s var(--mo-out) backwards .1s}
+html.mo-shell #btnModo{animation:moDock .6s var(--mo-spring) backwards .5s}
+@media (max-width:760px){
+  html.mo-shell .sidebar{animation:moDock .7s var(--mo-out) backwards .15s}
+  html.mo-shell .nav-item{animation:none}
+}
+
+/* ── 4. Título de la pestaña: cada palabra sube y se enfoca ── */
+@keyframes moWord{from{opacity:0;translate:0 .45em;filter:blur(4px)}to{opacity:1;translate:0 0;filter:blur(0)}}
+.mo-w{display:inline-block;animation:moWord .5s var(--mo-out) backwards;animation-delay:calc(var(--w,0) * 45ms)}
+
+/* ── 5. Pasar el mouse y presionar (solo en equipos con mouse) ── */
+html.mo :is(.kpi-card,.chart-card,.aud-card,.pace-card){
+  transition:translate .5s var(--mo-spring),transform .5s var(--mo-spring),box-shadow .35s ease,border-color .3s ease}
+html.mo .kpi-icon{transition:rotate .55s var(--mo-spring),scale .55s var(--mo-spring)}
+html.mo .nav-item .nav-ico{display:inline-block;transition:translate .4s var(--mo-spring),scale .4s var(--mo-spring)}
+html.mo :is(.nav-item,#btnModo,#mes-selector button,#login-card button,.tab-btn){
+  transition:scale .2s var(--mo-spring),translate .35s var(--mo-spring),background-color .25s ease,color .25s ease,
+    border-color .25s ease,box-shadow .25s ease}
+@media (hover:hover){
+  html.mo :is(.kpi-card,.chart-card,.aud-card,.pace-card):hover{transform:none;translate:0 -4px}
+  html.mo .kpi-card:hover .kpi-icon{rotate:-10deg;scale:1.12}
+  html.mo .nav-item:hover .nav-ico{translate:2px 0;scale:1.14}
+  html.mo :is(#mes-selector button,.tab-btn,.toggle-btn):hover{translate:0 -1px}
+  html.mo #btnModo:hover{scale:1.08}
+}
+html.mo button:active,html.mo #btnModo:active{scale:.95}
+html.mo td{transition:background-color .2s ease}
+
+/* ── 6. Opción activa del menú: una píldora que se desliza de una opción a otra ── */
+html.mo .nav-list{position:relative}
+html.mo .nav-list .nav-item{position:relative;z-index:1}
+.mo-pill{position:absolute;left:0;top:0;width:0;height:0;z-index:0;pointer-events:none;opacity:0;border-radius:14px;
+  background:rgba(255,255,255,.92);box-shadow:0 6px 18px -8px rgba(0,0,0,.6);
+  transition:translate .55s var(--mo-spring),width .45s var(--mo-out),height .45s var(--mo-out),opacity .25s ease,background-color .3s ease}
+html[data-modo="dia"] .mo-pill{background:#1E1E1E;box-shadow:0 8px 18px -10px rgba(30,30,30,.55)}
+html.mo-pill-on .nav-list .nav-item.active,html.mo-pill-on .nav-list .nav-item.gero-nav.active{background:transparent!important;box-shadow:none!important}
+html.mo-pill-on .nav-list .nav-item{transition:color .22s ease .06s,scale .2s var(--mo-spring),background-color .2s ease}
+@media (max-width:760px){.mo-pill{border-radius:16px}}
+
+/* ── 7. Barras de progreso que se llenan ── */
+@keyframes moFill{from{scale:0 1}to{scale:1 1}}
+html.mo .prog-fill,html.mo .pace-fill{transform-origin:left center;animation:moFill .95s var(--mo-out) backwards .18s}
+
+/* ── 8. Vida de fondo: el lienzo respira muy despacio ── */
+@keyframes moDrift{0%{transform:scale(1.03) translate3d(0,0,0)}50%{transform:scale(1.08) translate3d(-1.2%,-.8%,0)}
+  100%{transform:scale(1.04) translate3d(.8%,1%,0)}}
+html.mo body::before{animation:moDrift 40s ease-in-out infinite alternate}
+
+/* ── 9. Acceso: la tarjeta entra, el candado flota y la clave equivocada sacude ── */
+@keyframes moCard{from{opacity:0;translate:0 26px;scale:.96;filter:blur(8px)}to{opacity:1;translate:0 0;scale:1;filter:blur(0)}}
+@keyframes moBob{0%,100%{translate:0 0}50%{translate:0 -4px}}
+@keyframes moShake{10%,90%{translate:-2px 0}20%,80%{translate:4px 0}30%,50%,70%{translate:-8px 0}40%,60%{translate:8px 0}}
+html.mo body:not(.unlocked) #login-card{animation:moCard .8s var(--mo-out) backwards .1s}
+html.mo #login-card .ico{display:inline-block;animation:moBob 3.2s ease-in-out infinite}
+html.mo #login-card.mo-shake{animation:moShake .45s cubic-bezier(.36,.07,.19,.97) both}
+
+/* ── 10. Botón ☀️/🌙: el ícono gira al cambiar ── */
+@keyframes moSpin{from{rotate:-120deg;scale:.6}to{rotate:0deg;scale:1}}
+#btnModo.mo-spin{animation:moSpin .6s var(--mo-spring)}
+
+/* ── 11. Intro con el logo (una vez por pestaña) ── */
+html.mo-intro-pre .app{visibility:hidden}
+html.mo-intro-pre body::before{background:radial-gradient(120% 90% at 50% 45%,#3F7A89 0%,#2E5D78 48%,#1F3A5F 100%)!important;animation:none}
+#moIntro{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;cursor:pointer;overflow:hidden;
+  background:radial-gradient(120% 90% at 50% 45%,#3F7A89 0%,#2E5D78 48%,#1F3A5F 100%);color:#F4EDE3}
+#moIntro::before,#moIntro::after{content:"";position:absolute;left:50%;top:50%;width:240px;height:240px;margin:-150px 0 0 -120px;
+  border-radius:50%;border:1px solid rgba(244,237,227,.22);animation:moRing 1.7s var(--mo-out) backwards .1s}
+#moIntro::after{animation-delay:.38s;border-color:rgba(167,186,141,.30)}
+@keyframes moRing{from{scale:.35;opacity:0}35%{opacity:1}to{scale:1.9;opacity:0}}
+#moIntro .mo-i-wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:0 24px}
+#moIntro .mo-logo{width:88px;height:auto;overflow:visible;margin-bottom:6px;animation:moLogo 1s var(--mo-out) backwards}
+@keyframes moLogo{from{scale:.86;opacity:0}to{scale:1;opacity:1}}
+#moIntro .mo-logo path{fill:#F4EDE3;fill-opacity:0;stroke:#F4EDE3;stroke-width:.7;stroke-linejoin:round;
+  stroke-dasharray:var(--len,400);stroke-dashoffset:var(--len,400);
+  animation:moDraw .95s cubic-bezier(.65,0,.35,1) forwards,moFillIn .45s ease .62s forwards}
+@keyframes moDraw{to{stroke-dashoffset:0}}
+@keyframes moFillIn{to{fill-opacity:1;stroke-opacity:0}}
+#moIntro .mo-name{font-family:'Montserrat',system-ui,sans-serif!important;font-weight:600;font-size:24px;letter-spacing:.01em;line-height:1.1}
+#moIntro .mo-name span{display:inline-block;font-family:inherit!important;animation:moWord .6s var(--mo-out) backwards;
+  animation-delay:calc(.42s + var(--w,0) * 90ms)}
+#moIntro .mo-slogan{font-family:'Montserrat',system-ui,sans-serif!important;font-style:italic;font-weight:500;font-size:13.5px;
+  color:rgba(244,237,227,.86);animation:moWord .6s var(--mo-out) backwards .78s}
+#moIntro.mo-out{animation:moCurtain .7s cubic-bezier(.76,0,.24,1) forwards;pointer-events:none}
+#moIntro.mo-out .mo-i-wrap{animation:moWrapOut .45s var(--mo-in) forwards}
+@keyframes moCurtain{from{clip-path:inset(0 0 0 0 round 0)}to{clip-path:inset(0 0 100% 0 round 0 0 48px 48px)}}
+@keyframes moWrapOut{to{opacity:0;translate:0 -28px;filter:blur(4px)}}
+@media (max-width:760px){#moIntro .mo-logo{width:74px}#moIntro .mo-name{font-size:21px}}
+
+/* ── 12. Cambio de modo: el modo nuevo se revela en un círculo que crece desde el botón ── */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){z-index:2}
+
+}/* fin prefers-reduced-motion */
+
+/* ── 13. Teclado (accesibilidad): anillo visible en lo que tiene el foco ── */
+html :is(button,select,input,a,[tabindex]):focus-visible{outline:2px solid var(--acento,#3F7A89)!important;outline-offset:2px}
+</style>
+<script id="motion-haven-js">
+/* ══ Movimiento e interacción del tablero (5-dic-2026). Acompaña al bloque <style id="motion-haven">.
+   - Intro con el logo una vez por pestaña (clic o tecla para saltarla).
+   - Tarjetas, gráficas y tablas entran en cascada; las que están más abajo entran al llegar a ellas.
+   - Las cifras de los KPI cuentan desde cero y terminan exactamente en el texto original.
+   - Gráficas: barras que crecen en ola y líneas que suben. No se animan los colores (de ahí venía el error
+     "this._fn is not a function" que obligó a poner animation:false) y al terminar la entrada se apaga la
+     animación como antes, así que pasar el mouse sigue sin animar.
+   - De día (Haven), estilo de las gráficas: barras claras con la más reciente (o la mayor) rayada en Azul
+     Petróleo, esquinas redondas, rejilla punteada y tooltip marfil.
+   - Píldora que se desliza en el menú, título que entra por palabras y cambio de modo con un círculo.
+   Con prefers-reduced-motion no se anima nada. ══ */
+(function(){
+  var R = document.documentElement;
+  var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (!reduce) R.classList.add('mo');
+  function esDia(){ return R.getAttribute('data-modo') === 'dia'; }
+  function ss(k, v){ try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  var desbloqueado = false; try { desbloqueado = localStorage.getItem('eqdash_unlocked') === '1'; } catch (e) {}
+  var verIntro = !reduce && desbloqueado && !ss('eqdash_intro');
+  if (verIntro) { R.classList.add('mo-intro-pre'); setTimeout(function(){ R.classList.remove('mo-intro-pre'); }, 3500); }
+
+  /* ── Gráficas ─────────────────────────────────────────────────────────────── */
+  function animDe(ch){
+    var n = Math.max(1, ((ch.data && ch.data.labels) || []).length), paso = Math.min(55, 520 / n);
+    return { duration: ch.config.type === 'line' ? 1150 : 950, easing: 'easeOutQuart',
+      delay: function(c){ return (c.type !== 'data' || ch.__moDone) ? 0 : Math.round(c.dataIndex * paso + c.datasetIndex * 120); },
+      onComplete: function(){ ch.__moDone = true; if (ch.config && ch.config.options) ch.config.options.animation = false; } };
+  }
+  function rgbDe(c){
+    if (typeof c !== 'string') return null; var m;
+    if ((m = c.match(/^#([0-9a-f]{6})$/i))) { var v = parseInt(m[1], 16); return [v >> 16 & 255, v >> 8 & 255, v & 255]; }
+    if ((m = c.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/i))) return [+m[1], +m[2], +m[3]];
+    return null;
+  }
+  var tramas = {};
+  function trama(ch, rgb){
+    var k = rgb.join(','); if (tramas[k]) return tramas[k];
+    var t = document.createElement('canvas'), s = 10; t.width = t.height = s; var x = t.getContext('2d');
+    x.fillStyle = 'rgb(' + k + ')'; x.fillRect(0, 0, s, s);
+    x.strokeStyle = 'rgba(255,255,255,.34)'; x.lineWidth = 2.4;
+    [-s, 0, s].forEach(function(o){ x.beginPath(); x.moveTo(o, s); x.lineTo(o + s, 0); x.stroke(); });
+    return (tramas[k] = ch.ctx.createPattern(t, 'repeat'));
+  }
+  function moReplay(ch){
+    if (reduce || !ch || !ch.__moDone || !ch.config || !ch.config.options) return;
+    ch.__moDone = false; ch.config.options.animation = animDe(ch);
+    try { ch.reset(); ch.update(); } catch (e) { ch.__moDone = true; ch.config.options.animation = false; }
+  }
+  window.moReplayChart = moReplay;
+  if (window.Chart && Chart.register) {
+    Chart.register({ id: 'motionEntrada', beforeInit: function(ch){
+      var o = ch.config.options || (ch.config.options = {});
+      if (reduce) { o.animation = false; return; }
+      o.animation = animDe(ch);
+      o.animations = Object.assign({}, o.animations, { colors: false });
+      if (!esDia()) return;
+      // Estilo Haven: tooltip marfil y rejilla punteada (se fija al crear; renderAll() vuelve a crear las gráficas al cambiar de modo)
+      o.plugins = o.plugins || {}; var tt = o.plugins.tooltip = o.plugins.tooltip || {};
+      Object.assign(tt, { backgroundColor: '#FFFCF8', titleColor: '#77726A', bodyColor: '#1E1E1E', borderColor: 'rgba(30,30,30,.10)',
+        borderWidth: 1, padding: 12, cornerRadius: 14, caretSize: 6, boxPadding: 4, usePointStyle: true,
+        titleFont: { weight: '500', size: 11 }, bodyFont: { weight: '600', size: 12.5 } });
+      Object.keys(o.scales || {}).forEach(function(k){ var ax = o.scales[k]; if (!ax || typeof ax !== 'object') return;
+        ax.border = Object.assign({}, ax.border, { display: false, dash: [3, 5] }); });
+    }, beforeUpdate: function(ch){
+      if (!esDia()) return;
+      var tipo = ch.config.type, ds = (ch.data && ch.data.datasets) || [], labels = (ch.data && ch.data.labels) || [];
+      if (tipo === 'bar') {
+        ds.forEach(function(d){ if (typeof d.borderRadius !== 'object') d.borderRadius = Math.max(8, d.borderRadius || 0);
+          if (d.maxBarThickness === undefined) d.maxBarThickness = 46; });
+        if (ds.length !== 1) return;
+        var d = ds[0];
+        if (d.__moBase === undefined) {   // solo si toda la serie es de un color: así no se pierden colores con significado
+          var bg = d.backgroundColor, base = Array.isArray(bg) ? (bg.every(function(c){ return c === bg[0]; }) ? bg[0] : null) : bg;
+          d.__moBase = rgbDe(base) || null;
+        }
+        if (!d.__moBase) return;
+        var datos = d.data || [], n = datos.length; if (!n) return;
+        var fechas = labels.length && labels.every(function(l){ return /^\d{2}-\d{2}$/.test(String(l)); });
+        var hi = 0;
+        if (fechas) { for (var i = n - 1; i >= 0; i--) { if (+datos[i] > 0) { hi = i; break; } } }
+        else { for (var j = 1; j < n; j++) if (+datos[j] > +datos[hi]) hi = j; }
+        var rgb = d.__moBase, claro = 'rgba(' + rgb.join(',') + ',.24)', p = trama(ch, rgb);
+        d.backgroundColor = datos.map(function(_, k){ return k === hi ? p : claro; });
+        d.hoverBackgroundColor = datos.map(function(_, k){ return k === hi ? p : 'rgba(' + rgb.join(',') + ',.62)'; });
+        d.borderWidth = 0;
+      } else if (tipo === 'line') {
+        ds.forEach(function(d){ d.pointHoverRadius = 6; d.pointHoverBorderWidth = 3; d.pointHoverBorderColor = '#FFFCF8'; });
+      }
+    } });
+  }
+
+  /* ── Bloques que entran y cifras que cuentan ─────────────────────────────── */
+  var BLOQUES = '.kpi-card,.chart-card,.table-wrap,.pace-card,.aud-card,.aud-box,.card,#proyRow>div';
+  var vistos = new WeakSet();
+  var pendientesNum = [];
+  var io = null, ioNum = null;
+  function enVista(el){ var r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; }
+  function replayDentro(el){
+    if (!window.Chart || !Chart.getChart) return;
+    el.querySelectorAll('canvas').forEach(function(c){ var ch = Chart.getChart(c); if (ch) moReplay(ch); });
+  }
+  function marcar(raiz, cont){
+    if (reduce || !raiz || raiz.nodeType !== 1) return;
+    cont = cont || { i: 0 };
+    var lista = []; if (raiz.matches(BLOQUES)) lista.push(raiz);
+    lista.push.apply(lista, raiz.querySelectorAll(BLOQUES));
+    lista.forEach(function(el){
+      if (vistos.has(el)) return; vistos.add(el);
+      var p = el.parentElement && el.parentElement.closest(BLOQUES); if (p) return;   // solo el bloque de afuera
+      el.classList.add('mo-b'); el.style.setProperty('--i', Math.min(cont.i++, 9));
+      if (io) io.observe(el);
+    });
+    var nums = raiz.matches('.kpi-val,.pace-stat .val') ? [raiz] : [];
+    nums.push.apply(nums, raiz.querySelectorAll('.kpi-val,.pace-stat .val'));
+    nums.forEach(function(n){ if (ioNum) ioNum.observe(n); });
+  }
+  function textoNum(el){
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), t;
+    while ((t = w.nextNode())) if (/\d/.test(t.nodeValue)) return t;
+    return null;
+  }
+  function contar(el){
+    if (reduce || el.__moCnt) return;
+    var tn = textoNum(el); if (!tn) return;
+    var orig = tn.nodeValue, m = orig.match(/\d[\d,]*(?:\.\d+)?/); if (!m) return;
+    var tok = m[0], pre = orig.slice(0, m.index), post = orig.slice(m.index + tok.length);
+    if (/^[\/:\-]\d/.test(post) || /\d[\/:\-]$/.test(pre)) return;   // fechas y horas no
+    var meta = parseFloat(tok.replace(/,/g, '')); if (!isFinite(meta) || meta === 0) return;
+    var dec = (tok.split('.')[1] || '').length;
+    var f = new Intl.NumberFormat('es-MX', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: tok.indexOf(',') !== -1 });
+    var dur = 1150, t0 = 0, ultimo;
+    function fin(){ if (tn.nodeValue === ultimo) tn.nodeValue = orig; el.classList.remove('mo-counting'); el.__moCnt = 0; }
+    function paso(ts){
+      if (tn.nodeValue !== ultimo) { el.classList.remove('mo-counting'); el.__moCnt = 0; return; }  // alguien cambió el texto
+      if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / dur), e = p >= 1 ? 1 : 1 - Math.pow(2, -10 * p);
+      if (p < 1) { ultimo = tn.nodeValue = pre + f.format(meta * e) + post; el.__moCnt = requestAnimationFrame(paso); }
+      else fin();
+    }
+    el.classList.add('mo-counting');
+    ultimo = tn.nodeValue = pre + f.format(0) + post;
+    el.__moCnt = setTimeout(function(){ el.__moCnt = requestAnimationFrame(paso); }, 110);
+    setTimeout(function(){ if (el.__moCnt) fin(); }, dur + 1500);   // por si la pestaña no pinta (rAF en pausa)
+  }
+  function rearmar(panel){
+    if (reduce || !panel) return;
+    marcar(panel);
+    panel.querySelectorAll('.mo-b').forEach(function(el){ if (!el.classList.contains('mo-wait')) { io.unobserve(el); io.observe(el); } });
+    panel.querySelectorAll('.kpi-val,.pace-stat .val').forEach(function(n){ ioNum.unobserve(n); ioNum.observe(n); });
+    if (window.Chart && Chart.getChart) panel.querySelectorAll('canvas').forEach(function(c){
+      var ch = Chart.getChart(c); if (ch && c.offsetParent && enVista(c)) moReplay(ch); });
+  }
+
+  /* ── Título por palabras y píldora del menú ──────────────────────────────── */
+  function palabras(h){
+    if (reduce || !h) return;
+    var t = h.textContent, k = 0; h.textContent = '';
+    t.split(/(\s+)/).forEach(function(w){
+      if (!w) return;
+      if (/^\s+$/.test(w)) { h.appendChild(document.createTextNode(w)); return; }
+      var s = document.createElement('span'); s.className = 'mo-w'; s.style.setProperty('--w', k++); s.textContent = w; h.appendChild(s);
+    });
+  }
+  function pildora(){
+    if (reduce) return;
+    document.querySelectorAll('.nav-list').forEach(function(nl){
+      var p = nl.querySelector(':scope > .mo-pill');
+      if (!p) { p = document.createElement('span'); p.className = 'mo-pill'; p.setAttribute('aria-hidden', 'true'); nl.insertBefore(p, nl.firstChild); }
+      var a = nl.querySelector('.nav-item.active');
+      if (!a || !a.offsetParent) { p.style.opacity = '0'; return; }
+      var oculto = p.style.opacity !== '1';
+      if (oculto) p.style.transition = 'none';
+      p.style.width = a.offsetWidth + 'px'; p.style.height = a.offsetHeight + 'px';
+      p.style.translate = a.offsetLeft + 'px ' + a.offsetTop + 'px';
+      if (oculto) { void p.offsetWidth; p.style.transition = ''; }
+      p.style.opacity = '1';
+    });
+    R.classList.add('mo-pill-on');
+  }
+
+  /* ── Intro ───────────────────────────────────────────────────────────────── */
+  function intro(alSalir){
+    var svg = document.querySelector('.sidebar-brand .logo-circle svg path');
+    var d = document.createElement('div'); d.id = 'moIntro'; d.setAttribute('aria-hidden', 'true');
+    d.innerHTML = '<div class="mo-i-wrap"><svg class="mo-logo" viewBox="0 0 53 62"><path d="' + (svg ? svg.getAttribute('d') : '') + '"/></svg>'
+      + '<div class="mo-name"><span style="--w:0">Equilibrio</span> <span style="--w:1">Total</span></div>'
+      + '<div class="mo-slogan">Todos merecen vivir sin dolor.</div></div>';
+    document.body.appendChild(d);
+    R.classList.remove('mo-intro-pre');
+    try { var pth = d.querySelector('path'); pth.style.setProperty('--len', Math.ceil(pth.getTotalLength())); } catch (e) {}
+    var hecho = false;
+    function salir(){
+      if (hecho) return; hecho = true;
+      document.removeEventListener('keydown', salir);
+      d.classList.add('mo-out'); setTimeout(alSalir, 160); setTimeout(function(){ d.remove(); }, 800);
+    }
+    d.addEventListener('click', salir); document.addEventListener('keydown', salir);
+    setTimeout(salir, 1450);
+  }
+
+  /* ── Arranque y salida al tablero ─────────────────────────────────────────── */
+  function soltar(){
+    R.classList.add('mo-shell'); R.classList.remove('mo-hold');
+    setTimeout(function(){ R.classList.remove('mo-shell'); }, 1900);
+    var lista = pendientesNum.splice(0); lista.forEach(function(n, i){ setTimeout(function(){ contar(n); }, 120 + i * 30); });
+    var panel = document.querySelector('.tab-panel.active');
+    if (panel && window.Chart && Chart.getChart) setTimeout(function(){
+      panel.querySelectorAll('canvas').forEach(function(c){ var ch = Chart.getChart(c); if (ch && enVista(c)) moReplay(ch); }); }, 180);
+    pildora();
+  }
+  function entrar(){
+    if (reduce) return;
+    if (!ss('eqdash_intro')) { ss('eqdash_intro', '1'); R.classList.add('mo-hold'); intro(soltar); setTimeout(function(){ R.classList.remove('mo-hold'); }, 5000); }
+    else soltar();
+  }
+
+  function arranque(){
+    if (reduce) { R.classList.remove('mo-intro-pre'); return; }
+    io = new IntersectionObserver(function(entries){
+      var k = 0;
+      entries.forEach(function(e){
+        var el = e.target;
+        if (e.isIntersecting) {
+          if (el.classList.contains('mo-wait')) { el.style.setProperty('--i', Math.min(k++, 6)); el.classList.remove('mo-wait'); replayDentro(el); }
+          io.unobserve(el);
+        } else if (!el.classList.contains('mo-wait')) el.classList.add('mo-wait');
+      });
+    }, { rootMargin: '0px 0px -5% 0px', threshold: 0.01 });
+    ioNum = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        ioNum.unobserve(e.target);
+        if (R.classList.contains('mo-hold')) pendientesNum.push(e.target); else contar(e.target);
+      });
+    }, { threshold: 0.35 });
+    var content = document.querySelector('.content');
+    if (content) {
+      marcar(content);
+      new MutationObserver(function(recs){
+        var cont = { i: 0 };
+        recs.forEach(function(r){ r.addedNodes.forEach(function(n){ if (n.nodeType === 1) marcar(n, cont); }); });
+      }).observe(content, { childList: true, subtree: true });
+    }
+    document.querySelectorAll('.nav-item').forEach(function(b, i){ b.style.setProperty('--n', Math.min(i, 16)); });
+    palabras(document.getElementById('topbarTitle'));
+
+    // Cambio de pestaña: título por palabras, píldora y re-entrada de lo visible
+    if (typeof window.switchTab === 'function') {
+      var _sw = window.switchTab;
+      window.switchTab = function(id, btn){
+        var r = _sw.apply(this, arguments);
+        palabras(document.getElementById('topbarTitle'));
+        pildora();
+        if (btn && innerWidth <= 760 && btn.scrollIntoView) btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+        var panel = document.getElementById('tab-' + id);
+        setTimeout(function(){ rearmar(panel); }, 80);
+        return r;
+      };
+    }
+    // Acceso: si la clave es buena entra con la intro; si no, la tarjeta sacude
+    if (typeof window.intentarLogin === 'function') {
+      var _il = window.intentarLogin;
+      window.intentarLogin = function(){
+        var antes = document.body.classList.contains('unlocked');
+        var r = _il.apply(this, arguments);
+        if (!antes && document.body.classList.contains('unlocked')) entrar();
+        else if (!document.body.classList.contains('unlocked')) {
+          var c = document.getElementById('login-card'); if (c) { c.classList.remove('mo-shake'); void c.offsetWidth; c.classList.add('mo-shake'); }
+        }
+        return r;
+      };
+    }
+    // Botón ☀️/🌙: el modo nuevo se revela en un círculo desde el botón (View Transitions, donde exista)
+    document.addEventListener('click', function(e){
+      var b = e.target && e.target.closest ? e.target.closest('#btnModo') : null;
+      if (!b || typeof b.onclick !== 'function') return;
+      b.classList.remove('mo-spin'); void b.offsetWidth; b.classList.add('mo-spin');
+      if (!document.startViewTransition || document.visibilityState !== 'visible') return;
+      e.stopPropagation(); e.preventDefault();
+      setTimeout(function(){ R.classList.remove('mo-quiet'); }, 3000);   // por si la transición no termina
+      var q = b.getBoundingClientRect(), x = q.left + q.width / 2, y = q.top + q.height / 2;
+      var rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      R.classList.add('mo-quiet');
+      var vt = document.startViewTransition(function(){ b.onclick.call(b); });
+      vt.ready.then(function(){
+        R.animate({ clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + rad + 'px at ' + x + 'px ' + y + 'px)'] },
+          { duration: 760, easing: 'cubic-bezier(.22,1,.36,1)', pseudoElement: '::view-transition-new(root)' });
+      }).catch(function(){});
+      vt.finished.then(function(){ pildora(); }).catch(function(){}).then(function(){ setTimeout(function(){ R.classList.remove('mo-quiet'); }, 700); });
+    }, true);
+    addEventListener('resize', function(){ clearTimeout(pildora._t); pildora._t = setTimeout(pildora, 120); });
+
+    if (document.body.classList.contains('unlocked')) entrar();
+    else R.classList.remove('mo-intro-pre');
+    requestAnimationFrame(pildora);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arranque); else arranque();
+})();
+</script>
 </head>
 <body>
 
