@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "05/12/2026 03:03",
+ "actualizado": "05/12/2026 03:27",
  "periodo": "2026-12-01 a 2026-12-05",
  "diagnostico": [],
  "exitosos": [
@@ -35,7 +35,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.27,
-   "gasto": 4618,
+   "gasto": 4622,
    "leads": 196,
    "cpl": 24
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.23,
-   "gasto": 661,
+   "gasto": 662,
    "leads": 24,
    "cpl": 28
   },
@@ -53,7 +53,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.21,
-   "gasto": 596,
+   "gasto": 597,
    "leads": 21,
    "cpl": 28
   },
@@ -61,7 +61,7 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautitlan",
    "ad": "VID_ ESPALDA CIATICA _ OCT - 16 OCT",
    "adset": "Directo",
-   "freq": 1.23,
+   "freq": 1.24,
    "gasto": 563,
    "leads": 20,
    "cpl": 28
@@ -71,7 +71,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.14,
-   "gasto": 1063,
+   "gasto": 1064,
    "leads": 35,
    "cpl": 30
   },
@@ -79,8 +79,8 @@ window.FATIGA_DATA = {
    "cuenta": "Valle Dorado",
    "ad": "VID_QUIRO ESPALDA",
    "adset": "ESPALDA",
-   "freq": 1.19,
-   "gasto": 791,
+   "freq": 1.2,
+   "gasto": 792,
    "leads": 24,
    "cpl": 33
   },
@@ -107,7 +107,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.3,
-   "gasto": 1518,
+   "gasto": 1519,
    "leads": 42,
    "cpl": 36
   },
@@ -115,8 +115,8 @@ window.FATIGA_DATA = {
    "cuenta": "Pachuca",
    "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
    "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
-   "freq": 1.29,
-   "gasto": 1744,
+   "freq": 1.3,
+   "gasto": 1745,
    "leads": 48,
    "cpl": 36
   },
@@ -134,7 +134,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN EXITOSO",
    "adset": "HOMBRO",
    "freq": 1.17,
-   "gasto": 2801,
+   "gasto": 2803,
    "leads": 74,
    "cpl": 38
   },
@@ -142,8 +142,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "VID - NEURO PADECIMIENTO - OCT",
    "adset": "Neuropatia",
-   "freq": 1.29,
-   "gasto": 2582,
+   "freq": 1.28,
+   "gasto": 2586,
    "leads": 68,
    "cpl": 38
   },
@@ -152,7 +152,7 @@ window.FATIGA_DATA = {
    "ad": "EST - HOMBRO JUN · WA",
    "adset": "Hombro",
    "freq": 1.21,
-   "gasto": 2686,
+   "gasto": 2688,
    "leads": 70,
    "cpl": 38
   },
@@ -161,7 +161,7 @@ window.FATIGA_DATA = {
    "ad": "EST - RODILLA - OCT - 6 OCT",
    "adset": "RODILLA",
    "freq": 1.44,
-   "gasto": 4603,
+   "gasto": 4604,
    "leads": 118,
    "cpl": 39
   },
@@ -170,7 +170,7 @@ window.FATIGA_DATA = {
    "ad": "NEZA V1 ORIGINAL - 10 NOV",
    "adset": "NEZA ZONA 25-65+",
    "freq": 1.26,
-   "gasto": 5314,
+   "gasto": 5320,
    "leads": 138,
    "cpl": 39
   },
@@ -188,7 +188,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO SINTOMAS - OCT",
    "adset": "Neuropatia",
    "freq": 1.13,
-   "gasto": 601,
+   "gasto": 602,
    "leads": 15,
    "cpl": 40
   },
@@ -206,7 +206,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "adset": "Publicación: \"Si eres de Valle Dorado, 📍\"",
    "freq": 1.19,
-   "gasto": 1768,
+   "gasto": 1769,
    "leads": 42,
    "cpl": 42
   },
@@ -224,7 +224,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.41,
-   "gasto": 927,
+   "gasto": 928,
    "leads": 21,
    "cpl": 44
   }
