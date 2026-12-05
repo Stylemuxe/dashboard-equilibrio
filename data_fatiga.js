@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "05/12/2026 11:25",
+ "actualizado": "05/12/2026 12:22",
  "periodo": "2026-12-01 a 2026-12-05",
  "diagnostico": [],
  "exitosos": [
@@ -8,16 +8,16 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.18,
-   "gasto": 753,
-   "leads": 155,
+   "gasto": 766,
+   "leads": 156,
    "cpl": 5
   },
   {
    "cuenta": "Gerontologia",
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
-   "freq": 1.37,
-   "gasto": 582,
+   "freq": 1.38,
+   "gasto": 586,
    "leads": 85,
    "cpl": 7
   },
@@ -26,72 +26,81 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.14,
-   "gasto": 665,
+   "gasto": 697,
    "leads": 48,
-   "cpl": 14
+   "cpl": 15
+  },
+  {
+   "cuenta": "Cuautitlan",
+   "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
+   "adset": "Directo",
+   "freq": 1.27,
+   "gasto": 504,
+   "leads": 28,
+   "cpl": 18
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.3,
-   "gasto": 5064,
-   "leads": 222,
+   "freq": 1.31,
+   "gasto": 5192,
+   "leads": 230,
    "cpl": 23
   },
   {
    "cuenta": "Cuautitlan",
    "ad": "VID_ ESPALDA CIATICA _ OCT - 16 OCT",
    "adset": "Directo",
-   "freq": 1.24,
-   "gasto": 605,
+   "freq": 1.25,
+   "gasto": 616,
    "leads": 24,
-   "cpl": 25
+   "cpl": 26
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 675,
+   "gasto": 677,
    "leads": 24,
-   "cpl": 28
-  },
-  {
-   "cuenta": "Tepeyac",
-   "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
-   "adset": "Neuropatia",
-   "freq": 1.23,
-   "gasto": 625,
-   "leads": 22,
    "cpl": 28
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.15,
-   "gasto": 1133,
+   "freq": 1.16,
+   "gasto": 1136,
    "leads": 39,
    "cpl": 29
   },
   {
-   "cuenta": "Valle Dorado",
-   "ad": "VID_QUIRO ESPALDA",
-   "adset": "ESPALDA",
-   "freq": 1.2,
-   "gasto": 811,
-   "leads": 25,
-   "cpl": 32
+   "cuenta": "Tepeyac",
+   "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
+   "adset": "Neuropatia",
+   "freq": 1.23,
+   "gasto": 636,
+   "leads": 22,
+   "cpl": 29
   },
   {
    "cuenta": "Claveria",
    "ad": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "adset": "Publicación: \"¿El dolor de espalda está afectando tu día a día? 😣\"",
    "freq": 1.19,
-   "gasto": 617,
-   "leads": 18,
-   "cpl": 34
+   "gasto": 627,
+   "leads": 19,
+   "cpl": 33
+  },
+  {
+   "cuenta": "Valle Dorado",
+   "ad": "VID_QUIRO ESPALDA",
+   "adset": "ESPALDA",
+   "freq": 1.21,
+   "gasto": 835,
+   "leads": 25,
+   "cpl": 33
   },
   {
    "cuenta": "Laura (sedes)",
@@ -106,17 +115,26 @@ window.FATIGA_DATA = {
    "cuenta": "San Juan del Rio",
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "Neuropatia - Check",
-   "freq": 1.33,
-   "gasto": 525,
+   "freq": 1.34,
+   "gasto": 532,
    "leads": 15,
    "cpl": 35
+  },
+  {
+   "cuenta": "Promo/Compl.",
+   "ad": "VID - CERVICALGIA - OCT - Copia",
+   "adset": "PROMOCIONES EDOMEX - Copia",
+   "freq": 1.27,
+   "gasto": 569,
+   "leads": 16,
+   "cpl": 36
   },
   {
    "cuenta": "Pachuca",
    "ad": "Anuncio Campaña de mensajes personalizada 8/8/2026",
    "adset": "Conjunto de anuncios Campaña de mensajes personalizada 8/8/2026",
    "freq": 1.3,
-   "gasto": 1761,
+   "gasto": 1764,
    "leads": 49,
    "cpl": 36
   },
@@ -125,17 +143,8 @@ window.FATIGA_DATA = {
    "ad": "VID_ CIATICA _ SEP _ OCT - 3 OCT",
    "adset": "Espalda",
    "freq": 1.3,
-   "gasto": 1543,
+   "gasto": 1544,
    "leads": 42,
-   "cpl": 37
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "VID - CERVICALGIA - OCT - Copia",
-   "adset": "PROMOCIONES EDOMEX - Copia",
-   "freq": 1.27,
-   "gasto": 551,
-   "leads": 15,
    "cpl": 37
   },
   {
@@ -143,43 +152,34 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "adset": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
    "freq": 1.17,
-   "gasto": 1656,
+   "gasto": 1657,
    "leads": 45,
    "cpl": 37
-  },
-  {
-   "cuenta": "Tepeyac",
-   "ad": "EST - HOMBRO JUN · WA",
-   "adset": "Hombro",
-   "freq": 1.2,
-   "gasto": 3012,
-   "leads": 79,
-   "cpl": 38
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "VID - IRVIN EXITOSO",
-   "adset": "HOMBRO",
-   "freq": 1.17,
-   "gasto": 2881,
-   "leads": 74,
-   "cpl": 39
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "EST - RODILLA - OCT - 6 OCT",
    "adset": "RODILLA",
    "freq": 1.45,
-   "gasto": 4856,
-   "leads": 124,
+   "gasto": 4921,
+   "leads": 129,
+   "cpl": 38
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "VID - IRVIN EXITOSO",
+   "adset": "HOMBRO",
+   "freq": 1.18,
+   "gasto": 2896,
+   "leads": 75,
    "cpl": 39
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "VID - NEURO SINTOMAS - OCT",
    "adset": "Neuropatia",
-   "freq": 1.13,
-   "gasto": 622,
+   "freq": 1.14,
+   "gasto": 623,
    "leads": 16,
    "cpl": 39
   },
@@ -188,8 +188,17 @@ window.FATIGA_DATA = {
    "ad": "NEZA V1 ORIGINAL - 10 NOV",
    "adset": "NEZA ZONA 25-65+",
    "freq": 1.27,
-   "gasto": 5797,
-   "leads": 150,
+   "gasto": 5925,
+   "leads": 152,
+   "cpl": 39
+  },
+  {
+   "cuenta": "Tepeyac",
+   "ad": "EST - HOMBRO JUN · WA",
+   "adset": "Hombro",
+   "freq": 1.2,
+   "gasto": 3112,
+   "leads": 80,
    "cpl": 39
   },
   {
@@ -197,17 +206,8 @@ window.FATIGA_DATA = {
    "ad": "VID_ RODILLA GENERAL _ SEP _ OCT",
    "adset": "Rodilla",
    "freq": 1.31,
-   "gasto": 647,
+   "gasto": 648,
    "leads": 16,
-   "cpl": 40
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "VID - NEURO PADECIMIENTO - OCT",
-   "adset": "Neuropatia",
-   "freq": 1.29,
-   "gasto": 2880,
-   "leads": 72,
    "cpl": 40
   },
   {
@@ -215,17 +215,17 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.42,
-   "gasto": 993,
-   "leads": 24,
-   "cpl": 41
+   "gasto": 1007,
+   "leads": 25,
+   "cpl": 40
   },
   {
-   "cuenta": "Claveria",
-   "ad": "CLAVERÍA V5 CAMA 3D VOZ RENATA - 27 NOV",
-   "adset": "NUEVOS 26 NOV · 7 KM 25-65+",
-   "freq": 1.38,
-   "gasto": 1573,
-   "leads": 38,
+   "cuenta": "Promo/Compl.",
+   "ad": "VID - NEURO PADECIMIENTO - OCT",
+   "adset": "Neuropatia",
+   "freq": 1.29,
+   "gasto": 2982,
+   "leads": 72,
    "cpl": 41
   }
  ],
