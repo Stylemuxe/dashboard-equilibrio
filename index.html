@@ -508,10 +508,11 @@ th{color:var(--petroleo)}
   var q = (location.search.match(/[?&]temporada=(invierno|primavera|verano|otono)/) || [])[1];
   var r = document.documentElement; r.setAttribute('data-temporada', q || t);
   r.setAttribute('data-hora', h >= 19 || h < 7 ? 'noche' : 'dia');
-  /* modo día / noche: ?modo= > el que eligió el usuario (localStorage) > según la hora */
+  /* modo día / noche: ?modo= > el que eligió el usuario con el botón (localStorage) > día.
+     5-dic-2026: el usuario pidió el modo día siempre por defecto, sin importar la hora. */
   var qm = (location.search.match(/[?&]modo=(dia|noche)/) || [])[1], g = null;
   try { g = localStorage.getItem('eqdash_modo'); } catch (e) {}
-  r.setAttribute('data-modo', qm || g || (h >= 7 && h < 19 ? 'dia' : 'noche'));
+  r.setAttribute('data-modo', qm || g || 'dia');
   /* colores de Sedes / Franquicias según modo y temporada, leídos al dibujar (los paneles les agregan transparencia en hex) */
   function cv(n, d){ var v = getComputedStyle(r).getPropertyValue(n).trim(); return /^#[0-9a-fA-F]{6}$/.test(v) ? v : d; }
   window.colAcento = function(){ return cv('--acento', '#8EC5FF'); };
