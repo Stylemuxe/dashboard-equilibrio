@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 08:46",
+ "actualizado": "07/12/2026 09:18",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6373,
+   "gasto": 6375,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -31,7 +31,7 @@ window.FATIGA_DATA = {
    "adset": "HOMBRO",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.22,
-   "gasto": 2185,
+   "gasto": 2186,
    "leads": 15,
    "cpl": 146,
    "pct_nuevos": 35,
@@ -45,8 +45,8 @@ window.FATIGA_DATA = {
    "ad": "ECATEPEC GRAN INAUGURACION - 18 NOV",
    "adset": "Imagen Gerontologia - ECATEPEC",
    "freq": 1.28,
-   "gasto": 537,
-   "leads": 132,
+   "gasto": 539,
+   "leads": 135,
    "cpl": 4
   },
   {
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.22,
-   "gasto": 1004,
+   "gasto": 1005,
    "leads": 194,
    "cpl": 5
   },
@@ -63,7 +63,7 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
    "freq": 1.42,
-   "gasto": 751,
+   "gasto": 752,
    "leads": 100,
    "cpl": 8
   },
@@ -72,7 +72,7 @@ window.FATIGA_DATA = {
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
    "freq": 1.24,
-   "gasto": 681,
+   "gasto": 684,
    "leads": 71,
    "cpl": 10
   },
@@ -81,16 +81,16 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.19,
-   "gasto": 1861,
-   "leads": 120,
+   "gasto": 1898,
+   "leads": 121,
    "cpl": 16
   },
   {
    "cuenta": "Queretaro",
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
-   "freq": 1.36,
-   "gasto": 789,
+   "freq": 1.35,
+   "gasto": 796,
    "leads": 41,
    "cpl": 19
   },
@@ -98,8 +98,8 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautitlan",
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
-   "freq": 1.33,
-   "gasto": 756,
+   "freq": 1.34,
+   "gasto": 758,
    "leads": 37,
    "cpl": 20
   },
@@ -108,16 +108,16 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.26,
-   "gasto": 674,
+   "gasto": 678,
    "leads": 30,
-   "cpl": 22
+   "cpl": 23
   },
   {
    "cuenta": "Claveria",
    "ad": "VID_HOMBRO OLI MARZO",
    "adset": "HOMBRO - CHECK",
    "freq": 1.19,
-   "gasto": 602,
+   "gasto": 603,
    "leads": 25,
    "cpl": 24
   },
@@ -126,25 +126,25 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.36,
-   "gasto": 9037,
-   "leads": 355,
-   "cpl": 25
+   "gasto": 9116,
+   "leads": 356,
+   "cpl": 26
   },
   {
    "cuenta": "Queretaro",
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ OCT - 10 OCT",
    "adset": "NEUROPATIA",
    "freq": 1.41,
-   "gasto": 522,
+   "gasto": 524,
    "leads": 19,
-   "cpl": 27
+   "cpl": 28
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.09,
-   "gasto": 573,
+   "gasto": 581,
    "leads": 20,
    "cpl": 29
   },
@@ -153,17 +153,8 @@ window.FATIGA_DATA = {
    "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
    "adset": "XOCHIMILCO ZONA 25-65+",
    "freq": 1.3,
-   "gasto": 1147,
-   "leads": 39,
-   "cpl": 29
-  },
-  {
-   "cuenta": "Cuautitlan",
-   "ad": "EST _ CIATICA V1 _ 14 MAY -",
-   "adset": "Directo",
-   "freq": 1.21,
-   "gasto": 647,
-   "leads": 22,
+   "gasto": 1162,
+   "leads": 40,
    "cpl": 29
   },
   {
@@ -171,7 +162,7 @@ window.FATIGA_DATA = {
    "ad": "VID_HOMBNICO_JUL",
    "adset": "HOMBRO",
    "freq": 1.14,
-   "gasto": 1437,
+   "gasto": 1442,
    "leads": 49,
    "cpl": 29
   },
@@ -180,7 +171,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLÁS ROMERO RN3 NEUROPATÍA Y CIRCULACIÓN - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.42,
-   "gasto": 823,
+   "gasto": 824,
    "leads": 28,
    "cpl": 29
   },
@@ -189,8 +180,8 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.15,
-   "gasto": 1592,
-   "leads": 53,
+   "gasto": 1622,
+   "leads": 54,
    "cpl": 30
   },
   {
@@ -198,7 +189,7 @@ window.FATIGA_DATA = {
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
    "freq": 1.48,
-   "gasto": 945,
+   "gasto": 951,
    "leads": 32,
    "cpl": 30
   },
@@ -207,7 +198,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ SEP _ OCT",
    "adset": "NEUROPATIA - CHECK",
    "freq": 1.5,
-   "gasto": 683,
+   "gasto": 685,
    "leads": 22,
    "cpl": 31
   },
@@ -215,8 +206,8 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
-   "freq": 1.29,
-   "gasto": 791,
+   "freq": 1.28,
+   "gasto": 802,
    "leads": 24,
    "cpl": 33
   },
@@ -225,7 +216,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 854,
+   "gasto": 855,
    "leads": 26,
    "cpl": 33
   },
@@ -234,9 +225,9 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.28,
-   "gasto": 736,
+   "gasto": 737,
    "leads": 22,
-   "cpl": 33
+   "cpl": 34
   },
   {
    "cuenta": "Laura (sedes)",
@@ -249,6 +240,15 @@ window.FATIGA_DATA = {
   },
   {
    "cuenta": "Promo/Compl.",
+   "ad": "VID - NEURO SINTOMAS - OCT",
+   "adset": "Neuropatia",
+   "freq": 1.18,
+   "gasto": 821,
+   "leads": 23,
+   "cpl": 36
+  },
+  {
+   "cuenta": "Promo/Compl.",
    "ad": "ECATEPEC V3 TESTIMONIO - 12 NOV",
    "adset": "ECATEPEC ZONA 25-65+",
    "freq": 1.25,
@@ -257,12 +257,12 @@ window.FATIGA_DATA = {
    "cpl": 36
   },
   {
-   "cuenta": "Laura (sedes)",
-   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
-   "adset": "Hombro",
-   "freq": 1.48,
-   "gasto": 1606,
-   "leads": 43,
+   "cuenta": "Valle Dorado",
+   "ad": "VID_QUIRO ESPALDA",
+   "adset": "ESPALDA",
+   "freq": 1.23,
+   "gasto": 1643,
+   "leads": 44,
    "cpl": 37
   }
  ],
