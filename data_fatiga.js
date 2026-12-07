@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 04:22",
+ "actualizado": "07/12/2026 05:20",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6358,
+   "gasto": 6362,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -45,7 +45,7 @@ window.FATIGA_DATA = {
    "ad": "ECATEPEC GRAN INAUGURACION - 18 NOV",
    "adset": "Imagen Gerontologia - ECATEPEC",
    "freq": 1.27,
-   "gasto": 524,
+   "gasto": 525,
    "leads": 129,
    "cpl": 4
   },
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.22,
-   "gasto": 1000,
+   "gasto": 1001,
    "leads": 194,
    "cpl": 5
   },
@@ -81,7 +81,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.18,
-   "gasto": 1765,
+   "gasto": 1768,
    "leads": 117,
    "cpl": 15
   },
@@ -99,7 +99,7 @@ window.FATIGA_DATA = {
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.33,
-   "gasto": 755,
+   "gasto": 756,
    "leads": 37,
    "cpl": 20
   },
@@ -108,7 +108,7 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.25,
-   "gasto": 661,
+   "gasto": 662,
    "leads": 30,
    "cpl": 22
   },
@@ -126,7 +126,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.35,
-   "gasto": 8824,
+   "gasto": 8835,
    "leads": 348,
    "cpl": 25
   },
@@ -162,7 +162,7 @@ window.FATIGA_DATA = {
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
    "freq": 1.47,
-   "gasto": 930,
+   "gasto": 931,
    "leads": 32,
    "cpl": 29
   },
@@ -171,7 +171,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
    "freq": 1.21,
-   "gasto": 646,
+   "gasto": 647,
    "leads": 22,
    "cpl": 29
   },
@@ -216,7 +216,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.28,
-   "gasto": 770,
+   "gasto": 771,
    "leads": 24,
    "cpl": 32
   },
@@ -225,7 +225,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 838,
+   "gasto": 840,
    "leads": 26,
    "cpl": 32
   },
@@ -243,7 +243,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.47,
-   "gasto": 1549,
+   "gasto": 1552,
    "leads": 43,
    "cpl": 36
   },
@@ -261,7 +261,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO SINTOMAS - OCT",
    "adset": "Neuropatia",
    "freq": 1.18,
-   "gasto": 800,
+   "gasto": 802,
    "leads": 22,
    "cpl": 36
   }
