@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 03:20",
+ "actualizado": "07/12/2026 04:22",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6356,
+   "gasto": 6358,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.22,
-   "gasto": 999,
+   "gasto": 1000,
    "leads": 194,
    "cpl": 5
   },
@@ -81,7 +81,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.18,
-   "gasto": 1763,
+   "gasto": 1765,
    "leads": 117,
    "cpl": 15
   },
@@ -108,7 +108,7 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.25,
-   "gasto": 660,
+   "gasto": 661,
    "leads": 30,
    "cpl": 22
   },
@@ -126,7 +126,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.35,
-   "gasto": 8819,
+   "gasto": 8824,
    "leads": 348,
    "cpl": 25
   },
@@ -153,7 +153,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.15,
-   "gasto": 1520,
+   "gasto": 1521,
    "leads": 52,
    "cpl": 29
   },
@@ -176,21 +176,21 @@ window.FATIGA_DATA = {
    "cpl": 29
   },
   {
+   "cuenta": "Nicolas Romero",
+   "ad": "VID_HOMBNICO_JUL",
+   "adset": "HOMBRO",
+   "freq": 1.15,
+   "gasto": 1420,
+   "leads": 49,
+   "cpl": 29
+  },
+  {
    "cuenta": "Xochimilco",
    "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
    "adset": "XOCHIMILCO ZONA 25-65+",
    "freq": 1.29,
    "gasto": 1132,
    "leads": 38,
-   "cpl": 30
-  },
-  {
-   "cuenta": "Nicolas Romero",
-   "ad": "VID_HOMBNICO_JUL",
-   "adset": "HOMBRO",
-   "freq": 1.15,
-   "gasto": 1419,
-   "leads": 48,
    "cpl": 30
   },
   {
@@ -213,21 +213,21 @@ window.FATIGA_DATA = {
   },
   {
    "cuenta": "Laura (sedes)",
+   "ad": "EST _ CIATICA V2 _ 14 MAY",
+   "adset": "ESPALDA - CHECK",
+   "freq": 1.28,
+   "gasto": 770,
+   "leads": 24,
+   "cpl": 32
+  },
+  {
+   "cuenta": "Laura (sedes)",
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
    "gasto": 838,
    "leads": 26,
    "cpl": 32
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "EST _ CIATICA V2 _ 14 MAY",
-   "adset": "ESPALDA - CHECK",
-   "freq": 1.28,
-   "gasto": 770,
-   "leads": 23,
-   "cpl": 33
   },
   {
    "cuenta": "Tepeyac",
@@ -243,7 +243,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.47,
-   "gasto": 1547,
+   "gasto": 1549,
    "leads": 43,
    "cpl": 36
   },
