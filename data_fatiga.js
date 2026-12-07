@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 01:20",
+ "actualizado": "07/12/2026 02:21",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6349,
+   "gasto": 6355,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -31,7 +31,7 @@ window.FATIGA_DATA = {
    "adset": "HOMBRO",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.22,
-   "gasto": 2180,
+   "gasto": 2181,
    "leads": 15,
    "cpl": 145,
    "pct_nuevos": 34,
@@ -45,7 +45,7 @@ window.FATIGA_DATA = {
    "ad": "ECATEPEC GRAN INAUGURACION - 18 NOV",
    "adset": "Imagen Gerontologia - ECATEPEC",
    "freq": 1.27,
-   "gasto": 522,
+   "gasto": 524,
    "leads": 129,
    "cpl": 4
   },
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.22,
-   "gasto": 996,
+   "gasto": 999,
    "leads": 194,
    "cpl": 5
   },
@@ -72,7 +72,7 @@ window.FATIGA_DATA = {
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
    "freq": 1.24,
-   "gasto": 675,
+   "gasto": 676,
    "leads": 71,
    "cpl": 10
   },
@@ -81,8 +81,8 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.18,
-   "gasto": 1744,
-   "leads": 116,
+   "gasto": 1759,
+   "leads": 117,
    "cpl": 15
   },
   {
@@ -90,8 +90,8 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "freq": 1.35,
-   "gasto": 774,
-   "leads": 38,
+   "gasto": 775,
+   "leads": 39,
    "cpl": 20
   },
   {
@@ -107,10 +107,10 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.24,
-   "gasto": 649,
-   "leads": 28,
-   "cpl": 23
+   "freq": 1.25,
+   "gasto": 658,
+   "leads": 30,
+   "cpl": 22
   },
   {
    "cuenta": "Claveria",
@@ -126,8 +126,8 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.35,
-   "gasto": 8775,
-   "leads": 346,
+   "gasto": 8812,
+   "leads": 348,
    "cpl": 25
   },
   {
@@ -144,7 +144,7 @@ window.FATIGA_DATA = {
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.09,
-   "gasto": 555,
+   "gasto": 556,
    "leads": 20,
    "cpl": 28
   },
@@ -152,9 +152,9 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.16,
-   "gasto": 1502,
-   "leads": 51,
+   "freq": 1.15,
+   "gasto": 1518,
+   "leads": 52,
    "cpl": 29
   },
   {
@@ -162,7 +162,7 @@ window.FATIGA_DATA = {
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
    "freq": 1.47,
-   "gasto": 929,
+   "gasto": 930,
    "leads": 32,
    "cpl": 29
   },
@@ -180,7 +180,7 @@ window.FATIGA_DATA = {
    "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
    "adset": "XOCHIMILCO ZONA 25-65+",
    "freq": 1.3,
-   "gasto": 1123,
+   "gasto": 1130,
    "leads": 38,
    "cpl": 30
   },
@@ -189,7 +189,7 @@ window.FATIGA_DATA = {
    "ad": "VID_HOMBNICO_JUL",
    "adset": "HOMBRO",
    "freq": 1.15,
-   "gasto": 1413,
+   "gasto": 1418,
    "leads": 47,
    "cpl": 30
   },
@@ -207,7 +207,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ SEP _ OCT",
    "adset": "NEUROPATIA - CHECK",
    "freq": 1.5,
-   "gasto": 678,
+   "gasto": 681,
    "leads": 22,
    "cpl": 31
   },
@@ -216,7 +216,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 832,
+   "gasto": 838,
    "leads": 26,
    "cpl": 32
   },
@@ -225,7 +225,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.28,
-   "gasto": 768,
+   "gasto": 769,
    "leads": 23,
    "cpl": 33
   },
@@ -243,7 +243,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.47,
-   "gasto": 1542,
+   "gasto": 1546,
    "leads": 43,
    "cpl": 36
   },
@@ -261,7 +261,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEURO SINTOMAS - OCT",
    "adset": "Neuropatia",
    "freq": 1.18,
-   "gasto": 796,
+   "gasto": 800,
    "leads": 22,
    "cpl": 36
   }
