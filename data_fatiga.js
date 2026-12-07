@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 02:21",
+ "actualizado": "07/12/2026 03:20",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6355,
+   "gasto": 6356,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -81,7 +81,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.18,
-   "gasto": 1759,
+   "gasto": 1763,
    "leads": 117,
    "cpl": 15
   },
@@ -90,7 +90,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "freq": 1.35,
-   "gasto": 775,
+   "gasto": 776,
    "leads": 39,
    "cpl": 20
   },
@@ -108,7 +108,7 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.25,
-   "gasto": 658,
+   "gasto": 660,
    "leads": 30,
    "cpl": 22
   },
@@ -126,7 +126,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.35,
-   "gasto": 8812,
+   "gasto": 8819,
    "leads": 348,
    "cpl": 25
   },
@@ -144,7 +144,7 @@ window.FATIGA_DATA = {
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.09,
-   "gasto": 556,
+   "gasto": 557,
    "leads": 20,
    "cpl": 28
   },
@@ -153,7 +153,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.15,
-   "gasto": 1518,
+   "gasto": 1520,
    "leads": 52,
    "cpl": 29
   },
@@ -179,8 +179,8 @@ window.FATIGA_DATA = {
    "cuenta": "Xochimilco",
    "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
    "adset": "XOCHIMILCO ZONA 25-65+",
-   "freq": 1.3,
-   "gasto": 1130,
+   "freq": 1.29,
+   "gasto": 1132,
    "leads": 38,
    "cpl": 30
   },
@@ -189,8 +189,8 @@ window.FATIGA_DATA = {
    "ad": "VID_HOMBNICO_JUL",
    "adset": "HOMBRO",
    "freq": 1.15,
-   "gasto": 1418,
-   "leads": 47,
+   "gasto": 1419,
+   "leads": 48,
    "cpl": 30
   },
   {
@@ -198,7 +198,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLÁS ROMERO RN3 NEUROPATÍA Y CIRCULACIÓN - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.41,
-   "gasto": 817,
+   "gasto": 818,
    "leads": 27,
    "cpl": 30
   },
@@ -225,7 +225,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.28,
-   "gasto": 769,
+   "gasto": 770,
    "leads": 23,
    "cpl": 33
   },
@@ -243,7 +243,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
    "adset": "Hombro",
    "freq": 1.47,
-   "gasto": 1546,
+   "gasto": 1547,
    "leads": 43,
    "cpl": 36
   },
