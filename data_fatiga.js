@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "07/12/2026 07:23",
+ "actualizado": "07/12/2026 08:24",
  "periodo": "2026-12-01 a 2026-12-07",
  "diagnostico": [
   {
@@ -7,7 +7,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.42,
-   "gasto": 6369,
+   "gasto": 6372,
    "leads": 94,
    "cpl": 68,
    "pct_nuevos": 21,
@@ -31,10 +31,10 @@ window.FATIGA_DATA = {
    "adset": "HOMBRO",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.22,
-   "gasto": 2182,
+   "gasto": 2184,
    "leads": 15,
-   "cpl": 145,
-   "pct_nuevos": 34,
+   "cpl": 146,
+   "pct_nuevos": 35,
    "cpm1": 37,
    "cpm2": 49
   }
@@ -44,9 +44,9 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "ECATEPEC GRAN INAUGURACION - 18 NOV",
    "adset": "Imagen Gerontologia - ECATEPEC",
-   "freq": 1.27,
-   "gasto": 530,
-   "leads": 131,
+   "freq": 1.28,
+   "gasto": 535,
+   "leads": 132,
    "cpl": 4
   },
   {
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.22,
-   "gasto": 1002,
+   "gasto": 1003,
    "leads": 194,
    "cpl": 5
   },
@@ -63,7 +63,7 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
    "freq": 1.42,
-   "gasto": 749,
+   "gasto": 750,
    "leads": 100,
    "cpl": 7
   },
@@ -72,7 +72,7 @@ window.FATIGA_DATA = {
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
    "freq": 1.24,
-   "gasto": 678,
+   "gasto": 680,
    "leads": 71,
    "cpl": 10
   },
@@ -80,17 +80,17 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
-   "freq": 1.18,
-   "gasto": 1817,
-   "leads": 118,
+   "freq": 1.19,
+   "gasto": 1841,
+   "leads": 120,
    "cpl": 15
   },
   {
    "cuenta": "Queretaro",
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
-   "freq": 1.35,
-   "gasto": 779,
+   "freq": 1.36,
+   "gasto": 786,
    "leads": 39,
    "cpl": 20
   },
@@ -107,8 +107,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.25,
-   "gasto": 667,
+   "freq": 1.26,
+   "gasto": 672,
    "leads": 30,
    "cpl": 22
   },
@@ -126,9 +126,9 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.36,
-   "gasto": 8909,
-   "leads": 351,
-   "cpl": 25
+   "gasto": 9002,
+   "leads": 353,
+   "cpl": 26
   },
   {
    "cuenta": "Queretaro",
@@ -144,7 +144,7 @@ window.FATIGA_DATA = {
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.09,
-   "gasto": 558,
+   "gasto": 569,
    "leads": 20,
    "cpl": 28
   },
@@ -152,9 +152,18 @@ window.FATIGA_DATA = {
    "cuenta": "Pachuca",
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
-   "freq": 1.47,
-   "gasto": 934,
+   "freq": 1.48,
+   "gasto": 940,
    "leads": 32,
+   "cpl": 29
+  },
+  {
+   "cuenta": "Xochimilco",
+   "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
+   "adset": "XOCHIMILCO ZONA 25-65+",
+   "freq": 1.3,
+   "gasto": 1144,
+   "leads": 39,
    "cpl": 29
   },
   {
@@ -171,7 +180,7 @@ window.FATIGA_DATA = {
    "ad": "VID_HOMBNICO_JUL",
    "adset": "HOMBRO",
    "freq": 1.14,
-   "gasto": 1425,
+   "gasto": 1433,
    "leads": 49,
    "cpl": 29
   },
@@ -179,18 +188,9 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.15,
-   "gasto": 1541,
-   "leads": 52,
-   "cpl": 30
-  },
-  {
-   "cuenta": "Xochimilco",
-   "ad": "XOCHIMILCO XN1 NEUROPATÍA SÍNTOMAS - 5 DIC",
-   "adset": "XOCHIMILCO ZONA 25-65+",
-   "freq": 1.29,
-   "gasto": 1138,
-   "leads": 38,
+   "freq": 1.14,
+   "gasto": 1578,
+   "leads": 53,
    "cpl": 30
   },
   {
@@ -198,7 +198,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLÁS ROMERO RN3 NEUROPATÍA Y CIRCULACIÓN - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.41,
-   "gasto": 819,
+   "gasto": 823,
    "leads": 27,
    "cpl": 30
   },
@@ -207,7 +207,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ SEP _ OCT",
    "adset": "NEUROPATIA - CHECK",
    "freq": 1.5,
-   "gasto": 682,
+   "gasto": 683,
    "leads": 22,
    "cpl": 31
   },
@@ -216,16 +216,16 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.28,
-   "gasto": 775,
+   "gasto": 788,
    "leads": 24,
-   "cpl": 32
+   "cpl": 33
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "NEUROPATIA",
    "freq": 1.24,
-   "gasto": 851,
+   "gasto": 854,
    "leads": 26,
    "cpl": 33
   },
@@ -233,19 +233,10 @@ window.FATIGA_DATA = {
    "cuenta": "Tepeyac",
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
-   "freq": 1.27,
-   "gasto": 735,
+   "freq": 1.28,
+   "gasto": 736,
    "leads": 22,
    "cpl": 33
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
-   "adset": "Hombro",
-   "freq": 1.47,
-   "gasto": 1569,
-   "leads": 43,
-   "cpl": 36
   },
   {
    "cuenta": "Laura (sedes)",
@@ -264,6 +255,15 @@ window.FATIGA_DATA = {
    "gasto": 608,
    "leads": 17,
    "cpl": 36
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "VID_ HOMBRO SINTOMAS _ SEP _ OCT",
+   "adset": "Hombro",
+   "freq": 1.48,
+   "gasto": 1595,
+   "leads": 43,
+   "cpl": 37
   }
  ],
  "sin_leads": []
