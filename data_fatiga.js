@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "09/12/2026 02:24",
+ "actualizado": "09/12/2026 03:22",
  "periodo": "2026-12-01 a 2026-12-09",
  "diagnostico": [
   {
@@ -31,7 +31,7 @@ window.FATIGA_DATA = {
    "adset": "Rodilla",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.32,
-   "gasto": 2163,
+   "gasto": 2164,
    "leads": 44,
    "cpl": 49,
    "pct_nuevos": 12,
@@ -45,7 +45,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.29,
-   "gasto": 555,
+   "gasto": 556,
    "leads": 103,
    "cpl": 5
   },
@@ -54,7 +54,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.25,
-   "gasto": 1195,
+   "gasto": 1198,
    "leads": 232,
    "cpl": 5
   },
@@ -90,8 +90,8 @@ window.FATIGA_DATA = {
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
    "freq": 1.29,
-   "gasto": 954,
-   "leads": 85,
+   "gasto": 955,
+   "leads": 86,
    "cpl": 11
   },
   {
@@ -99,8 +99,8 @@ window.FATIGA_DATA = {
    "ad": "VID - MARY · CLÍNICA",
    "adset": "TEPEYAC CLÍNICA (videos nov)",
    "freq": 1.18,
-   "gasto": 739,
-   "leads": 44,
+   "gasto": 763,
+   "leads": 45,
    "cpl": 17
   },
   {
@@ -108,7 +108,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.26,
-   "gasto": 3387,
+   "gasto": 3388,
    "leads": 177,
    "cpl": 19
   },
@@ -117,7 +117,7 @@ window.FATIGA_DATA = {
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.42,
-   "gasto": 1376,
+   "gasto": 1377,
    "leads": 63,
    "cpl": 22
   },
@@ -134,8 +134,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
-   "freq": 1.42,
-   "gasto": 612,
+   "freq": 1.43,
+   "gasto": 614,
    "leads": 26,
    "cpl": 24
   },
@@ -143,8 +143,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.34,
-   "gasto": 1017,
+   "freq": 1.35,
+   "gasto": 1019,
    "leads": 42,
    "cpl": 24
   },
@@ -153,7 +153,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "freq": 1.43,
-   "gasto": 1260,
+   "gasto": 1261,
    "leads": 51,
    "cpl": 25
   },
@@ -162,8 +162,8 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.46,
-   "gasto": 13427,
-   "leads": 491,
+   "gasto": 13445,
+   "leads": 493,
    "cpl": 27
   },
   {
@@ -171,7 +171,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
    "freq": 1.35,
-   "gasto": 1227,
+   "gasto": 1228,
    "leads": 46,
    "cpl": 27
   },
@@ -179,10 +179,10 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "Promoción del sitio web ",
    "adset": "[7/12/2026] Promoción de",
-   "freq": 1.53,
-   "gasto": 600,
-   "leads": 20,
-   "cpl": 30
+   "freq": 1.52,
+   "gasto": 604,
+   "leads": 21,
+   "cpl": 29
   },
   {
    "cuenta": "Queretaro",
@@ -198,7 +198,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.33,
-   "gasto": 908,
+   "gasto": 909,
    "leads": 30,
    "cpl": 30
   },
@@ -216,7 +216,7 @@ window.FATIGA_DATA = {
    "ad": "SATÉLITE SN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.27,
-   "gasto": 654,
+   "gasto": 661,
    "leads": 21,
    "cpl": 31
   },
@@ -224,8 +224,8 @@ window.FATIGA_DATA = {
    "cuenta": "Claveria",
    "ad": "VID_HOMBRO OLI MARZO",
    "adset": "HOMBRO - CHECK",
-   "freq": 1.2,
-   "gasto": 965,
+   "freq": 1.21,
+   "gasto": 966,
    "leads": 29,
    "cpl": 33
   },
@@ -234,35 +234,35 @@ window.FATIGA_DATA = {
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
    "freq": 1.59,
-   "gasto": 2127,
+   "gasto": 2134,
    "leads": 64,
    "cpl": 33
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
-   "adset": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
-   "freq": 1.37,
-   "gasto": 743,
-   "leads": 22,
-   "cpl": 34
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.21,
-   "gasto": 2778,
-   "leads": 80,
-   "cpl": 35
+   "gasto": 2780,
+   "leads": 81,
+   "cpl": 34
   },
   {
    "cuenta": "Promo/Compl.",
-   "ad": "ECATEPEC V3 TESTIMONIO - 12 NOV",
-   "adset": "ECATEPEC ZONA 25-65+",
-   "freq": 1.28,
-   "gasto": 661,
-   "leads": 19,
+   "ad": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
+   "adset": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
+   "freq": 1.37,
+   "gasto": 749,
+   "leads": 22,
+   "cpl": 34
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "EST _ CIATICA V2 _ 14 MAY",
+   "adset": "ESPALDA - CHECK",
+   "freq": 1.35,
+   "gasto": 1162,
+   "leads": 33,
    "cpl": 35
   }
  ],
