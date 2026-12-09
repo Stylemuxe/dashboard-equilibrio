@@ -1,14 +1,27 @@
 window.FATIGA_DATA = {
- "actualizado": "09/12/2026 14:29",
+ "actualizado": "09/12/2026 15:25",
  "periodo": "2026-12-01 a 2026-12-09",
- "diagnostico": [],
+ "diagnostico": [
+  {
+   "cuenta": "Laura (sedes)",
+   "adset": "RODILLA",
+   "veredicto": "PUBLICO CANSANDOSE",
+   "freq": 1.45,
+   "gasto": 6711,
+   "leads": 100,
+   "cpl": 67,
+   "pct_nuevos": 12,
+   "cpm1": 37,
+   "cpm2": 52
+  }
+ ],
  "exitosos": [
   {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
-   "freq": 1.32,
-   "gasto": 607,
+   "freq": 1.33,
+   "gasto": 610,
    "leads": 111,
    "cpl": 5
   },
@@ -16,18 +29,18 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
-   "freq": 1.26,
-   "gasto": 1236,
-   "leads": 247,
+   "freq": 1.27,
+   "gasto": 1241,
+   "leads": 250,
    "cpl": 5
   },
   {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia - NEZA",
-   "freq": 1.41,
-   "gasto": 569,
-   "leads": 111,
+   "freq": 1.4,
+   "gasto": 570,
+   "leads": 112,
    "cpl": 5
   },
   {
@@ -35,8 +48,8 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
    "freq": 1.5,
-   "gasto": 1123,
-   "leads": 141,
+   "gasto": 1127,
+   "leads": 142,
    "cpl": 8
   },
   {
@@ -44,7 +57,7 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "NEZA",
    "freq": 1.43,
-   "gasto": 572,
+   "gasto": 574,
    "leads": 55,
    "cpl": 10
   },
@@ -52,18 +65,18 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
-   "freq": 1.31,
-   "gasto": 1019,
-   "leads": 89,
+   "freq": 1.3,
+   "gasto": 1027,
+   "leads": 90,
    "cpl": 11
   },
   {
    "cuenta": "La Moderna",
    "ad": "VID _ HOMRO PADECIMIENTO _  SEP",
    "adset": "Hombro",
-   "freq": 1.21,
-   "gasto": 530,
-   "leads": 29,
+   "freq": 1.19,
+   "gasto": 551,
+   "leads": 30,
    "cpl": 18
   },
   {
@@ -71,71 +84,71 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
    "freq": 1.31,
-   "gasto": 3690,
-   "leads": 190,
+   "gasto": 3734,
+   "leads": 192,
    "cpl": 19
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "EST - ESPALDA - Copia",
-   "adset": "PROMOCIONES CDMX",
-   "freq": 1.25,
-   "gasto": 535,
-   "leads": 25,
-   "cpl": 21
   },
   {
    "cuenta": "Cuautitlan",
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.44,
-   "gasto": 1453,
-   "leads": 67,
+   "gasto": 1459,
+   "leads": 68,
+   "cpl": 21
+  },
+  {
+   "cuenta": "Promo/Compl.",
+   "ad": "EST - ESPALDA - Copia",
+   "adset": "PROMOCIONES CDMX",
+   "freq": 1.25,
+   "gasto": 538,
+   "leads": 25,
    "cpl": 22
+  },
+  {
+   "cuenta": "Queretaro",
+   "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
+   "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
+   "freq": 1.47,
+   "gasto": 1383,
+   "leads": 59,
+   "cpl": 23
+  },
+  {
+   "cuenta": "Promo/Compl.",
+   "ad": "NICOLAS ROMERO 1",
+   "adset": "PROMOCIONES EDOMEX",
+   "freq": 1.48,
+   "gasto": 684,
+   "leads": 27,
+   "cpl": 25
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.38,
-   "gasto": 1217,
+   "gasto": 1229,
    "leads": 50,
-   "cpl": 24
-  },
-  {
-   "cuenta": "Queretaro",
-   "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
-   "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
-   "freq": 1.46,
-   "gasto": 1372,
-   "leads": 58,
-   "cpl": 24
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "NICOLAS ROMERO 1",
-   "adset": "PROMOCIONES EDOMEX",
-   "freq": 1.47,
-   "gasto": 678,
-   "leads": 26,
-   "cpl": 26
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "Promoción del sitio web ",
-   "adset": "[7/12/2026] Promoción de",
-   "freq": 1.61,
-   "gasto": 757,
-   "leads": 29,
-   "cpl": 26
+   "cpl": 25
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.48,
-   "gasto": 14521,
+   "gasto": 14547,
    "leads": 529,
+   "cpl": 27
+  },
+  {
+   "cuenta": "Promo/Compl.",
+   "ad": "Promoción del sitio web ",
+   "adset": "[7/12/2026] Promoción de",
+   "freq": 1.6,
+   "gasto": 774,
+   "leads": 29,
    "cpl": 27
   },
   {
@@ -143,7 +156,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
    "freq": 1.39,
-   "gasto": 1409,
+   "gasto": 1423,
    "leads": 53,
    "cpl": 27
   },
@@ -161,7 +174,7 @@ window.FATIGA_DATA = {
    "ad": "EST-HOMBRO",
    "adset": "HOMBRO",
    "freq": 1.26,
-   "gasto": 1104,
+   "gasto": 1114,
    "leads": 37,
    "cpl": 30
   },
@@ -170,7 +183,7 @@ window.FATIGA_DATA = {
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.1,
-   "gasto": 803,
+   "gasto": 808,
    "leads": 27,
    "cpl": 30
   },
@@ -178,8 +191,8 @@ window.FATIGA_DATA = {
    "cuenta": "Satelite",
    "ad": "SATÉLITE SN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATIA",
-   "freq": 1.32,
-   "gasto": 801,
+   "freq": 1.33,
+   "gasto": 810,
    "leads": 27,
    "cpl": 30
   },
@@ -197,7 +210,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
    "adset": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
    "freq": 1.37,
-   "gasto": 915,
+   "gasto": 929,
    "leads": 30,
    "cpl": 31
   },
@@ -206,7 +219,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V2 _ 14 MAY",
    "adset": "ESPALDA - CHECK",
    "freq": 1.34,
-   "gasto": 1225,
+   "gasto": 1226,
    "leads": 37,
    "cpl": 33
   },
@@ -215,17 +228,17 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.24,
-   "gasto": 3024,
+   "gasto": 3030,
    "leads": 89,
    "cpl": 34
   },
   {
    "cuenta": "Promo/Compl.",
-   "ad": "VID - CERVICALGIA - OCT - Copia",
-   "adset": "PROMOCIONES EDOMEX - Copia",
-   "freq": 1.38,
-   "gasto": 1443,
-   "leads": 43,
+   "ad": "ECATEPEC V3 TESTIMONIO - 12 NOV",
+   "adset": "ECATEPEC ZONA 25-65+",
+   "freq": 1.28,
+   "gasto": 671,
+   "leads": 20,
    "cpl": 34
   }
  ],
