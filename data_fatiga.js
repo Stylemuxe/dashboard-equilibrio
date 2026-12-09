@@ -1,13 +1,25 @@
 window.FATIGA_DATA = {
- "actualizado": "09/12/2026 09:34",
+ "actualizado": "09/12/2026 10:11",
  "periodo": "2026-12-01 a 2026-12-09",
  "diagnostico": [
+  {
+   "cuenta": "Pachuca",
+   "adset": "ESPALDA",
+   "veredicto": "PUBLICO CANSANDOSE",
+   "freq": 1.47,
+   "gasto": 2731,
+   "leads": 58,
+   "cpl": 47,
+   "pct_nuevos": 20,
+   "cpm1": 31,
+   "cpm2": 39
+  },
   {
    "cuenta": "Laura (sedes)",
    "adset": "RODILLA",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.45,
-   "gasto": 6704,
+   "gasto": 6705,
    "leads": 100,
    "cpl": 67,
    "pct_nuevos": 12,
@@ -21,8 +33,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.3,
-   "gasto": 585,
-   "leads": 107,
+   "gasto": 588,
+   "leads": 108,
    "cpl": 5
   },
   {
@@ -30,7 +42,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia -  BALBUENA",
    "freq": 1.25,
-   "gasto": 1219,
+   "gasto": 1222,
    "leads": 240,
    "cpl": 5
   },
@@ -39,7 +51,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "Imagen Gerontologia - NEZA",
    "freq": 1.4,
-   "gasto": 563,
+   "gasto": 564,
    "leads": 110,
    "cpl": 5
   },
@@ -48,8 +60,8 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA",
    "freq": 1.48,
-   "gasto": 1092,
-   "leads": 137,
+   "gasto": 1099,
+   "leads": 140,
    "cpl": 8
   },
   {
@@ -57,8 +69,8 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "NEZA",
    "freq": 1.42,
-   "gasto": 556,
-   "leads": 54,
+   "gasto": 560,
+   "leads": 55,
    "cpl": 10
   },
   {
@@ -66,7 +78,7 @@ window.FATIGA_DATA = {
    "ad": "GERO GYM COACALCO 01 - 3 NOV",
    "adset": "COACALCO",
    "freq": 1.3,
-   "gasto": 970,
+   "gasto": 973,
    "leads": 87,
    "cpl": 11
   },
@@ -74,8 +86,8 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
-   "freq": 1.26,
-   "gasto": 3392,
+   "freq": 1.27,
+   "gasto": 3399,
    "leads": 177,
    "cpl": 19
   },
@@ -84,7 +96,7 @@ window.FATIGA_DATA = {
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.44,
-   "gasto": 1408,
+   "gasto": 1413,
    "leads": 65,
    "cpl": 22
   },
@@ -93,7 +105,7 @@ window.FATIGA_DATA = {
    "ad": "EST-HOMBRO",
    "adset": "HOMBRO",
    "freq": 1.24,
-   "gasto": 746,
+   "gasto": 747,
    "leads": 32,
    "cpl": 23
   },
@@ -101,18 +113,18 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.36,
-   "gasto": 1085,
-   "leads": 45,
+   "freq": 1.37,
+   "gasto": 1108,
+   "leads": 46,
    "cpl": 24
   },
   {
    "cuenta": "Queretaro",
    "ad": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
    "adset": "Publicación: \"Trata tu neuropatía de forma segura y con...\"",
-   "freq": 1.43,
-   "gasto": 1293,
-   "leads": 54,
+   "freq": 1.44,
+   "gasto": 1300,
+   "leads": 55,
    "cpl": 24
   },
   {
@@ -120,7 +132,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
    "freq": 1.46,
-   "gasto": 652,
+   "gasto": 659,
    "leads": 26,
    "cpl": 25
   },
@@ -128,8 +140,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "Promoción del sitio web ",
    "adset": "[7/12/2026] Promoción de",
-   "freq": 1.56,
-   "gasto": 670,
+   "freq": 1.57,
+   "gasto": 686,
    "leads": 26,
    "cpl": 26
   },
@@ -137,8 +149,8 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautitlan",
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
-   "freq": 1.36,
-   "gasto": 1278,
+   "freq": 1.37,
+   "gasto": 1293,
    "leads": 49,
    "cpl": 26
   },
@@ -146,9 +158,9 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.48,
-   "gasto": 13937,
-   "leads": 508,
+   "freq": 1.47,
+   "gasto": 14084,
+   "leads": 514,
    "cpl": 27
   },
   {
@@ -156,17 +168,8 @@ window.FATIGA_DATA = {
    "ad": "VID-RODILLA2 6-MAY",
    "adset": "RODILLA CHECK",
    "freq": 1.11,
-   "gasto": 787,
+   "gasto": 789,
    "leads": 27,
-   "cpl": 29
-  },
-  {
-   "cuenta": "Queretaro",
-   "ad": "VID_ NEUROPATIA PADECIMIENTO _ OCT - 10 OCT",
-   "adset": "NEUROPATIA",
-   "freq": 1.46,
-   "gasto": 577,
-   "leads": 20,
    "cpl": 29
   },
   {
@@ -174,16 +177,25 @@ window.FATIGA_DATA = {
    "ad": "SATÉLITE SN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.29,
-   "gasto": 727,
-   "leads": 24,
-   "cpl": 30
+   "gasto": 748,
+   "leads": 26,
+   "cpl": 29
+  },
+  {
+   "cuenta": "Queretaro",
+   "ad": "VID_ NEUROPATIA PADECIMIENTO _ OCT - 10 OCT",
+   "adset": "NEUROPATIA",
+   "freq": 1.46,
+   "gasto": 581,
+   "leads": 20,
+   "cpl": 29
   },
   {
    "cuenta": "Tepeyac",
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
-   "freq": 1.34,
-   "gasto": 926,
+   "freq": 1.35,
+   "gasto": 932,
    "leads": 31,
    "cpl": 30
   },
@@ -192,7 +204,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ SEP _ OCT",
    "adset": "NEUROPATIA - CHECK",
    "freq": 1.64,
-   "gasto": 993,
+   "gasto": 1001,
    "leads": 30,
    "cpl": 33
   },
@@ -201,7 +213,7 @@ window.FATIGA_DATA = {
    "ad": "VID_ NEUROPATIA DIABETICA _ SEP _ OCT",
    "adset": "Neuropatia",
    "freq": 1.7,
-   "gasto": 790,
+   "gasto": 792,
    "leads": 23,
    "cpl": 34
   },
@@ -210,25 +222,16 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.24,
-   "gasto": 2877,
+   "gasto": 2911,
    "leads": 85,
-   "cpl": 34
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
-   "adset": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
-   "freq": 1.36,
-   "gasto": 848,
-   "leads": 25,
    "cpl": 34
   },
   {
    "cuenta": "Claveria",
    "ad": "VID_HOMBRO OLI MARZO",
    "adset": "HOMBRO - CHECK",
-   "freq": 1.21,
-   "gasto": 986,
+   "freq": 1.22,
+   "gasto": 991,
    "leads": 29,
    "cpl": 34
   },
@@ -236,9 +239,18 @@ window.FATIGA_DATA = {
    "cuenta": "Pachuca",
    "ad": "PACHUCA PN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATÍA",
-   "freq": 1.64,
-   "gasto": 2260,
-   "leads": 66,
+   "freq": 1.65,
+   "gasto": 2286,
+   "leads": 68,
+   "cpl": 34
+  },
+  {
+   "cuenta": "Cuautla",
+   "ad": "vid_ESPALDA PAUTA MARZO",
+   "adset": "Espalda",
+   "freq": 1.21,
+   "gasto": 515,
+   "leads": 15,
    "cpl": 34
   }
  ],
