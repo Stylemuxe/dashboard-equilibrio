@@ -1,12 +1,12 @@
 window.FATIGA_DATA = {
- "actualizado": "11/12/2026 14:24",
+ "actualizado": "11/12/2026 15:25",
  "periodo": "2026-12-01 a 2026-12-11",
  "diagnostico": [
   {
    "cuenta": "Laura (sedes)",
    "adset": "Rodilla",
    "veredicto": "PUBLICO CANSANDOSE",
-   "freq": 1.37,
+   "freq": 1.38,
    "gasto": 1649,
    "leads": 11,
    "cpl": 150,
@@ -19,7 +19,7 @@ window.FATIGA_DATA = {
    "adset": "MIX",
    "veredicto": "PUBLICO CANSANDOSE",
    "freq": 1.29,
-   "gasto": 1529,
+   "gasto": 1531,
    "leads": 24,
    "cpl": 64,
    "pct_nuevos": 4,
@@ -31,10 +31,10 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATÍA",
    "veredicto": "VIGILAR",
    "freq": 2.33,
-   "gasto": 4484,
-   "leads": 122,
+   "gasto": 4533,
+   "leads": 123,
    "cpl": 37,
-   "pct_nuevos": 347,
+   "pct_nuevos": 351,
    "cpm1": 47,
    "cpm2": 48
   }
@@ -45,8 +45,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.31,
-   "gasto": 1519,
-   "leads": 289,
+   "gasto": 1524,
+   "leads": 290,
    "cpl": 5
   },
   {
@@ -54,17 +54,17 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.54,
-   "gasto": 762,
-   "leads": 150,
+   "gasto": 765,
+   "leads": 153,
    "cpl": 5
   },
   {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "BALBUENA · BAILE · BOT",
-   "freq": 1.32,
-   "gasto": 800,
-   "leads": 137,
+   "freq": 1.33,
+   "gasto": 809,
+   "leads": 138,
    "cpl": 6
   },
   {
@@ -72,26 +72,17 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE COACALCO - 3 NOV",
    "adset": "COACALCO · BAILE · BOT",
    "freq": 1.45,
-   "gasto": 652,
-   "leads": 113,
+   "gasto": 661,
+   "leads": 114,
    "cpl": 6
   },
   {
    "cuenta": "Tepeyac",
    "ad": "VID - IRVIN · CLÍNICA",
    "adset": "TEPEYAC CLÍNICA (videos nov)",
-   "freq": 1.16,
-   "gasto": 1097,
-   "leads": 62,
-   "cpl": 18
-  },
-  {
-   "cuenta": "La Moderna",
-   "ad": "VID _ HOMRO PADECIMIENTO _  SEP",
-   "adset": "Hombro",
-   "freq": 1.19,
-   "gasto": 638,
-   "leads": 36,
+   "freq": 1.17,
+   "gasto": 1167,
+   "leads": 66,
    "cpl": 18
   },
   {
@@ -104,47 +95,47 @@ window.FATIGA_DATA = {
    "cpl": 19
   },
   {
+   "cuenta": "La Moderna",
+   "ad": "VID _ HOMRO PADECIMIENTO _  SEP",
+   "adset": "Hombro",
+   "freq": 1.25,
+   "gasto": 710,
+   "leads": 36,
+   "cpl": 20
+  },
+  {
    "cuenta": "Cuautitlan",
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.51,
-   "gasto": 1708,
+   "gasto": 1716,
    "leads": 81,
    "cpl": 21
-  },
-  {
-   "cuenta": "Cuautitlan",
-   "ad": "CUAUTITLÁN V4 NEUROPATIA - 12 NOV",
-   "adset": "CUAUTITLAN 18 KM 25-65+",
-   "freq": 1.7,
-   "gasto": 509,
-   "leads": 22,
-   "cpl": 23
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "EST - ESPALDA - Copia",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.26,
-   "gasto": 677,
-   "leads": 28,
-   "cpl": 24
+   "freq": 1.27,
+   "gasto": 696,
+   "leads": 30,
+   "cpl": 23
   },
   {
-   "cuenta": "Ajusco",
-   "ad": "EST - NEUROPATIA MANO",
-   "adset": "NEU",
-   "freq": 1.45,
-   "gasto": 660,
-   "leads": 27,
-   "cpl": 24
+   "cuenta": "Cuautitlan",
+   "ad": "CUAUTITLÁN V4 NEUROPATIA - 12 NOV",
+   "adset": "CUAUTITLAN 18 KM 25-65+",
+   "freq": 1.69,
+   "gasto": 509,
+   "leads": 22,
+   "cpl": 23
   },
   {
    "cuenta": "Queretaro",
    "ad": "QUERÉTARO FEED AGOSTO",
    "adset": "QUERÉTARO FEED AGOSTO",
-   "freq": 1.51,
-   "gasto": 1716,
+   "freq": 1.52,
+   "gasto": 1724,
    "leads": 70,
    "cpl": 25
   },
@@ -158,11 +149,20 @@ window.FATIGA_DATA = {
    "cpl": 25
   },
   {
+   "cuenta": "Ajusco",
+   "ad": "EST - NEUROPATIA MANO",
+   "adset": "NEU",
+   "freq": 1.45,
+   "gasto": 669,
+   "leads": 27,
+   "cpl": 25
+  },
+  {
    "cuenta": "Promo/Compl.",
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
    "freq": 1.49,
-   "gasto": 892,
+   "gasto": 893,
    "leads": 33,
    "cpl": 27
   },
@@ -171,7 +171,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
    "freq": 1.47,
-   "gasto": 2012,
+   "gasto": 2024,
    "leads": 75,
    "cpl": 27
   },
@@ -179,9 +179,9 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.52,
-   "gasto": 18066,
-   "leads": 653,
+   "freq": 1.51,
+   "gasto": 18157,
+   "leads": 654,
    "cpl": 28
   },
   {
@@ -189,18 +189,18 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.49,
-   "gasto": 1956,
+   "gasto": 1967,
    "leads": 69,
-   "cpl": 28
+   "cpl": 29
   },
   {
    "cuenta": "Satelite",
    "ad": "SATÉLITE SN2 NEUROPATÍA QUÉ ES - 5 DIC",
    "adset": "NEUROPATIA",
    "freq": 1.44,
-   "gasto": 1904,
+   "gasto": 1922,
    "leads": 63,
-   "cpl": 30
+   "cpl": 31
   },
   {
    "cuenta": "Tepeyac",
@@ -225,7 +225,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.27,
-   "gasto": 3869,
+   "gasto": 3883,
    "leads": 116,
    "cpl": 33
   },
@@ -234,17 +234,8 @@ window.FATIGA_DATA = {
    "ad": "VID - CERVICALGIA - OCT - Copia",
    "adset": "PROMOCIONES EDOMEX - Copia",
    "freq": 1.4,
-   "gasto": 2138,
+   "gasto": 2144,
    "leads": 65,
-   "cpl": 33
-  },
-  {
-   "cuenta": "Promo/Compl.",
-   "ad": "ECATEPEC · ¿Vives con dolor en Ecatepec? · DE SEDE",
-   "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.24,
-   "gasto": 702,
-   "leads": 21,
    "cpl": 33
   },
   {
@@ -252,7 +243,7 @@ window.FATIGA_DATA = {
    "ad": "VID_HOMBRO OLI MARZO",
    "adset": "HOMBRO - CHECK",
    "freq": 1.21,
-   "gasto": 1106,
+   "gasto": 1107,
    "leads": 34,
    "cpl": 33
   },
@@ -261,9 +252,18 @@ window.FATIGA_DATA = {
    "ad": "VID - Estudio_Completo_Columna",
    "adset": "Espalda",
    "freq": 1.4,
-   "gasto": 523,
+   "gasto": 527,
    "leads": 16,
    "cpl": 33
+  },
+  {
+   "cuenta": "Laura (sedes)",
+   "ad": "EST _ CIATICA V2 _ 14 MAY",
+   "adset": "ESPALDA - CHECK",
+   "freq": 1.35,
+   "gasto": 1550,
+   "leads": 45,
+   "cpl": 34
   }
  ],
  "sin_leads": []
