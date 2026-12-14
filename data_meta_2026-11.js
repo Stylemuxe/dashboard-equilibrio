@@ -27065,37 +27065,37 @@ MESES_DATA["2026-11"] = {
       "leads_mes": 1072,
       "gasto_mes": 29187.84,
       "cpl": 27.23,
-      "agendadas": 24,
-      "asistidas": 3,
+      "agendadas": 56,
+      "asistidas": 26,
       "meta_cc": 75,
-      "cpa": 9729.28
+      "cpa": 1122.61
     },
     "Taller Baile": {
       "leads_mes": 2855,
       "gasto_mes": 16480.98,
       "cpl": 5.77,
-      "agendadas": 136,
-      "asistidas": 51,
+      "agendadas": 347,
+      "asistidas": 120,
       "meta_cc": 0,
-      "cpa": 323.16
+      "cpa": 137.34
     },
     "Gym Autonomía": {
       "leads_mes": 1571,
       "gasto_mes": 11854.22,
       "cpl": 7.55,
-      "agendadas": 39,
-      "asistidas": 9,
+      "agendadas": 58,
+      "asistidas": 22,
       "meta_cc": 75,
-      "cpa": 1317.14
+      "cpa": 538.83
     },
     "Otros Gerontología": {
       "leads_mes": 0,
       "gasto_mes": 972.14,
       "cpl": 0,
-      "agendadas": 127,
-      "asistidas": 84,
+      "agendadas": 0,
+      "asistidas": 0,
       "meta_cc": 0,
-      "cpa": 11.57
+      "cpa": 0
     }
   },
   "cc_excel_archivo": "RESULTADOS NOVIEMBRE.xlsb",
@@ -27552,5 +27552,6 @@ MESES_DATA["2026-11"] = {
       "Cervical": 5,
       "Varices": 1
     }
-  }
+  },
+  "gero_nota": "14-dic-2026: agendadas y asistidas de Gero corregidas con las citas de agente33.gero y agente29.daniela (Excel de AgendaPro del 9-dic, por fecha de la cita, sin canceladas); antes mostraba los números de octubre capturados a mano."
 };
