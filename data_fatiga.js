@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "14/12/2026 08:45",
+ "actualizado": "14/12/2026 09:24",
  "periodo": "2026-12-01 a 2026-12-14",
  "diagnostico": [
   {
@@ -30,11 +30,11 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautla",
    "adset": "Neuropatia",
    "veredicto": "VIGILAR",
-   "freq": 2.33,
+   "freq": 2.32,
    "gasto": 2235,
    "leads": 53,
    "cpl": 42,
-   "pct_nuevos": 52,
+   "pct_nuevos": 53,
    "cpm1": 32,
    "cpm2": 39
   },
@@ -78,7 +78,7 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
-   "freq": 2.22,
+   "freq": 2.21,
    "gasto": 7564,
    "leads": 107,
    "cpl": 71,
@@ -116,7 +116,7 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
-   "freq": 1.32,
+   "freq": 1.31,
    "gasto": 1577,
    "leads": 301,
    "cpl": 5
@@ -134,7 +134,7 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "BALBUENA · BAILE · BOT",
-   "freq": 1.36,
+   "freq": 1.35,
    "gasto": 1329,
    "leads": 219,
    "cpl": 6
@@ -152,7 +152,7 @@ window.FATIGA_DATA = {
    "cuenta": "La Moderna",
    "ad": "VID _ NEURO PADECIMIENTO _ OCT",
    "adset": "Neuropatia",
-   "freq": 1.25,
+   "freq": 1.19,
    "gasto": 653,
    "leads": 36,
    "cpl": 18
@@ -161,16 +161,25 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "VID - HOMBRO IRVIN",
    "adset": "HOMBRO",
-   "freq": 1.36,
+   "freq": 1.35,
    "gasto": 5077,
    "leads": 262,
+   "cpl": 19
+  },
+  {
+   "cuenta": "Queretaro",
+   "ad": "EST - RODILLA OSTEOARTRITIS - OCT - 14 OCT",
+   "adset": "RODILLA",
+   "freq": 2.0,
+   "gasto": 763,
+   "leads": 41,
    "cpl": 19
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1 · ZONAS 1.0",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.28,
+   "freq": 1.27,
    "gasto": 570,
    "leads": 27,
    "cpl": 21
@@ -188,7 +197,7 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ OCT - 10 OCT",
    "adset": "NEUROPATIA",
-   "freq": 1.59,
+   "freq": 1.58,
    "gasto": 937,
    "leads": 41,
    "cpl": 23
@@ -206,7 +215,7 @@ window.FATIGA_DATA = {
    "cuenta": "Tepeyac",
    "ad": "VID - IRVIN · CLÍNICA",
    "adset": "TEPEYAC CLÍNICA (videos nov)",
-   "freq": 1.17,
+   "freq": 1.16,
    "gasto": 3700,
    "leads": 152,
    "cpl": 24
@@ -215,7 +224,7 @@ window.FATIGA_DATA = {
    "cuenta": "Queretaro",
    "ad": "QUERÉTARO FEED AGOSTO",
    "adset": "QUERÉTARO FEED AGOSTO",
-   "freq": 1.55,
+   "freq": 1.53,
    "gasto": 2091,
    "leads": 83,
    "cpl": 25
@@ -233,7 +242,7 @@ window.FATIGA_DATA = {
    "cuenta": "Ajusco",
    "ad": "EST - NEUROPATIA MANO",
    "adset": "NEU",
-   "freq": 1.47,
+   "freq": 1.45,
    "gasto": 1023,
    "leads": 41,
    "cpl": 25
@@ -242,7 +251,7 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
-   "freq": 1.55,
+   "freq": 1.54,
    "gasto": 21340,
    "leads": 813,
    "cpl": 26
@@ -260,7 +269,7 @@ window.FATIGA_DATA = {
    "cuenta": "Tepeyac",
    "ad": "VID - CIATICA LUMBALGIA - JUN",
    "adset": "Espalda",
-   "freq": 1.45,
+   "freq": 1.44,
    "gasto": 659,
    "leads": 25,
    "cpl": 26
@@ -278,7 +287,7 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID _ HOMBRO _ V3 _ 15 MAY _ ARTURO - Copia",
    "adset": "HOMBRO CHECK",
-   "freq": 1.28,
+   "freq": 1.24,
    "gasto": 652,
    "leads": 24,
    "cpl": 27
@@ -287,7 +296,7 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
-   "freq": 1.5,
+   "freq": 1.49,
    "gasto": 963,
    "leads": 36,
    "cpl": 27
@@ -305,16 +314,16 @@ window.FATIGA_DATA = {
    "cuenta": "La Moderna",
    "ad": "VID _ HOMRO PADECIMIENTO _  SEP",
    "adset": "Hombro",
-   "freq": 1.21,
+   "freq": 1.2,
    "gasto": 3707,
-   "leads": 133,
+   "leads": 134,
    "cpl": 28
   },
   {
    "cuenta": "Ajusco",
    "ad": "EST - PODRIA NEUROPATIA JUN",
    "adset": "NEU",
-   "freq": 1.56,
+   "freq": 1.53,
    "gasto": 622,
    "leads": 22,
    "cpl": 28
@@ -323,19 +332,10 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.5,
+   "freq": 1.49,
    "gasto": 3246,
    "leads": 113,
    "cpl": 29
-  },
-  {
-   "cuenta": "Tepeyac",
-   "ad": "VID_ RODILLA PADECIMIENTO _ SEP _ OCT - 5 OCT",
-   "adset": "Rodilla",
-   "freq": 1.36,
-   "gasto": 564,
-   "leads": 19,
-   "cpl": 30
   }
  ],
  "sin_leads": []

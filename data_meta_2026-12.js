@@ -1,10 +1,10 @@
 if(!window.MESES_DATA)window.MESES_DATA={};
 MESES_DATA["2026-12"] = {
-  "actualizado": "14/12/2026 08:36",
+  "actualizado": "14/12/2026 09:16",
   "fecha_ayer": "2026-12-14",
   "sedes": {
     "Plaza Neza": {
-      "leads_mes": 806,
+      "leads_mes": 807,
       "gasto_mes": 52098.57,
       "campanas": [
         {
@@ -14,7 +14,7 @@ MESES_DATA["2026-12"] = {
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / HOMBRO",
-          "leads": 268,
+          "leads": 269,
           "gasto": 13835.12
         },
         {
@@ -48,7 +48,7 @@ MESES_DATA["2026-12"] = {
           "gasto": 123.25
         }
       ],
-      "cpl": 64.64,
+      "cpl": 64.56,
       "pp_diario_meta": 3816.5,
       "meta_leads": 1437,
       "asistidas": 44,
@@ -587,10 +587,10 @@ MESES_DATA["2026-12"] = {
       }
     },
     "La Moderna": {
-      "leads_mes": 319,
+      "leads_mes": 320,
       "gasto_mes": 11031.92,
       "account_id": "act_1384167613599874",
-      "cpl": 34.58,
+      "cpl": 34.47,
       "meta_leads": 257,
       "agendadas": 0,
       "asistidas": 0,
@@ -708,7 +708,7 @@ MESES_DATA["2026-12"] = {
       "leads": 442,
       "gasto": 26303.98,
       "cpl": 59.51,
-      "frecuencia": 1.73,
+      "frecuencia": 1.72,
       "impresiones": 699447
     },
     {
@@ -762,7 +762,7 @@ MESES_DATA["2026-12"] = {
       "adset": "RODILLA",
       "anuncio": "EST - RODILLA - OCT - 6 OCT",
       "tipo": "OTRO",
-      "status": "PENDING_REVIEW",
+      "status": "ACTIVE",
       "created": "2026-10-06",
       "es_nuevo": false,
       "leads": 312,
@@ -780,9 +780,9 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-07-07",
       "es_nuevo": false,
-      "leads": 268,
+      "leads": 269,
       "gasto": 13835.12,
-      "cpl": 51.62,
+      "cpl": 51.43,
       "frecuencia": 1.62,
       "impresiones": 388898
     },
@@ -978,7 +978,7 @@ MESES_DATA["2026-12"] = {
       "leads": 62,
       "gasto": 2477.94,
       "cpl": 39.97,
-      "frecuencia": 1.44,
+      "frecuencia": 1.43,
       "impresiones": 49745
     },
     {
@@ -1038,7 +1038,7 @@ MESES_DATA["2026-12"] = {
       "leads": 39,
       "gasto": 3666.85,
       "cpl": 94.02,
-      "frecuencia": 1.34,
+      "frecuencia": 1.33,
       "impresiones": 95226
     },
     {
@@ -1083,7 +1083,7 @@ MESES_DATA["2026-12"] = {
       "leads": 37,
       "gasto": 1772.15,
       "cpl": 47.9,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 43077
     },
     {
@@ -1128,7 +1128,7 @@ MESES_DATA["2026-12"] = {
       "leads": 34,
       "gasto": 2489.11,
       "cpl": 73.21,
-      "frecuencia": 1.38,
+      "frecuencia": 1.37,
       "impresiones": 47457
     },
     {
@@ -1158,7 +1158,7 @@ MESES_DATA["2026-12"] = {
       "leads": 31,
       "gasto": 1471.47,
       "cpl": 47.47,
-      "frecuencia": 1.26,
+      "frecuencia": 1.25,
       "impresiones": 46068
     },
     {
@@ -1173,7 +1173,7 @@ MESES_DATA["2026-12"] = {
       "leads": 30,
       "gasto": 1436.21,
       "cpl": 47.87,
-      "frecuencia": 1.25,
+      "frecuencia": 1.23,
       "impresiones": 44897
     },
     {
@@ -1188,7 +1188,7 @@ MESES_DATA["2026-12"] = {
       "leads": 30,
       "gasto": 1347.6,
       "cpl": 44.92,
-      "frecuencia": 1.2,
+      "frecuencia": 1.19,
       "impresiones": 49044
     },
     {
@@ -1218,7 +1218,7 @@ MESES_DATA["2026-12"] = {
       "leads": 24,
       "gasto": 652.47,
       "cpl": 27.19,
-      "frecuencia": 1.29,
+      "frecuencia": 1.24,
       "impresiones": 7749
     },
     {
@@ -1233,7 +1233,7 @@ MESES_DATA["2026-12"] = {
       "leads": 23,
       "gasto": 2805.95,
       "cpl": 122.0,
-      "frecuencia": 1.41,
+      "frecuencia": 1.4,
       "impresiones": 54917
     },
     {
@@ -1263,7 +1263,7 @@ MESES_DATA["2026-12"] = {
       "leads": 21,
       "gasto": 1638.53,
       "cpl": 78.03,
-      "frecuencia": 1.44,
+      "frecuencia": 1.43,
       "impresiones": 44433
     },
     {
@@ -1278,7 +1278,7 @@ MESES_DATA["2026-12"] = {
       "leads": 20,
       "gasto": 992.56,
       "cpl": 49.63,
-      "frecuencia": 1.53,
+      "frecuencia": 1.51,
       "impresiones": 8296
     },
     {
@@ -1353,7 +1353,7 @@ MESES_DATA["2026-12"] = {
       "leads": 17,
       "gasto": 918.78,
       "cpl": 54.05,
-      "frecuencia": 1.2,
+      "frecuencia": 1.17,
       "impresiones": 22722
     },
     {
@@ -1383,7 +1383,7 @@ MESES_DATA["2026-12"] = {
       "leads": 16,
       "gasto": 1271.88,
       "cpl": 79.49,
-      "frecuencia": 1.32,
+      "frecuencia": 1.3,
       "impresiones": 35831
     },
     {
@@ -1443,7 +1443,7 @@ MESES_DATA["2026-12"] = {
       "leads": 14,
       "gasto": 774.3,
       "cpl": 55.31,
-      "frecuencia": 1.3,
+      "frecuencia": 1.29,
       "impresiones": 17254
     },
     {
@@ -1458,7 +1458,7 @@ MESES_DATA["2026-12"] = {
       "leads": 13,
       "gasto": 343.77,
       "cpl": 26.44,
-      "frecuencia": 1.18,
+      "frecuencia": 1.17,
       "impresiones": 4379
     },
     {
@@ -1488,7 +1488,7 @@ MESES_DATA["2026-12"] = {
       "leads": 13,
       "gasto": 532.06,
       "cpl": 40.93,
-      "frecuencia": 1.35,
+      "frecuencia": 1.34,
       "impresiones": 11666
     },
     {
@@ -1518,7 +1518,7 @@ MESES_DATA["2026-12"] = {
       "leads": 13,
       "gasto": 930.51,
       "cpl": 71.58,
-      "frecuencia": 1.48,
+      "frecuencia": 1.47,
       "impresiones": 21444
     },
     {
@@ -1548,7 +1548,7 @@ MESES_DATA["2026-12"] = {
       "leads": 12,
       "gasto": 840.02,
       "cpl": 70.0,
-      "frecuencia": 1.3,
+      "frecuencia": 1.29,
       "impresiones": 26917
     },
     {
@@ -1578,7 +1578,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 967.1,
       "cpl": 87.92,
-      "frecuencia": 1.14,
+      "frecuencia": 1.13,
       "impresiones": 29953
     },
     {
@@ -1593,7 +1593,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 457.04,
       "cpl": 41.55,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 10141
     },
     {
@@ -1608,7 +1608,7 @@ MESES_DATA["2026-12"] = {
       "leads": 10,
       "gasto": 505.75,
       "cpl": 50.58,
-      "frecuencia": 1.73,
+      "frecuencia": 1.68,
       "impresiones": 11111
     },
     {
@@ -1638,7 +1638,7 @@ MESES_DATA["2026-12"] = {
       "leads": 10,
       "gasto": 773.65,
       "cpl": 77.36,
-      "frecuencia": 1.23,
+      "frecuencia": 1.21,
       "impresiones": 7034
     },
     {
@@ -1653,7 +1653,7 @@ MESES_DATA["2026-12"] = {
       "leads": 9,
       "gasto": 209.3,
       "cpl": 23.26,
-      "frecuencia": 1.04,
+      "frecuencia": 1.0,
       "impresiones": 8187
     },
     {
@@ -1863,7 +1863,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 402.58,
       "cpl": 57.51,
-      "frecuencia": 1.56,
+      "frecuencia": 1.55,
       "impresiones": 7567
     },
     {
@@ -1908,7 +1908,7 @@ MESES_DATA["2026-12"] = {
       "leads": 6,
       "gasto": 331.27,
       "cpl": 55.21,
-      "frecuencia": 1.07,
+      "frecuencia": 1.04,
       "impresiones": 7487
     },
     {
@@ -1938,7 +1938,7 @@ MESES_DATA["2026-12"] = {
       "leads": 6,
       "gasto": 275.05,
       "cpl": 45.84,
-      "frecuencia": 1.16,
+      "frecuencia": 1.15,
       "impresiones": 7186
     },
     {
@@ -2058,7 +2058,7 @@ MESES_DATA["2026-12"] = {
       "leads": 5,
       "gasto": 351.36,
       "cpl": 70.27,
-      "frecuencia": 1.16,
+      "frecuencia": 1.15,
       "impresiones": 11728
     },
     {
@@ -2073,7 +2073,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 158.47,
       "cpl": 39.62,
-      "frecuencia": 1.1,
+      "frecuencia": 1.09,
       "impresiones": 3518
     },
     {
@@ -2088,7 +2088,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 97.36,
       "cpl": 24.34,
-      "frecuencia": 1.22,
+      "frecuencia": 1.18,
       "impresiones": 1805
     },
     {
@@ -2103,7 +2103,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 400.59,
       "cpl": 100.15,
-      "frecuencia": 1.26,
+      "frecuencia": 1.25,
       "impresiones": 9589
     },
     {
@@ -2178,7 +2178,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 491.83,
       "cpl": 122.96,
-      "frecuencia": 1.29,
+      "frecuencia": 1.28,
       "impresiones": 13586
     },
     {
@@ -2193,7 +2193,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 121.77,
       "cpl": 30.44,
-      "frecuencia": 1.41,
+      "frecuencia": 1.34,
       "impresiones": 1255
     },
     {
@@ -2223,7 +2223,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 58.97,
       "cpl": 19.66,
-      "frecuencia": 1.36,
+      "frecuencia": 1.34,
       "impresiones": 500
     },
     {
@@ -2238,7 +2238,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 126.85,
       "cpl": 42.28,
-      "frecuencia": 1.08,
+      "frecuencia": 1.07,
       "impresiones": 3413
     },
     {
@@ -2268,7 +2268,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 47.63,
       "cpl": 15.88,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 732
     },
     {
@@ -2283,7 +2283,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 74.88,
       "cpl": 24.96,
-      "frecuencia": 1.16,
+      "frecuencia": 1.12,
       "impresiones": 1859
     },
     {
@@ -2388,7 +2388,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 101.28,
       "cpl": 50.64,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 2198
     },
     {
@@ -2418,7 +2418,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 58.32,
       "cpl": 29.16,
-      "frecuencia": 1.24,
+      "frecuencia": 1.22,
       "impresiones": 1004
     },
     {
@@ -2433,7 +2433,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 79.33,
       "cpl": 39.66,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 2790
     },
     {
@@ -2448,7 +2448,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 23.61,
       "cpl": 11.8,
-      "frecuencia": 1.12,
+      "frecuencia": 1.09,
       "impresiones": 453
     },
     {
@@ -2463,7 +2463,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 70.27,
       "cpl": 35.13,
-      "frecuencia": 1.27,
+      "frecuencia": 1.25,
       "impresiones": 1568
     },
     {
@@ -2478,7 +2478,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 131.02,
       "cpl": 65.51,
-      "frecuencia": 1.2,
+      "frecuencia": 1.19,
       "impresiones": 2813
     },
     {
@@ -2493,7 +2493,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 105.17,
       "cpl": 52.59,
-      "frecuencia": 1.22,
+      "frecuencia": 1.2,
       "impresiones": 2328
     },
     {
@@ -2598,7 +2598,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 298.53,
       "cpl": 149.26,
-      "frecuencia": 1.25,
+      "frecuencia": 1.2,
       "impresiones": 7745
     },
     {
@@ -2643,7 +2643,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 117.01,
       "cpl": 58.51,
-      "frecuencia": 1.4,
+      "frecuencia": 1.38,
       "impresiones": 1893
     },
     {
@@ -2673,7 +2673,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 298.82,
       "cpl": 149.41,
-      "frecuencia": 1.18,
+      "frecuencia": 1.15,
       "impresiones": 8661
     },
     {
@@ -2718,7 +2718,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 93.27,
       "cpl": 93.27,
-      "frecuencia": 1.54,
+      "frecuencia": 1.53,
       "impresiones": 1187
     },
     {
@@ -2733,7 +2733,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 16.09,
       "cpl": 16.09,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 209
     },
     {
@@ -2763,7 +2763,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 13.05,
       "cpl": 13.05,
-      "frecuencia": 1.07,
+      "frecuencia": 1.06,
       "impresiones": 161
     },
     {
@@ -2808,7 +2808,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 66.36,
       "cpl": 66.36,
-      "frecuencia": 1.14,
+      "frecuencia": 1.13,
       "impresiones": 1392
     },
     {
@@ -2883,7 +2883,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 131.31,
       "cpl": 131.31,
-      "frecuencia": 1.35,
+      "frecuencia": 1.34,
       "impresiones": 2954
     },
     {
@@ -2913,7 +2913,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 42.36,
       "cpl": 42.36,
-      "frecuencia": 1.03,
+      "frecuencia": 1.02,
       "impresiones": 870
     },
     {
@@ -2943,7 +2943,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 125.01,
       "cpl": 125.01,
-      "frecuencia": 1.06,
+      "frecuencia": 1.03,
       "impresiones": 2459
     },
     {
@@ -3168,7 +3168,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 146.53,
       "cpl": 146.53,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 3093
     },
     {
@@ -3198,7 +3198,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 207.11,
       "cpl": 207.11,
-      "frecuencia": 1.17,
+      "frecuencia": 1.15,
       "impresiones": 4299
     },
     {
@@ -3333,7 +3333,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 7.34,
       "cpl": 0,
-      "frecuencia": 1.1,
+      "frecuencia": 1.02,
       "impresiones": 46
     },
     {
@@ -3363,7 +3363,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 6.4,
       "cpl": 0,
-      "frecuencia": 1.12,
+      "frecuencia": 1.1,
       "impresiones": 66
     },
     {
@@ -3378,7 +3378,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 28.51,
       "cpl": 0,
-      "frecuencia": 1.09,
+      "frecuencia": 1.0,
       "impresiones": 518
     },
     {
@@ -3423,7 +3423,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 5.95,
       "cpl": 0,
-      "frecuencia": 1.12,
+      "frecuencia": 1.08,
       "impresiones": 54
     },
     {
@@ -3468,7 +3468,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 7.4,
       "cpl": 0,
-      "frecuencia": 1.27,
+      "frecuencia": 1.26,
       "impresiones": 150
     },
     {
@@ -3483,7 +3483,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 2.83,
       "cpl": 0,
-      "frecuencia": 1.18,
+      "frecuencia": 1.14,
       "impresiones": 40
     },
     {
@@ -3558,7 +3558,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 4.4,
       "cpl": 0,
-      "frecuencia": 1.18,
+      "frecuencia": 1.16,
       "impresiones": 59
     },
     {
@@ -3573,7 +3573,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 17.04,
       "cpl": 0,
-      "frecuencia": 1.17,
+      "frecuencia": 1.16,
       "impresiones": 322
     },
     {
@@ -3588,7 +3588,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 126.02,
       "cpl": 0,
-      "frecuencia": 1.41,
+      "frecuencia": 1.4,
       "impresiones": 3026
     },
     {
@@ -3597,7 +3597,7 @@ MESES_DATA["2026-12"] = {
       "adset": "Tropicalizados",
       "anuncio": "VID _  RODILLA _ TROPICALIZADO",
       "tipo": "VIDEO",
-      "status": "PENDING_REVIEW",
+      "status": "PAUSED",
       "created": "2026-09-11",
       "es_nuevo": false,
       "leads": 0,
@@ -3663,7 +3663,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 10.23,
       "cpl": 0,
-      "frecuencia": 1.11,
+      "frecuencia": 1.07,
       "impresiones": 175
     },
     {
@@ -3843,7 +3843,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 61.74,
       "cpl": 0,
-      "frecuencia": 1.14,
+      "frecuencia": 1.13,
       "impresiones": 1064
     },
     {
@@ -3978,7 +3978,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 19.86,
       "cpl": 0,
-      "frecuencia": 1.15,
+      "frecuencia": 1.14,
       "impresiones": 170
     },
     {
@@ -3993,7 +3993,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 235.42,
       "cpl": 0,
-      "frecuencia": 1.12,
+      "frecuencia": 1.11,
       "impresiones": 6946
     },
     {
@@ -4008,7 +4008,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 82.17,
       "cpl": 0,
-      "frecuencia": 1.13,
+      "frecuencia": 1.12,
       "impresiones": 2401
     },
     {
@@ -4068,7 +4068,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 7.92,
       "cpl": 0,
-      "frecuencia": 1.06,
+      "frecuencia": 1.05,
       "impresiones": 120
     },
     {
@@ -4098,7 +4098,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 16.33,
       "cpl": 0,
-      "frecuencia": 1.05,
+      "frecuencia": 1.0,
       "impresiones": 329
     },
     {
@@ -4143,7 +4143,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 369.04,
       "cpl": 0,
-      "frecuencia": 1.11,
+      "frecuencia": 1.06,
       "impresiones": 5465
     },
     {
@@ -4173,7 +4173,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 49.1,
       "cpl": 0,
-      "frecuencia": 1.07,
+      "frecuencia": 1.06,
       "impresiones": 1322
     },
     {
@@ -4218,7 +4218,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 105.27,
       "cpl": 0,
-      "frecuencia": 1.15,
+      "frecuencia": 1.13,
       "impresiones": 2206
     },
     {
@@ -4263,7 +4263,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 9.31,
       "cpl": 0,
-      "frecuencia": 1.37,
+      "frecuencia": 1.36,
       "impresiones": 148
     },
     {
@@ -4278,7 +4278,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 38.57,
       "cpl": 0,
-      "frecuencia": 1.16,
+      "frecuencia": 1.15,
       "impresiones": 834
     },
     {
@@ -4608,7 +4608,7 @@ MESES_DATA["2026-12"] = {
       "leads": 268,
       "gasto": 18659.85,
       "cpl": 69.63,
-      "frecuencia": 1.52,
+      "frecuencia": 1.51,
       "impresiones": 467094
     },
     {
@@ -4623,7 +4623,7 @@ MESES_DATA["2026-12"] = {
       "leads": 245,
       "gasto": 11257.87,
       "cpl": 45.95,
-      "frecuencia": 1.54,
+      "frecuencia": 1.53,
       "impresiones": 262211
     },
     {
@@ -4728,7 +4728,7 @@ MESES_DATA["2026-12"] = {
       "leads": 88,
       "gasto": 4924.2,
       "cpl": 55.96,
-      "frecuencia": 1.56,
+      "frecuencia": 1.55,
       "impresiones": 117953
     },
     {
@@ -4758,7 +4758,7 @@ MESES_DATA["2026-12"] = {
       "leads": 71,
       "gasto": 3847.35,
       "cpl": 54.19,
-      "frecuencia": 1.29,
+      "frecuencia": 1.28,
       "impresiones": 48001
     },
     {
@@ -4803,7 +4803,7 @@ MESES_DATA["2026-12"] = {
       "leads": 54,
       "gasto": 3763.86,
       "cpl": 69.7,
-      "frecuencia": 1.56,
+      "frecuencia": 1.54,
       "impresiones": 38147
     },
     {
@@ -4818,7 +4818,7 @@ MESES_DATA["2026-12"] = {
       "leads": 51,
       "gasto": 3866.32,
       "cpl": 75.81,
-      "frecuencia": 1.89,
+      "frecuencia": 1.86,
       "impresiones": 78958
     },
     {
@@ -4998,7 +4998,7 @@ MESES_DATA["2026-12"] = {
       "leads": 26,
       "gasto": 1918.76,
       "cpl": 73.8,
-      "frecuencia": 1.48,
+      "frecuencia": 1.47,
       "impresiones": 35953
     },
     {
@@ -5118,7 +5118,7 @@ MESES_DATA["2026-12"] = {
       "leads": 17,
       "gasto": 1168.0,
       "cpl": 68.71,
-      "frecuencia": 1.4,
+      "frecuencia": 1.39,
       "impresiones": 18119
     },
     {
@@ -5313,7 +5313,7 @@ MESES_DATA["2026-12"] = {
       "leads": 10,
       "gasto": 557.22,
       "cpl": 55.72,
-      "frecuencia": 1.46,
+      "frecuencia": 1.45,
       "impresiones": 9297
     },
     {
@@ -5943,7 +5943,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 315.72,
       "cpl": 315.72,
-      "frecuencia": 1.45,
+      "frecuencia": 1.44,
       "impresiones": 5340
     },
     {
@@ -6545,7 +6545,7 @@ MESES_DATA["2026-12"] = {
       "leads": 191,
       "gasto": 8204.91,
       "cpl": 42.96,
-      "frecuencia": 1.71,
+      "frecuencia": 1.7,
       "impresiones": 58355
     },
     {
@@ -6575,7 +6575,7 @@ MESES_DATA["2026-12"] = {
       "leads": 69,
       "gasto": 3403.6,
       "cpl": 49.33,
-      "frecuencia": 1.34,
+      "frecuencia": 1.33,
       "impresiones": 68404
     },
     {
@@ -6620,7 +6620,7 @@ MESES_DATA["2026-12"] = {
       "leads": 35,
       "gasto": 1354.96,
       "cpl": 38.71,
-      "frecuencia": 1.72,
+      "frecuencia": 1.71,
       "impresiones": 19302
     },
     {
@@ -6635,7 +6635,7 @@ MESES_DATA["2026-12"] = {
       "leads": 29,
       "gasto": 2048.29,
       "cpl": 70.63,
-      "frecuencia": 1.31,
+      "frecuencia": 1.28,
       "impresiones": 17769
     },
     {
@@ -6725,7 +6725,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 114.62,
       "cpl": 28.66,
-      "frecuencia": 1.64,
+      "frecuencia": 1.63,
       "impresiones": 2104
     },
     {
@@ -6740,7 +6740,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 143.37,
       "cpl": 47.79,
-      "frecuencia": 1.51,
+      "frecuencia": 1.5,
       "impresiones": 2666
     },
     {
@@ -6980,7 +6980,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 91.37,
       "cpl": 91.37,
-      "frecuencia": 1.05,
+      "frecuencia": 1.01,
       "impresiones": 1604
     },
     {
@@ -7145,7 +7145,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 4.0,
       "cpl": 0,
-      "frecuencia": 1.1,
+      "frecuencia": 1.08,
       "impresiones": 53
     },
     {
@@ -7160,7 +7160,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 51.11,
       "cpl": 0,
-      "frecuencia": 1.37,
+      "frecuencia": 1.36,
       "impresiones": 762
     },
     {
@@ -7430,7 +7430,7 @@ MESES_DATA["2026-12"] = {
       "leads": 14,
       "gasto": 1412.34,
       "cpl": 100.88,
-      "frecuencia": 1.57,
+      "frecuencia": 1.56,
       "impresiones": 10726
     },
     {
@@ -7520,7 +7520,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 171.87,
       "cpl": 171.87,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 2512
     },
     {
@@ -7610,7 +7610,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 39.17,
       "cpl": 39.17,
-      "frecuencia": 1.01,
+      "frecuencia": 1.0,
       "impresiones": 300
     },
     {
@@ -7700,7 +7700,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 18.19,
       "cpl": 0,
-      "frecuencia": 1.39,
+      "frecuencia": 1.38,
       "impresiones": 360
     },
     {
@@ -7730,7 +7730,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 5.39,
       "cpl": 0,
-      "frecuencia": 1.14,
+      "frecuencia": 1.12,
       "impresiones": 75
     },
     {
@@ -7775,7 +7775,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 19.64,
       "cpl": 0,
-      "frecuencia": 1.16,
+      "frecuencia": 1.14,
       "impresiones": 147
     },
     {
@@ -7910,7 +7910,7 @@ MESES_DATA["2026-12"] = {
       "leads": 23,
       "gasto": 1177.78,
       "cpl": 51.21,
-      "frecuencia": 1.61,
+      "frecuencia": 1.6,
       "impresiones": 31481
     },
     {
@@ -8090,7 +8090,7 @@ MESES_DATA["2026-12"] = {
       "leads": 5,
       "gasto": 189.21,
       "cpl": 37.84,
-      "frecuencia": 1.38,
+      "frecuencia": 1.34,
       "impresiones": 4012
     },
     {
@@ -8135,7 +8135,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 92.43,
       "cpl": 30.81,
-      "frecuencia": 1.14,
+      "frecuencia": 1.11,
       "impresiones": 1844
     },
     {
@@ -8165,7 +8165,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 38.63,
       "cpl": 19.32,
-      "frecuencia": 1.16,
+      "frecuencia": 1.05,
       "impresiones": 734
     },
     {
@@ -8645,7 +8645,7 @@ MESES_DATA["2026-12"] = {
       "leads": 21,
       "gasto": 1574.97,
       "cpl": 75.0,
-      "frecuencia": 1.34,
+      "frecuencia": 1.33,
       "impresiones": 20717
     },
     {
@@ -8780,7 +8780,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 199.28,
       "cpl": 49.82,
-      "frecuencia": 1.57,
+      "frecuencia": 1.56,
       "impresiones": 2670
     },
     {
@@ -8855,7 +8855,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 325.14,
       "cpl": 108.38,
-      "frecuencia": 1.4,
+      "frecuencia": 1.39,
       "impresiones": 2886
     },
     {
@@ -9230,7 +9230,7 @@ MESES_DATA["2026-12"] = {
       "leads": 50,
       "gasto": 3299.7,
       "cpl": 65.99,
-      "frecuencia": 1.81,
+      "frecuencia": 1.8,
       "impresiones": 89156
     },
     {
@@ -9260,7 +9260,7 @@ MESES_DATA["2026-12"] = {
       "leads": 27,
       "gasto": 1819.85,
       "cpl": 67.4,
-      "frecuencia": 1.46,
+      "frecuencia": 1.45,
       "impresiones": 46578
     },
     {
@@ -9275,7 +9275,7 @@ MESES_DATA["2026-12"] = {
       "leads": 24,
       "gasto": 2520.65,
       "cpl": 105.03,
-      "frecuencia": 1.75,
+      "frecuencia": 1.74,
       "impresiones": 71371
     },
     {
@@ -9305,7 +9305,7 @@ MESES_DATA["2026-12"] = {
       "leads": 13,
       "gasto": 417.01,
       "cpl": 32.08,
-      "frecuencia": 1.16,
+      "frecuencia": 1.14,
       "impresiones": 11649
     },
     {
@@ -9455,7 +9455,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 46.39,
       "cpl": 23.2,
-      "frecuencia": 1.12,
+      "frecuencia": 1.11,
       "impresiones": 1114
     },
     {
@@ -9605,7 +9605,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 64.36,
       "cpl": 64.36,
-      "frecuencia": 1.08,
+      "frecuencia": 1.07,
       "impresiones": 974
     },
     {
@@ -9635,7 +9635,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 22.23,
       "cpl": 22.23,
-      "frecuencia": 1.17,
+      "frecuencia": 1.16,
       "impresiones": 596
     },
     {
@@ -9680,7 +9680,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 14.06,
       "cpl": 0,
-      "frecuencia": 1.11,
+      "frecuencia": 1.1,
       "impresiones": 363
     },
     {
@@ -9845,7 +9845,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 2.84,
       "cpl": 0,
-      "frecuencia": 1.05,
+      "frecuencia": 1.0,
       "impresiones": 23
     },
     {
@@ -9890,7 +9890,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 32.1,
       "cpl": 0,
-      "frecuencia": 1.12,
+      "frecuencia": 1.09,
       "impresiones": 1112
     },
     {
@@ -9965,7 +9965,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 10.82,
       "cpl": 0,
-      "frecuencia": 1.14,
+      "frecuencia": 1.1,
       "impresiones": 206
     },
     {
@@ -10070,7 +10070,7 @@ MESES_DATA["2026-12"] = {
       "leads": 262,
       "gasto": 5077.48,
       "cpl": 19.38,
-      "frecuencia": 1.36,
+      "frecuencia": 1.35,
       "impresiones": 166273
     },
     {
@@ -10085,7 +10085,7 @@ MESES_DATA["2026-12"] = {
       "leads": 83,
       "gasto": 2090.76,
       "cpl": 25.19,
-      "frecuencia": 1.55,
+      "frecuencia": 1.53,
       "impresiones": 55180
     },
     {
@@ -10100,7 +10100,7 @@ MESES_DATA["2026-12"] = {
       "leads": 55,
       "gasto": 3385.21,
       "cpl": 61.55,
-      "frecuencia": 1.48,
+      "frecuencia": 1.47,
       "impresiones": 62529
     },
     {
@@ -10115,7 +10115,7 @@ MESES_DATA["2026-12"] = {
       "leads": 41,
       "gasto": 936.67,
       "cpl": 22.85,
-      "frecuencia": 1.59,
+      "frecuencia": 1.58,
       "impresiones": 17477
     },
     {
@@ -10130,7 +10130,7 @@ MESES_DATA["2026-12"] = {
       "leads": 41,
       "gasto": 763.48,
       "cpl": 18.62,
-      "frecuencia": 2.01,
+      "frecuencia": 2.0,
       "impresiones": 13795
     },
     {
@@ -10175,7 +10175,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 214.28,
       "cpl": 19.48,
-      "frecuencia": 1.49,
+      "frecuencia": 1.48,
       "impresiones": 4280
     },
     {
@@ -10205,7 +10205,7 @@ MESES_DATA["2026-12"] = {
       "leads": 8,
       "gasto": 123.83,
       "cpl": 15.48,
-      "frecuencia": 1.41,
+      "frecuencia": 1.39,
       "impresiones": 2834
     },
     {
@@ -10220,7 +10220,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 121.3,
       "cpl": 17.33,
-      "frecuencia": 1.63,
+      "frecuencia": 1.61,
       "impresiones": 2826
     },
     {
@@ -10280,7 +10280,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 238.93,
       "cpl": 59.73,
-      "frecuencia": 1.13,
+      "frecuencia": 1.09,
       "impresiones": 3024
     },
     {
@@ -10325,7 +10325,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 38.13,
       "cpl": 38.13,
-      "frecuencia": 1.19,
+      "frecuencia": 1.18,
       "impresiones": 758
     },
     {
@@ -10340,7 +10340,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 26.64,
       "cpl": 26.64,
-      "frecuencia": 1.57,
+      "frecuencia": 1.56,
       "impresiones": 576
     },
     {
@@ -10535,7 +10535,7 @@ MESES_DATA["2026-12"] = {
       "leads": 152,
       "gasto": 3699.52,
       "cpl": 24.34,
-      "frecuencia": 1.17,
+      "frecuencia": 1.16,
       "impresiones": 71243
     },
     {
@@ -10580,7 +10580,7 @@ MESES_DATA["2026-12"] = {
       "leads": 88,
       "gasto": 4273.95,
       "cpl": 48.57,
-      "frecuencia": 1.61,
+      "frecuencia": 1.6,
       "impresiones": 44758
     },
     {
@@ -10640,7 +10640,7 @@ MESES_DATA["2026-12"] = {
       "leads": 25,
       "gasto": 659.2,
       "cpl": 26.37,
-      "frecuencia": 1.45,
+      "frecuencia": 1.44,
       "impresiones": 10183
     },
     {
@@ -10670,7 +10670,7 @@ MESES_DATA["2026-12"] = {
       "leads": 19,
       "gasto": 564.03,
       "cpl": 29.69,
-      "frecuencia": 1.36,
+      "frecuencia": 1.35,
       "impresiones": 5952
     },
     {
@@ -10685,7 +10685,7 @@ MESES_DATA["2026-12"] = {
       "leads": 16,
       "gasto": 617.86,
       "cpl": 38.62,
-      "frecuencia": 1.47,
+      "frecuencia": 1.46,
       "impresiones": 5528
     },
     {
@@ -10700,7 +10700,7 @@ MESES_DATA["2026-12"] = {
       "leads": 14,
       "gasto": 312.81,
       "cpl": 22.34,
-      "frecuencia": 1.34,
+      "frecuencia": 1.33,
       "impresiones": 3425
     },
     {
@@ -10715,7 +10715,7 @@ MESES_DATA["2026-12"] = {
       "leads": 13,
       "gasto": 510.65,
       "cpl": 39.28,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 10198
     },
     {
@@ -10730,7 +10730,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 277.9,
       "cpl": 39.7,
-      "frecuencia": 1.26,
+      "frecuencia": 1.24,
       "impresiones": 7376
     },
     {
@@ -10775,7 +10775,7 @@ MESES_DATA["2026-12"] = {
       "leads": 5,
       "gasto": 477.53,
       "cpl": 95.51,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 7900
     },
     {
@@ -10865,7 +10865,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 36.57,
       "cpl": 18.29,
-      "frecuencia": 1.34,
+      "frecuencia": 1.33,
       "impresiones": 230
     },
     {
@@ -10880,7 +10880,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 52.03,
       "cpl": 26.02,
-      "frecuencia": 1.31,
+      "frecuencia": 1.3,
       "impresiones": 817
     },
     {
@@ -10925,7 +10925,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 68.72,
       "cpl": 34.36,
-      "frecuencia": 1.2,
+      "frecuencia": 1.18,
       "impresiones": 598
     },
     {
@@ -11090,7 +11090,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 95.58,
       "cpl": 0,
-      "frecuencia": 1.19,
+      "frecuencia": 1.16,
       "impresiones": 743
     },
     {
@@ -11120,7 +11120,7 @@ MESES_DATA["2026-12"] = {
       "leads": 168,
       "gasto": 6098.35,
       "cpl": 36.3,
-      "frecuencia": 1.86,
+      "frecuencia": 1.85,
       "impresiones": 90505
     },
     {
@@ -11255,7 +11255,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 70.61,
       "cpl": 35.3,
-      "frecuencia": 1.05,
+      "frecuencia": 1.04,
       "impresiones": 1108
     },
     {
@@ -11417,10 +11417,10 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-09-17",
       "es_nuevo": false,
-      "leads": 133,
+      "leads": 134,
       "gasto": 3707.46,
-      "cpl": 27.88,
-      "frecuencia": 1.21,
+      "cpl": 27.67,
+      "frecuencia": 1.2,
       "impresiones": 49744
     },
     {
@@ -11435,7 +11435,7 @@ MESES_DATA["2026-12"] = {
       "leads": 49,
       "gasto": 2222.46,
       "cpl": 45.36,
-      "frecuencia": 1.37,
+      "frecuencia": 1.36,
       "impresiones": 30016
     },
     {
@@ -11450,7 +11450,7 @@ MESES_DATA["2026-12"] = {
       "leads": 44,
       "gasto": 1459.86,
       "cpl": 33.18,
-      "frecuencia": 1.19,
+      "frecuencia": 1.18,
       "impresiones": 39004
     },
     {
@@ -11465,7 +11465,7 @@ MESES_DATA["2026-12"] = {
       "leads": 36,
       "gasto": 652.56,
       "cpl": 18.13,
-      "frecuencia": 1.25,
+      "frecuencia": 1.2,
       "impresiones": 6026
     },
     {
@@ -12335,7 +12335,7 @@ MESES_DATA["2026-12"] = {
       "leads": 102,
       "gasto": 5650.32,
       "cpl": 55.4,
-      "frecuencia": 2.08,
+      "frecuencia": 2.07,
       "impresiones": 217304
     },
     {
@@ -12395,7 +12395,7 @@ MESES_DATA["2026-12"] = {
       "leads": 41,
       "gasto": 1298.89,
       "cpl": 31.68,
-      "frecuencia": 1.41,
+      "frecuencia": 1.4,
       "impresiones": 36603
     },
     {
@@ -12455,7 +12455,7 @@ MESES_DATA["2026-12"] = {
       "leads": 10,
       "gasto": 211.8,
       "cpl": 21.18,
-      "frecuencia": 1.15,
+      "frecuencia": 1.11,
       "impresiones": 5198
     },
     {
@@ -12500,7 +12500,7 @@ MESES_DATA["2026-12"] = {
       "leads": 4,
       "gasto": 289.57,
       "cpl": 72.39,
-      "frecuencia": 1.54,
+      "frecuencia": 1.53,
       "impresiones": 9004
     },
     {
@@ -12620,7 +12620,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 30.08,
       "cpl": 30.08,
-      "frecuencia": 1.25,
+      "frecuencia": 1.24,
       "impresiones": 660
     },
     {
@@ -12725,7 +12725,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 19.55,
       "cpl": 19.55,
-      "frecuencia": 1.07,
+      "frecuencia": 1.04,
       "impresiones": 400
     },
     {
@@ -12875,7 +12875,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 21.94,
       "cpl": 0,
-      "frecuencia": 1.4,
+      "frecuencia": 1.37,
       "impresiones": 672
     },
     {
@@ -12890,7 +12890,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 15.66,
       "cpl": 0,
-      "frecuencia": 1.04,
+      "frecuencia": 1.01,
       "impresiones": 626
     },
     {
@@ -12920,7 +12920,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 1.87,
       "cpl": 0,
-      "frecuencia": 1.06,
+      "frecuencia": 1.04,
       "impresiones": 57
     },
     {
@@ -12950,7 +12950,7 @@ MESES_DATA["2026-12"] = {
       "leads": 41,
       "gasto": 1023.2,
       "cpl": 24.96,
-      "frecuencia": 1.47,
+      "frecuencia": 1.45,
       "impresiones": 22830
     },
     {
@@ -12995,7 +12995,7 @@ MESES_DATA["2026-12"] = {
       "leads": 22,
       "gasto": 622.28,
       "cpl": 28.29,
-      "frecuencia": 1.56,
+      "frecuencia": 1.53,
       "impresiones": 8757
     },
     {
@@ -13010,7 +13010,7 @@ MESES_DATA["2026-12"] = {
       "leads": 17,
       "gasto": 943.08,
       "cpl": 55.48,
-      "frecuencia": 1.47,
+      "frecuencia": 1.46,
       "impresiones": 16425
     },
     {
@@ -13025,7 +13025,7 @@ MESES_DATA["2026-12"] = {
       "leads": 14,
       "gasto": 770.43,
       "cpl": 55.03,
-      "frecuencia": 1.27,
+      "frecuencia": 1.26,
       "impresiones": 14147
     },
     {
@@ -13070,7 +13070,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 244.37,
       "cpl": 34.91,
-      "frecuencia": 1.41,
+      "frecuencia": 1.4,
       "impresiones": 4842
     },
     {
@@ -13085,7 +13085,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 217.66,
       "cpl": 31.09,
-      "frecuencia": 1.5,
+      "frecuencia": 1.47,
       "impresiones": 3145
     },
     {
@@ -13115,7 +13115,7 @@ MESES_DATA["2026-12"] = {
       "leads": 5,
       "gasto": 137.86,
       "cpl": 27.57,
-      "frecuencia": 1.16,
+      "frecuencia": 1.15,
       "impresiones": 1859
     },
     {
@@ -13160,7 +13160,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 26.88,
       "cpl": 13.44,
-      "frecuencia": 1.12,
+      "frecuencia": 1.09,
       "impresiones": 405
     },
     {
@@ -13190,7 +13190,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 61.0,
       "cpl": 30.5,
-      "frecuencia": 1.46,
+      "frecuencia": 1.35,
       "impresiones": 779
     },
     {
@@ -13205,7 +13205,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 88.07,
       "cpl": 44.03,
-      "frecuencia": 1.35,
+      "frecuencia": 1.34,
       "impresiones": 861
     },
     {
@@ -13310,7 +13310,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 32.64,
       "cpl": 32.64,
-      "frecuencia": 1.13,
+      "frecuencia": 1.12,
       "impresiones": 492
     },
     {
@@ -13370,7 +13370,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 14.28,
       "cpl": 0,
-      "frecuencia": 1.19,
+      "frecuencia": 1.13,
       "impresiones": 154
     },
     {
@@ -13400,7 +13400,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 9.07,
       "cpl": 0,
-      "frecuencia": 1.34,
+      "frecuencia": 1.32,
       "impresiones": 106
     },
     {
@@ -13490,7 +13490,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 6.18,
       "cpl": 0,
-      "frecuencia": 1.21,
+      "frecuencia": 1.1,
       "impresiones": 129
     },
     {
@@ -13535,7 +13535,7 @@ MESES_DATA["2026-12"] = {
       "leads": 24,
       "gasto": 745.49,
       "cpl": 31.06,
-      "frecuencia": 1.62,
+      "frecuencia": 1.6,
       "impresiones": 22308
     },
     {
@@ -13550,7 +13550,7 @@ MESES_DATA["2026-12"] = {
       "leads": 24,
       "gasto": 1764.53,
       "cpl": 73.52,
-      "frecuencia": 1.63,
+      "frecuencia": 1.62,
       "impresiones": 56006
     },
     {
@@ -13625,7 +13625,7 @@ MESES_DATA["2026-12"] = {
       "leads": 14,
       "gasto": 532.82,
       "cpl": 38.06,
-      "frecuencia": 1.58,
+      "frecuencia": 1.56,
       "impresiones": 19569
     },
     {
@@ -13880,7 +13880,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 87.1,
       "cpl": 43.55,
-      "frecuencia": 1.49,
+      "frecuencia": 1.48,
       "impresiones": 2119
     },
     {
@@ -13985,7 +13985,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 43.99,
       "cpl": 43.99,
-      "frecuencia": 1.44,
+      "frecuencia": 1.41,
       "impresiones": 1208
     },
     {
@@ -14015,7 +14015,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 18.56,
       "cpl": 18.56,
-      "frecuencia": 1.3,
+      "frecuencia": 1.29,
       "impresiones": 545
     },
     {
@@ -14195,7 +14195,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 25.77,
       "cpl": 0,
-      "frecuencia": 1.34,
+      "frecuencia": 1.31,
       "impresiones": 699
     },
     {
@@ -14285,7 +14285,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 18.52,
       "cpl": 0,
-      "frecuencia": 1.23,
+      "frecuencia": 1.22,
       "impresiones": 461
     },
     {
@@ -14345,7 +14345,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 28.46,
       "cpl": 0,
-      "frecuencia": 1.41,
+      "frecuencia": 1.4,
       "impresiones": 1112
     },
     {
@@ -14495,7 +14495,7 @@ MESES_DATA["2026-12"] = {
       "leads": 20,
       "gasto": 1300.0,
       "cpl": 65.0,
-      "frecuencia": 1.52,
+      "frecuencia": 1.49,
       "impresiones": 14955
     },
     {
@@ -14525,7 +14525,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 985.97,
       "cpl": 89.63,
-      "frecuencia": 1.59,
+      "frecuencia": 1.57,
       "impresiones": 8146
     },
     {
@@ -14615,7 +14615,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 104.02,
       "cpl": 34.67,
-      "frecuencia": 1.26,
+      "frecuencia": 1.25,
       "impresiones": 931
     },
     {
@@ -14690,7 +14690,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 24.58,
       "cpl": 0,
-      "frecuencia": 1.39,
+      "frecuencia": 1.38,
       "impresiones": 202
     },
     {
@@ -14735,7 +14735,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 14.43,
       "cpl": 0,
-      "frecuencia": 1.13,
+      "frecuencia": 1.11,
       "impresiones": 97
     },
     {
@@ -14765,7 +14765,7 @@ MESES_DATA["2026-12"] = {
       "leads": 92,
       "gasto": 6339.41,
       "cpl": 68.91,
-      "frecuencia": 1.86,
+      "frecuencia": 1.85,
       "impresiones": 152817
     },
     {
@@ -14795,7 +14795,7 @@ MESES_DATA["2026-12"] = {
       "leads": 57,
       "gasto": 2937.47,
       "cpl": 51.53,
-      "frecuencia": 1.31,
+      "frecuencia": 1.3,
       "impresiones": 59353
     },
     {
@@ -14840,7 +14840,7 @@ MESES_DATA["2026-12"] = {
       "leads": 18,
       "gasto": 848.14,
       "cpl": 47.12,
-      "frecuencia": 1.47,
+      "frecuencia": 1.44,
       "impresiones": 19387
     },
     {
@@ -14870,7 +14870,7 @@ MESES_DATA["2026-12"] = {
       "leads": 12,
       "gasto": 743.93,
       "cpl": 61.99,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 6646
     },
     {
@@ -14885,7 +14885,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 799.78,
       "cpl": 72.71,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 15616
     },
     {
@@ -15227,9 +15227,9 @@ MESES_DATA["2026-12"] = {
       "clinica": "Plaza Neza",
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "HOMBRO",
-      "leads": 268,
+      "leads": 269,
       "gasto": 13835.12,
-      "cpl": 51.62
+      "cpl": 51.43
     },
     {
       "clinica": "Plaza Neza",
@@ -16237,9 +16237,9 @@ MESES_DATA["2026-12"] = {
       "clinica": "La Moderna",
       "campana": "Moderna JUL",
       "adset": "Hombro",
-      "leads": 138,
+      "leads": 139,
       "gasto": 3900.15,
-      "cpl": 28.26
+      "cpl": 28.06
     },
     {
       "clinica": "La Moderna",
@@ -16561,7 +16561,7 @@ MESES_DATA["2026-12"] = {
     },
     "2026-12-14": {
       "gasto": 0.0,
-      "leads": 3
+      "leads": 4
     }
   },
   "diario_franquicias": {
@@ -17354,7 +17354,7 @@ MESES_DATA["2026-12"] = {
       },
       "La Moderna": {
         "gasto": 0.0,
-        "leads": 2
+        "leads": 3
       },
       "Nicolas Romero": {
         "gasto": 0.0,
@@ -17557,7 +17557,7 @@ MESES_DATA["2026-12"] = {
       "leads": 813,
       "gasto": 21339.84,
       "cpl": 26.25,
-      "frecuencia": 1.55,
+      "frecuencia": 1.54,
       "impresiones": 343139
     },
     {
@@ -17587,7 +17587,7 @@ MESES_DATA["2026-12"] = {
       "leads": 268,
       "gasto": 18659.85,
       "cpl": 69.63,
-      "frecuencia": 1.52,
+      "frecuencia": 1.51,
       "impresiones": 467094
     },
     {
@@ -17602,7 +17602,7 @@ MESES_DATA["2026-12"] = {
       "leads": 245,
       "gasto": 11257.87,
       "cpl": 45.95,
-      "frecuencia": 1.54,
+      "frecuencia": 1.53,
       "impresiones": 262211
     },
     {
@@ -17632,7 +17632,7 @@ MESES_DATA["2026-12"] = {
       "leads": 152,
       "gasto": 6306.3,
       "cpl": 41.49,
-      "frecuencia": 1.43,
+      "frecuencia": 1.42,
       "impresiones": 103463
     },
     {
@@ -17707,7 +17707,7 @@ MESES_DATA["2026-12"] = {
       "leads": 113,
       "gasto": 3245.62,
       "cpl": 28.72,
-      "frecuencia": 1.51,
+      "frecuencia": 1.5,
       "impresiones": 55614
     },
     {
@@ -17767,7 +17767,7 @@ MESES_DATA["2026-12"] = {
       "leads": 92,
       "gasto": 6339.41,
       "cpl": 68.91,
-      "frecuencia": 1.86,
+      "frecuencia": 1.85,
       "impresiones": 152817
     },
     {
@@ -17797,7 +17797,7 @@ MESES_DATA["2026-12"] = {
       "leads": 88,
       "gasto": 4924.2,
       "cpl": 55.96,
-      "frecuencia": 1.56,
+      "frecuencia": 1.55,
       "impresiones": 117953
     },
     {
@@ -17857,7 +17857,7 @@ MESES_DATA["2026-12"] = {
       "leads": 71,
       "gasto": 3847.35,
       "cpl": 54.19,
-      "frecuencia": 1.29,
+      "frecuencia": 1.28,
       "impresiones": 48001
     },
     {
@@ -17902,7 +17902,7 @@ MESES_DATA["2026-12"] = {
       "leads": 57,
       "gasto": 2937.47,
       "cpl": 51.53,
-      "frecuencia": 1.31,
+      "frecuencia": 1.3,
       "impresiones": 59353
     },
     {
@@ -17917,7 +17917,7 @@ MESES_DATA["2026-12"] = {
       "leads": 54,
       "gasto": 3763.86,
       "cpl": 69.7,
-      "frecuencia": 1.56,
+      "frecuencia": 1.54,
       "impresiones": 38147
     },
     {
@@ -17932,7 +17932,7 @@ MESES_DATA["2026-12"] = {
       "leads": 51,
       "gasto": 3866.32,
       "cpl": 75.81,
-      "frecuencia": 1.89,
+      "frecuencia": 1.86,
       "impresiones": 78958
     },
     {
@@ -17977,7 +17977,7 @@ MESES_DATA["2026-12"] = {
       "leads": 36,
       "gasto": 962.78,
       "cpl": 26.74,
-      "frecuencia": 1.5,
+      "frecuencia": 1.49,
       "impresiones": 22294
     },
     {
@@ -18142,7 +18142,7 @@ MESES_DATA["2026-12"] = {
       "leads": 27,
       "gasto": 569.82,
       "cpl": 21.1,
-      "frecuencia": 1.28,
+      "frecuencia": 1.27,
       "impresiones": 7133
     },
     {
@@ -18202,7 +18202,7 @@ MESES_DATA["2026-12"] = {
       "leads": 26,
       "gasto": 1918.76,
       "cpl": 73.8,
-      "frecuencia": 1.48,
+      "frecuencia": 1.47,
       "impresiones": 35953
     },
     {
@@ -18292,7 +18292,7 @@ MESES_DATA["2026-12"] = {
       "leads": 21,
       "gasto": 1046.18,
       "cpl": 49.82,
-      "frecuencia": 1.36,
+      "frecuencia": 1.35,
       "impresiones": 16127
     },
     {
@@ -18382,7 +18382,7 @@ MESES_DATA["2026-12"] = {
       "leads": 18,
       "gasto": 848.14,
       "cpl": 47.12,
-      "frecuencia": 1.47,
+      "frecuencia": 1.44,
       "impresiones": 19387
     },
     {
@@ -18412,7 +18412,7 @@ MESES_DATA["2026-12"] = {
       "leads": 17,
       "gasto": 1168.0,
       "cpl": 68.71,
-      "frecuencia": 1.4,
+      "frecuencia": 1.39,
       "impresiones": 18119
     },
     {
@@ -18607,7 +18607,7 @@ MESES_DATA["2026-12"] = {
       "leads": 12,
       "gasto": 743.93,
       "cpl": 61.99,
-      "frecuencia": 1.32,
+      "frecuencia": 1.31,
       "impresiones": 6646
     },
     {
@@ -18652,7 +18652,7 @@ MESES_DATA["2026-12"] = {
       "leads": 11,
       "gasto": 799.78,
       "cpl": 72.71,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 15616
     },
     {
@@ -18682,7 +18682,7 @@ MESES_DATA["2026-12"] = {
       "leads": 10,
       "gasto": 557.22,
       "cpl": 55.72,
-      "frecuencia": 1.46,
+      "frecuencia": 1.45,
       "impresiones": 9297
     },
     {
@@ -18697,7 +18697,7 @@ MESES_DATA["2026-12"] = {
       "leads": 9,
       "gasto": 574.17,
       "cpl": 63.8,
-      "frecuencia": 1.23,
+      "frecuencia": 1.21,
       "impresiones": 13691
     },
     {
@@ -18862,7 +18862,7 @@ MESES_DATA["2026-12"] = {
       "leads": 7,
       "gasto": 146.99,
       "cpl": 21.0,
-      "frecuencia": 1.33,
+      "frecuencia": 1.28,
       "impresiones": 2478
     },
     {
@@ -18892,7 +18892,7 @@ MESES_DATA["2026-12"] = {
       "leads": 6,
       "gasto": 123.16,
       "cpl": 20.53,
-      "frecuencia": 1.33,
+      "frecuencia": 1.32,
       "impresiones": 1986
     },
     {
@@ -18982,7 +18982,7 @@ MESES_DATA["2026-12"] = {
       "leads": 5,
       "gasto": 97.8,
       "cpl": 19.56,
-      "frecuencia": 1.52,
+      "frecuencia": 1.51,
       "impresiones": 1648
     },
     {
@@ -19147,7 +19147,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 66.0,
       "cpl": 22.0,
-      "frecuencia": 1.12,
+      "frecuencia": 1.1,
       "impresiones": 768
     },
     {
@@ -19222,7 +19222,7 @@ MESES_DATA["2026-12"] = {
       "leads": 3,
       "gasto": 56.85,
       "cpl": 18.95,
-      "frecuencia": 1.12,
+      "frecuencia": 1.07,
       "impresiones": 657
     },
     {
@@ -19282,7 +19282,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 90.52,
       "cpl": 45.26,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 1617
     },
     {
@@ -19312,7 +19312,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 33.32,
       "cpl": 16.66,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 293
     },
     {
@@ -19402,7 +19402,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 79.0,
       "cpl": 39.5,
-      "frecuencia": 1.02,
+      "frecuencia": 1.0,
       "impresiones": 1299
     },
     {
@@ -19432,7 +19432,7 @@ MESES_DATA["2026-12"] = {
       "leads": 2,
       "gasto": 48.85,
       "cpl": 24.43,
-      "frecuencia": 1.3,
+      "frecuencia": 1.28,
       "impresiones": 697
     },
     {
@@ -19522,7 +19522,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 97.86,
       "cpl": 97.86,
-      "frecuencia": 1.24,
+      "frecuencia": 1.23,
       "impresiones": 2042
     },
     {
@@ -19567,7 +19567,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 69.32,
       "cpl": 69.32,
-      "frecuencia": 1.11,
+      "frecuencia": 1.09,
       "impresiones": 808
     },
     {
@@ -19732,7 +19732,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 73.4,
       "cpl": 73.4,
-      "frecuencia": 1.02,
+      "frecuencia": 1.0,
       "impresiones": 1009
     },
     {
@@ -19777,7 +19777,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 42.53,
       "cpl": 42.53,
-      "frecuencia": 1.06,
+      "frecuencia": 1.0,
       "impresiones": 291
     },
     {
@@ -19897,7 +19897,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 315.72,
       "cpl": 315.72,
-      "frecuencia": 1.45,
+      "frecuencia": 1.44,
       "impresiones": 5340
     },
     {
@@ -20377,7 +20377,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 22.85,
       "cpl": 0,
-      "frecuencia": 1.11,
+      "frecuencia": 1.1,
       "impresiones": 271
     },
     {
@@ -23822,7 +23822,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 4310.85,
         "impressions": 104798,
         "clicks": 1335,
-        "freq_x_gasto": 5076.1606
+        "freq_x_gasto": 5075.999
       },
       "Neza": {
         "leads": 66,
@@ -23860,7 +23860,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 3933.44,
         "impressions": 94159,
         "clicks": 1529,
-        "freq_x_gasto": 6205.0439,
+        "freq_x_gasto": 6204.0363,
         "gasto_compl": 1401.0
       },
       "Tlahuac": {
@@ -23868,7 +23868,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 1481.68,
         "impressions": 126432,
         "clicks": 1520,
-        "freq_x_gasto": 6084.9677,
+        "freq_x_gasto": 6084.911,
         "gasto_compl": 3742.71
       },
       "Milpa Alta": {
@@ -23956,7 +23956,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 1707.57,
         "impressions": 35730,
         "clicks": 562,
-        "freq_x_gasto": 2317.5362
+        "freq_x_gasto": 2316.9215
       },
       "Nicolas Romero": {
         "leads": 28,
@@ -23994,7 +23994,7 @@ MESES_DATA["2026-12"] = {
         "gasto_compl": 2812.45,
         "impressions": 72211,
         "clicks": 982,
-        "freq_x_gasto": 3193.9585
+        "freq_x_gasto": 3192.2515
       },
       "Otros Gerontología": {
         "leads": 162,
@@ -24017,7 +24017,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 3103.46,
         "impressions": 76940,
         "clicks": 1026,
-        "freq_x_gasto": 3478.4076,
+        "freq_x_gasto": 3474.8192,
         "gasto_compl": 0.0
       },
       "Neza": {
@@ -24025,14 +24025,14 @@ MESES_DATA["2026-12"] = {
         "gasto": 3618.01,
         "impressions": 89478,
         "clicks": 1461,
-        "freq_x_gasto": 3926.9133
+        "freq_x_gasto": 3923.263
       },
       "Balbuena": {
         "leads": 69,
         "gasto": 3308.45,
         "impressions": 58208,
         "clicks": 1121,
-        "freq_x_gasto": 4489.1294,
+        "freq_x_gasto": 4484.2342,
         "gasto_compl": 832.41
       },
       "Mixquiahuala": {
@@ -24040,14 +24040,14 @@ MESES_DATA["2026-12"] = {
         "gasto": 1663.48,
         "impressions": 62409,
         "clicks": 736,
-        "freq_x_gasto": 1926.7965
+        "freq_x_gasto": 1924.3003
       },
       "Chalco": {
         "leads": 55,
         "gasto": 2012.74,
         "impressions": 100008,
         "clicks": 1446,
-        "freq_x_gasto": 4211.7467,
+        "freq_x_gasto": 4207.3692,
         "gasto_compl": 1606.88
       },
       "Coacalco": {
@@ -24055,7 +24055,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 3056.96,
         "impressions": 71011,
         "clicks": 1162,
-        "freq_x_gasto": 4407.8501,
+        "freq_x_gasto": 4399.5015,
         "gasto_compl": 824.13
       },
       "Tlahuac": {
@@ -24063,7 +24063,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 1204.17,
         "impressions": 78614,
         "clicks": 1056,
-        "freq_x_gasto": 3851.2453,
+        "freq_x_gasto": 3846.0848,
         "gasto_compl": 2221.17
       },
       "Milpa Alta": {
@@ -24071,7 +24071,7 @@ MESES_DATA["2026-12"] = {
         "gasto": 1318.95,
         "impressions": 33085,
         "clicks": 447,
-        "freq_x_gasto": 1471.6506
+        "freq_x_gasto": 1468.2657
       },
       "Claveria": {
         "leads": 56,
@@ -24085,14 +24085,14 @@ MESES_DATA["2026-12"] = {
         "gasto": 1636.18,
         "impressions": 26076,
         "clicks": 391,
-        "freq_x_gasto": 1872.8338
+        "freq_x_gasto": 1871.1093
       },
       "Pachuca": {
         "leads": 53,
         "gasto": 1603.47,
         "impressions": 48150,
         "clicks": 841,
-        "freq_x_gasto": 3078.1539,
+        "freq_x_gasto": 3073.4906,
         "gasto_compl": 677.88
       },
       "Satelite": {
@@ -24100,35 +24100,35 @@ MESES_DATA["2026-12"] = {
         "gasto": 1763.45,
         "impressions": 29311,
         "clicks": 421,
-        "freq_x_gasto": 2348.6227
+        "freq_x_gasto": 2344.1488
       },
       "San Juan del Rio": {
         "leads": 13,
         "gasto": 1255.41,
         "impressions": 30952,
         "clicks": 363,
-        "freq_x_gasto": 1746.559
+        "freq_x_gasto": 1743.5812
       },
       "Queretaro": {
         "leads": 44,
         "gasto": 1152.65,
         "impressions": 22579,
         "clicks": 425,
-        "freq_x_gasto": 1374.9109
+        "freq_x_gasto": 1371.2881
       },
       "Tepeyac": {
         "leads": 66,
         "gasto": 2174.82,
         "impressions": 38137,
         "clicks": 686,
-        "freq_x_gasto": 2352.1396
+        "freq_x_gasto": 2351.4719
       },
       "Xochimilco": {
         "leads": 37,
         "gasto": 1545.8,
         "impressions": 28179,
         "clicks": 558,
-        "freq_x_gasto": 1732.1091
+        "freq_x_gasto": 1731.7659
       },
       "La Moderna": {
         "leads": 57,
@@ -24149,14 +24149,14 @@ MESES_DATA["2026-12"] = {
         "gasto": 1401.57,
         "impressions": 45465,
         "clicks": 699,
-        "freq_x_gasto": 1889.1902
+        "freq_x_gasto": 1885.8909
       },
       "Ajusco": {
         "leads": 47,
         "gasto": 941.16,
         "impressions": 29161,
         "clicks": 465,
-        "freq_x_gasto": 2126.8528,
+        "freq_x_gasto": 2126.1224,
         "gasto_compl": 832.68
       },
       "Cuautla": {
@@ -24164,14 +24164,14 @@ MESES_DATA["2026-12"] = {
         "gasto": 828.49,
         "impressions": 23652,
         "clicks": 387,
-        "freq_x_gasto": 1218.7734
+        "freq_x_gasto": 1218.5464
       },
       "Lindavista": {
         "leads": 27,
         "gasto": 1332.82,
         "impressions": 19277,
         "clicks": 353,
-        "freq_x_gasto": 1498.3829
+        "freq_x_gasto": 1496.5503
       },
       "Promociones": {
         "leads": 120,
@@ -24179,7 +24179,7 @@ MESES_DATA["2026-12"] = {
         "gasto_compl": 2970.91,
         "impressions": 54816,
         "clicks": 1108,
-        "freq_x_gasto": 3377.5771
+        "freq_x_gasto": 3374.0585
       },
       "Ecatepec": {
         "leads": 36,
@@ -24187,19 +24187,19 @@ MESES_DATA["2026-12"] = {
         "gasto_compl": 2026.21,
         "impressions": 48452,
         "clicks": 807,
-        "freq_x_gasto": 2241.8981
+        "freq_x_gasto": 2236.1153
       },
       "Otros Gerontología": {
         "leads": 179,
         "gasto": 1668.43,
         "impressions": 34752,
         "clicks": 1650,
-        "freq_x_gasto": 1894.8072
+        "freq_x_gasto": 1893.7497
       }
     },
     "2026-12-14": {
       "Plaza Neza": {
-        "leads": 1,
+        "leads": 2,
         "gasto": 0.0,
         "impressions": 0,
         "clicks": 0,
@@ -24316,7 +24316,7 @@ MESES_DATA["2026-12"] = {
         "freq_x_gasto": 0.0
       },
       "La Moderna": {
-        "leads": 2,
+        "leads": 3,
         "gasto": 0.0,
         "impressions": 0,
         "clicks": 0,
@@ -24786,16 +24786,12 @@ MESES_DATA["2026-12"] = {
   },
   "cc_proyeccion": {},
   "pp_configurado": {
-    "Chalco": 4324.68,
-    "Tlahuac": 4069.92,
-    "Plaza Neza": 3816.5,
-    "Neza": 4486.48,
-    "Coacalco": 4540.26,
-    "Milpa Alta": 1650.5,
-    "Balbuena": 4932.84,
-    "Mixquiahuala": 1970.45,
+    "Coacalco": 1856.48,
     "Ecatepec": 2616.37,
+    "Chalco": 1973.06,
     "Ajusco": 2382.78,
+    "Balbuena": 1100.48,
+    "Tlahuac": 2872.38,
     "Pachuca": 2675.28,
     "Promociones 2": 1738.85,
     "Promociones 1": 2599.57,
