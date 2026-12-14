@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1797263360"></script>
-<script src="data_meta_2026-06.js?v=1797263360"></script>
-<script src="data_meta_2026-07.js?v=1797263360"></script>
-<script src="data_meta_2026-08.js?v=1797263360"></script>
-<script src="data_meta_2026-09.js?v=1797263360"></script>
-<script src="data_meta_2026-10.js?v=1797263360"></script>
-<script src="data_meta_2026-11.js?v=1797263360"></script>
-<script src="data_meta_2026-12.js?v=1797263360"></script>
-<script src="data_months.js?v=1797263360"></script>
+<script src="data_meta_2026-05.js?v=1797265448"></script>
+<script src="data_meta_2026-06.js?v=1797265448"></script>
+<script src="data_meta_2026-07.js?v=1797265448"></script>
+<script src="data_meta_2026-08.js?v=1797265448"></script>
+<script src="data_meta_2026-09.js?v=1797265448"></script>
+<script src="data_meta_2026-10.js?v=1797265448"></script>
+<script src="data_meta_2026-11.js?v=1797265448"></script>
+<script src="data_meta_2026-12.js?v=1797265448"></script>
+<script src="data_months.js?v=1797265448"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -1838,7 +1838,7 @@ body:not(.unlocked) #login{display:flex}
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:24px">
     <!-- Consulta Gerontologia -->
     <div class="chart-card" style="border-top:3px solid var(--cyan)">
-      <div class="chart-title" style="font-size:14px;font-weight:700;color:var(--cyan);margin-bottom:16px">🩺 Consulta Gerontología</div>
+      <div class="chart-title" style="font-size:14px;font-weight:700;color:var(--cyan);margin-bottom:16px" id="geroConsultaTitulo">🩺 Consulta Gerontología</div>
       <div id="geroConsultaCard"></div>
     </div>
     <!-- Taller Baile -->
@@ -2200,7 +2200,7 @@ function renderKPIs() {
       var cpa = asist > 0 ? v.gasto_mes / asist : 0;
       return {
         icon: '👵', val: asist > 0 ? fmt(cpa) : '—',
-        label: 'CPA ' + c,
+        label: 'CPA ' + (((DATA.fecha_ayer || '') >= '2026-12' && c === 'Consulta Gerontologia') ? 'Consulta y Gym' : c),
         sub: fmtN(asist) + ' asistidas · ' + fmtN(v.leads_mes||0) + ' leads',
         cls: 'c4',
       };
@@ -4589,6 +4589,13 @@ function renderGero() {
   var notaEl = document.getElementById('geroDiaNota');
   if (notaEl) notaEl.style.display = fechaSel ? 'block' : 'none';
 
+  // 14-dic-2026: desde diciembre Consulta y Gym Autonomía son un solo servicio y las citas
+  // son las que crean las agentes de Gero en AgendaPro (actualizar_meta.py, GERO_AGENTES_DESDE).
+  var geroDesdeDic = (DATA.fecha_ayer || '') >= '2026-12';
+  var titC = document.getElementById('geroConsultaTitulo');
+  if (titC) titC.textContent = geroDesdeDic ? '🩺 Consulta y Gym Autonomía' : '🩺 Consulta Gerontología';
+  function nomGero(c) { return (geroDesdeDic && c === 'Consulta Gerontologia') ? 'Consulta y Gym Autonomía' : c; }
+
   // KPIs globales
   var tLeads=0, tGasto=0, tAsist=0, tAgend=0;
   orden.forEach(function(c) {
@@ -4601,7 +4608,7 @@ function renderGero() {
 
   document.getElementById('kpiGero').innerHTML = [
     {icon:'📥', val:fmtN(tLeads),          label:'Total Leads Gero',   sub:'Consulta + Baile + Longevidad + Gym + Evento + Otros', cls:'c1'},
-    {icon:'📅', val:fmtN(tAgend),           label:'Agendadas CC',       sub:'Citas agendadas',          cls:'c3'},
+    {icon:'📅', val:fmtN(tAgend),           label:geroDesdeDic?'Citas agendadas':'Agendadas CC', sub:geroDesdeDic?'Por las agentes de Gero':'Citas agendadas', cls:'c3'},
     {icon:'✅', val:fmtN(tAsist),           label:'Asistidas',          sub:'Pacientes que asistieron', cls:'c5'},
     {icon:'📊', val:fmt(cplT),              label:'CPL Promedio',        sub:'Costo por lead',           cls:'c2'},
     {icon:'🎯', val:cpaT>0?fmt(cpaT):'—',  label:'CPA',                sub:'Gasto ÷ Asistidas',        cls:'c4'},
@@ -4648,7 +4655,7 @@ function renderGero() {
     tL2+=v.leads_mes||0; tG2+=v.gasto_mes||0; tA2+=v.asistidas||0; tAg2+=v.agendadas||0;
     var conv = (v.leads_mes||0)>0 ? ((v.asistidas||0)/(v.leads_mes||1)*100).toFixed(1)+'%' : '—';
     var convC = (v.leads_mes||0)>0 ? ((v.asistidas||0)/(v.leads_mes||1)*100>=5?'var(--green)':'var(--yellow)') : 'var(--text3)';
-    html += '<tr><td><b>'+c+'</b></td>'
+    html += '<tr><td><b>'+nomGero(c)+'</b></td>'
       +'<td>'+fmtN(v.leads_mes||0)+'</td>'
       +'<td>'+fmt(v.gasto_mes||0)+'</td>'
       +'<td>'+fmt(v.cpl||0)+'</td>'
