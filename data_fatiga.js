@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "15/12/2026 05:27",
+ "actualizado": "15/12/2026 05:39",
  "periodo": "2026-12-01 a 2026-12-15",
  "diagnostico": [
   {
@@ -19,7 +19,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATÍA",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.59,
-   "gasto": 5985,
+   "gasto": 5986,
    "leads": 144,
    "cpl": 42,
    "pct_nuevos": 82,
@@ -31,7 +31,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia",
    "veredicto": "VIGILAR",
    "freq": 2.45,
-   "gasto": 3130,
+   "gasto": 3134,
    "leads": 65,
    "cpl": 48,
    "pct_nuevos": 105,
@@ -43,7 +43,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"📍 ¿Vives en San Juan del Río y te duele la...\"",
    "veredicto": "VIGILAR",
    "freq": 2.32,
-   "gasto": 6596,
+   "gasto": 6598,
    "leads": 82,
    "cpl": 80,
    "pct_nuevos": 72,
@@ -55,7 +55,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia - Check",
    "veredicto": "VIGILAR",
    "freq": 2.31,
-   "gasto": 4806,
+   "gasto": 4807,
    "leads": 87,
    "cpl": 55,
    "pct_nuevos": 58,
@@ -67,7 +67,7 @@ window.FATIGA_DATA = {
    "adset": "Directo",
    "veredicto": "VIGILAR",
    "freq": 2.3,
-   "gasto": 18329,
+   "gasto": 18330,
    "leads": 594,
    "cpl": 31,
    "pct_nuevos": 62,
@@ -103,7 +103,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.27,
-   "gasto": 7008,
+   "gasto": 7014,
    "leads": 126,
    "cpl": 56,
    "pct_nuevos": 48,
@@ -129,7 +129,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.33,
-   "gasto": 1643,
+   "gasto": 1644,
    "leads": 313,
    "cpl": 5
   },
@@ -147,7 +147,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA - 3 NOV",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.46,
-   "gasto": 1732,
+   "gasto": 1733,
    "leads": 279,
    "cpl": 6
   },
@@ -156,7 +156,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE COACALCO - 3 NOV",
    "adset": "COACALCO · BAILE · BOT",
    "freq": 1.65,
-   "gasto": 1141,
+   "gasto": 1142,
    "leads": 178,
    "cpl": 6
   },
@@ -165,9 +165,9 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA - 3 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.37,
-   "gasto": 643,
+   "gasto": 644,
    "leads": 99,
-   "cpl": 6
+   "cpl": 7
   },
   {
    "cuenta": "Queretaro",
@@ -197,6 +197,15 @@ window.FATIGA_DATA = {
    "cpl": 21
   },
   {
+   "cuenta": "Promo/Compl.",
+   "ad": "TEPEYAC 1 · ZONAS 1.0",
+   "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
+   "freq": 1.26,
+   "gasto": 747,
+   "leads": 32,
+   "cpl": 23
+  },
+  {
    "cuenta": "Queretaro",
    "ad": "VID_ NEUROPATIA PADECIMIENTO _ OCT - 10 OCT",
    "adset": "NEUROPATIA",
@@ -215,15 +224,6 @@ window.FATIGA_DATA = {
    "cpl": 24
   },
   {
-   "cuenta": "Promo/Compl.",
-   "ad": "TEPEYAC 1 · ZONAS 1.0",
-   "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.26,
-   "gasto": 746,
-   "leads": 31,
-   "cpl": 24
-  },
-  {
    "cuenta": "Queretaro",
    "ad": "QUERÉTARO FEED AGOSTO",
    "adset": "QUERÉTARO FEED AGOSTO",
@@ -237,7 +237,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO MANGUITO V2 5 JUN",
    "adset": "HOMBRO",
    "freq": 1.38,
-   "gasto": 656,
+   "gasto": 657,
    "leads": 25,
    "cpl": 26
   },
@@ -255,7 +255,7 @@ window.FATIGA_DATA = {
    "ad": "VID - IRVIN · CLÍNICA",
    "adset": "TEPEYAC CLÍNICA (videos nov)",
    "freq": 1.21,
-   "gasto": 4899,
+   "gasto": 4901,
    "leads": 192,
    "cpl": 26
   },
@@ -264,8 +264,8 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.58,
-   "gasto": 24067,
-   "leads": 890,
+   "gasto": 24079,
+   "leads": 892,
    "cpl": 27
   },
   {
@@ -273,7 +273,7 @@ window.FATIGA_DATA = {
    "ad": "EST _ CIATICA V1 _ 14 MAY -",
    "adset": "Directo",
    "freq": 1.62,
-   "gasto": 3052,
+   "gasto": 3053,
    "leads": 113,
    "cpl": 27
   },
@@ -318,7 +318,7 @@ window.FATIGA_DATA = {
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.57,
-   "gasto": 3910,
+   "gasto": 3911,
    "leads": 131,
    "cpl": 30
   },
@@ -327,7 +327,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.32,
-   "gasto": 5525,
+   "gasto": 5529,
    "leads": 176,
    "cpl": 31
   },
