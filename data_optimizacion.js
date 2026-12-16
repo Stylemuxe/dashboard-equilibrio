@@ -1,5 +1,5 @@
 window.OPTIMIZACION_DATA = {
- "actualizado": "16/12/2026 08:42",
+ "actualizado": "16/12/2026 08:43",
  "periodo": "2026-12-09 a 2026-12-15 (7 días) + fatiga mes en curso (2026-12-01 a 2026-12-16)",
  "items": [
   {
