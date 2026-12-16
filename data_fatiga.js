@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "16/12/2026 13:22",
+ "actualizado": "16/12/2026 13:38",
  "periodo": "2026-12-01 a 2026-12-16",
  "diagnostico": [
   {
@@ -30,8 +30,8 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautla",
    "adset": "Neuropatia",
    "veredicto": "CAMBIAR CREATIVO",
-   "freq": 2.68,
-   "gasto": 4002,
+   "freq": 2.69,
+   "gasto": 4009,
    "leads": 78,
    "cpl": 51,
    "pct_nuevos": 126,
@@ -43,7 +43,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATÍA",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.67,
-   "gasto": 6479,
+   "gasto": 6482,
    "leads": 156,
    "cpl": 42,
    "pct_nuevos": 55,
@@ -55,7 +55,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"📍 ¿Vives en San Juan del Río y te duele la...\"",
    "veredicto": "VIGILAR",
    "freq": 2.41,
-   "gasto": 7405,
+   "gasto": 7416,
    "leads": 91,
    "cpl": 81,
    "pct_nuevos": 55,
@@ -67,7 +67,7 @@ window.FATIGA_DATA = {
    "adset": "Directo",
    "veredicto": "VIGILAR",
    "freq": 2.4,
-   "gasto": 19473,
+   "gasto": 19483,
    "leads": 636,
    "cpl": 31,
    "pct_nuevos": 39,
@@ -79,7 +79,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia - Check",
    "veredicto": "VIGILAR",
    "freq": 2.39,
-   "gasto": 5382,
+   "gasto": 5387,
    "leads": 94,
    "cpl": 57,
    "pct_nuevos": 39,
@@ -91,7 +91,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.37,
-   "gasto": 7764,
+   "gasto": 7769,
    "leads": 138,
    "cpl": 56,
    "pct_nuevos": 38,
@@ -103,7 +103,7 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "VIGILAR",
    "freq": 2.33,
-   "gasto": 4495,
+   "gasto": 4497,
    "leads": 121,
    "cpl": 37,
    "pct_nuevos": 45,
@@ -115,9 +115,9 @@ window.FATIGA_DATA = {
    "adset": "Rodilla",
    "veredicto": "VIGILAR",
    "freq": 2.27,
-   "gasto": 6793,
-   "leads": 116,
-   "cpl": 59,
+   "gasto": 6803,
+   "leads": 117,
+   "cpl": 58,
    "pct_nuevos": 95,
    "cpm1": 26,
    "cpm2": 23
@@ -127,9 +127,9 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "VIGILAR",
    "freq": 2.27,
-   "gasto": 9097,
+   "gasto": 9104,
    "leads": 164,
-   "cpl": 55,
+   "cpl": 56,
    "pct_nuevos": 61,
    "cpm1": 25,
    "cpm2": 26
@@ -139,7 +139,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.26,
-   "gasto": 8918,
+   "gasto": 8920,
    "leads": 117,
    "cpl": 76,
    "pct_nuevos": 51,
@@ -151,7 +151,7 @@ window.FATIGA_DATA = {
    "adset": "Rodilla",
    "veredicto": "VIGILAR",
    "freq": 2.23,
-   "gasto": 1739,
+   "gasto": 1741,
    "leads": 41,
    "cpl": 42,
    "pct_nuevos": 65,
@@ -165,8 +165,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.35,
-   "gasto": 1954,
-   "leads": 365,
+   "gasto": 1958,
+   "leads": 366,
    "cpl": 5
   },
   {
@@ -174,7 +174,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.63,
-   "gasto": 885,
+   "gasto": 886,
    "leads": 178,
    "cpl": 5
   },
@@ -183,8 +183,8 @@ window.FATIGA_DATA = {
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA · GYM · DANY",
    "freq": 1.62,
-   "gasto": 1835,
-   "leads": 210,
+   "gasto": 1837,
+   "leads": 211,
    "cpl": 9
   },
   {
@@ -201,7 +201,7 @@ window.FATIGA_DATA = {
    "ad": "VID _ NEUROPATIA  01 ABRIL - Copia",
    "adset": "Directo",
    "freq": 1.65,
-   "gasto": 2449,
+   "gasto": 2453,
    "leads": 118,
    "cpl": 21
   },
@@ -219,7 +219,7 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1 · ZONAS 1.0",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
    "freq": 1.29,
-   "gasto": 1138,
+   "gasto": 1140,
    "leads": 47,
    "cpl": 24
   },
@@ -237,7 +237,7 @@ window.FATIGA_DATA = {
    "ad": "VID_QUIRO _ 1 ABRIL - Copia 2",
    "adset": "Directo",
    "freq": 1.21,
-   "gasto": 577,
+   "gasto": 578,
    "leads": 24,
    "cpl": 24
   },
@@ -246,7 +246,7 @@ window.FATIGA_DATA = {
    "ad": "QUERÉTARO FEED AGOSTO",
    "adset": "QUERÉTARO FEED AGOSTO",
    "freq": 1.63,
-   "gasto": 2519,
+   "gasto": 2521,
    "leads": 98,
    "cpl": 26
   },
@@ -255,8 +255,8 @@ window.FATIGA_DATA = {
    "ad": "TEPEYAC 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.65,
-   "gasto": 26522,
-   "leads": 981,
+   "gasto": 26535,
+   "leads": 982,
    "cpl": 27
   },
   {
@@ -264,7 +264,7 @@ window.FATIGA_DATA = {
    "ad": "EST - ESPALDA - Copia",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.39,
-   "gasto": 1203,
+   "gasto": 1208,
    "leads": 43,
    "cpl": 28
   },
@@ -281,9 +281,9 @@ window.FATIGA_DATA = {
    "cuenta": "Tepeyac",
    "ad": "VID - IRVIN · CLÍNICA",
    "adset": "TEPEYAC CLÍNICA (videos nov)",
-   "freq": 1.22,
-   "gasto": 6698,
-   "leads": 241,
+   "freq": 1.21,
+   "gasto": 6713,
+   "leads": 243,
    "cpl": 28
   },
   {
@@ -300,7 +300,7 @@ window.FATIGA_DATA = {
    "ad": "CUAUTITLÁN V4 NEUROPATIA - 12 NOV",
    "adset": "CUAUTITLAN 18 KM 25-65+",
    "freq": 1.75,
-   "gasto": 710,
+   "gasto": 711,
    "leads": 25,
    "cpl": 28
   },
@@ -318,7 +318,7 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"Recupera tu bienestar sin salir de Neza. 🏃‍♂️✨\"",
    "adset": "Publicación: \"Recupera tu bienestar sin salir de Neza. 🏃‍♂️✨\"",
    "freq": 1.43,
-   "gasto": 658,
+   "gasto": 663,
    "leads": 22,
    "cpl": 30
   },
@@ -326,8 +326,8 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "TLAHUAC · VID NEUROPATIA DIABETICA OCT · DE SEDE",
    "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
-   "freq": 1.59,
-   "gasto": 4454,
+   "freq": 1.58,
+   "gasto": 4458,
    "leads": 148,
    "cpl": 30
   },
@@ -336,7 +336,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO MANGUITO V2 5 JUN",
    "adset": "HOMBRO",
    "freq": 1.42,
-   "gasto": 1177,
+   "gasto": 1181,
    "leads": 39,
    "cpl": 30
   },
@@ -345,7 +345,7 @@ window.FATIGA_DATA = {
    "ad": "VID - NEUROPATIA DIABETICA V2 JUN",
    "adset": "Neuropatia",
    "freq": 1.42,
-   "gasto": 1116,
+   "gasto": 1117,
    "leads": 37,
    "cpl": 30
   },
@@ -372,7 +372,7 @@ window.FATIGA_DATA = {
    "ad": "GENERAL 1",
    "adset": "PROMOCIONES CDMX",
    "freq": 1.34,
-   "gasto": 6755,
+   "gasto": 6764,
    "leads": 212,
    "cpl": 32
   },
@@ -391,7 +391,7 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "freq": 1.61,
-   "gasto": 1655
+   "gasto": 1658
   }
  ]
 };
