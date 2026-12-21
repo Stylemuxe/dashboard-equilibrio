@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1797893347"></script>
-<script src="data_meta_2026-06.js?v=1797893347"></script>
-<script src="data_meta_2026-07.js?v=1797893347"></script>
-<script src="data_meta_2026-08.js?v=1797893347"></script>
-<script src="data_meta_2026-09.js?v=1797893347"></script>
-<script src="data_meta_2026-10.js?v=1797893347"></script>
-<script src="data_meta_2026-11.js?v=1797893347"></script>
-<script src="data_meta_2026-12.js?v=1797893347"></script>
-<script src="data_months.js?v=1797893347"></script>
+<script src="data_meta_2026-05.js?v=1797894092"></script>
+<script src="data_meta_2026-06.js?v=1797894092"></script>
+<script src="data_meta_2026-07.js?v=1797894092"></script>
+<script src="data_meta_2026-08.js?v=1797894092"></script>
+<script src="data_meta_2026-09.js?v=1797894092"></script>
+<script src="data_meta_2026-10.js?v=1797894092"></script>
+<script src="data_meta_2026-11.js?v=1797894092"></script>
+<script src="data_meta_2026-12.js?v=1797894092"></script>
+<script src="data_months.js?v=1797894092"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -1918,6 +1918,17 @@ body:not(.unlocked) #login{display:flex}
 
 <script>
 var DATA = null;
+// 21-dic-2026: las sedes de cada mes salen de los datos (DATA.sedes), no de una lista fija:
+// Mixquiahuala es franquicia desde nov-2026 y La Moderna es sede desde dic-2026.
+var ORDEN_BASE_SEDES = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Milpa Alta','La Moderna'];
+function listaSedes(d) {
+  d = d || DATA;
+  var ks = (d && d.sedes) ? Object.keys(d.sedes) : [];
+  if (!ks.length) return ORDEN_BASE_SEDES.slice(0, 8);
+  var out = ORDEN_BASE_SEDES.filter(function(c){ return ks.indexOf(c) >= 0; });
+  ks.forEach(function(c){ if (out.indexOf(c) < 0 && c.indexOf(' / ') < 0) out.push(c); });
+  return out;
+}
 let chartInst = {};
 let adModo = 'top';
 let leadsModo = 'todas_sedes';
@@ -2124,9 +2135,7 @@ function renderKPIs() {
   // la cuenta técnica que la procesó — a diferencia de una franquicia, no hay
   // un dueño externo transfiriendo ese dinero aparte). Lo que sí se excluye es
   // cualquier franquicia o Gerontología, que viven en sus propios buckets.
-  const SEDES_KPI = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco',
-                     'Balbuena','Tlahuac','Mixquiahuala','Milpa Alta',
-                     'Chalco / Milpa Alta / Tlahuac'];
+  const SEDES_KPI = listaSedes().concat(['Chalco / Milpa Alta / Tlahuac']);
   let leadsS=0, gastoS=0, asistS=0;
   let leadsF=0, gastoF=0, asistF=0;
   SEDES_KPI.forEach(k => { const v = s[k]||{}; leadsS+=v.leads_mes||0; gastoS+=v.gasto_mes||0; asistS+=v.asistidas||0; });
@@ -2246,9 +2255,7 @@ function renderKPIs() {
     // Sumar SOLO las sedes reales (las mismas de la tabla) — excluye boosts
     // mapeados a otras clinicas (ej. Ajusco) y "Promociones" que viven en el
     // bucket de sedes pero no son sedes.
-    var SEDES_REALES = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco',
-                        'Balbuena','Tlahuac','Mixquiahuala','Milpa Alta',
-                        'Chalco / Milpa Alta / Tlahuac'];
+    var SEDES_REALES = listaSedes().concat(['Chalco / Milpa Alta / Tlahuac']);
     var pLeadsS=0, pGastoS=0, pAsistS=0, pAgendS=0, mlS=0, mccS=0, mlF=0, mccF=0, agendF=0;
     SEDES_REALES.forEach(function(k){
       var v = s[k] || {};
@@ -2926,7 +2933,7 @@ function renderHoy() {
   var diaSedes = (DATA.diario_por_clinica || {})[hoyISO] || {};
   var diaFranq = (DATA.diario_franquicias || {})[hoyISO] || {};
   var diaOrganico = (DATA.diario_organico || {})[hoyISO] || {};
-  var sedes = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  var sedes = listaSedes();
   var franqs = Object.keys(DATA.franquicias).sort();
 
   function gastoTotalDia(d) { return (d.gasto||0) + (d.gasto_compl||0); }
@@ -3029,7 +3036,7 @@ function renderAyer() {
   var diaSedes = (DATA.diario_por_clinica || {})[ayer] || {};
   var diaFranq = (DATA.diario_franquicias || {})[ayer] || {};
   var diaOrganico = (DATA.diario_organico || {})[ayer] || {};
-  var sedes = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  var sedes = listaSedes();
   var piloto = ['Chalco / Milpa Alta / Tlahuac'];
   var franqs = Object.keys(DATA.franquicias).sort();
 
@@ -3154,7 +3161,7 @@ function pctLeadsBar(leads, meta) {
 function renderSedes() {
   // "Chalco / Milpa Alta / Tlahuac" (piloto multi-sede) se quita de esta tabla
   // a pedido del dueño — lleva en 0 y solo ensucia la vista.
-  const orden = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  const orden = listaSedes();
   let html = '', tLeads=0, tGasto=0, tAsist=0, tAgend=0, tLeadsCC=0, tReales=0;
   orden.forEach(c => {
     const v = DATA.sedes[c] || {};
@@ -3967,7 +3974,7 @@ function switchLeadsModo(modo, btn) {
 }
 
 function renderLeadsFiltros() {
-  var sedes = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  var sedes = listaSedes();
   var franq  = Object.keys(DATA.franquicias).sort();
   var sel = document.getElementById('filtroLeadsClinica');
   sel.innerHTML = '<option value="">— Selecciona —</option>';  // reset: evita optgroups duplicados al cambiar de mes
@@ -3995,8 +4002,7 @@ function renderLeadsDiarios() {
     // sedes por diario_por_clinica da 539) — mismo tipo de bug que ya
     // arreglamos en "Leads y gasto de ayer". Se suma directo de
     // diario_por_clinica, que sí es la fuente completa y verificada.
-    var SEDES_REALES_DIARIO = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco',
-                                'Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+    var SEDES_REALES_DIARIO = listaSedes();
     var diarioCompl = DATA.diario_organico || {};
     fechas  = Object.keys(diarioPc).sort();
     labels  = fechas.map(function(f){ return f.slice(5); });
@@ -4097,7 +4103,7 @@ function renderLeadsDiarios() {
 
 // ── CPL Diario por Clínica individual ──
 function renderCplFiltros() {
-  const sedes = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  const sedes = listaSedes();
   const franq  = Object.keys(DATA.franquicias).sort();
   const sel = document.getElementById('filtroCplClinica');
   sel.innerHTML = '<option value="">— Selecciona una clínica —</option>';  // reset: evita optgroups duplicados al cambiar de mes
@@ -4132,7 +4138,7 @@ function renderCplClinica() {
   // Mismo listado que renderCplFiltros() — el promedio combinado solo suma
   // las clínicas reales del grupo (no pilotos ni duplicados).
   const gruposPromedio = tipo === 's'
-    ? ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta']
+    ? listaSedes()
     : Object.keys(DATA.franquicias || {});
 
   const dias = fechas.map(f => {
@@ -4213,7 +4219,7 @@ function renderCplClinica() {
 function renderDiario(modo) {
   const fuente = modo === 'sedes' ? DATA.diario_por_clinica : DATA.diario_franquicias;
   const clinicas = modo === 'sedes'
-    ? ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta']
+    ? listaSedes()
     : Object.keys(DATA.franquicias).sort();
 
   const fechas = Object.keys(fuente || {}).sort();
@@ -4439,7 +4445,7 @@ function dxAdset(nombre) {
 }
 
 function renderOptFiltros() {
-  var clinicas = ['Ecatepec','Neza','Chalco','Plaza Neza','Coacalco','Balbuena','Tlahuac','Mixquiahuala','Milpa Alta'];
+  var clinicas = listaSedes();
   var sel = document.getElementById('filtroOptClinica');
   sel.innerHTML = '<option value="">— Todas las clínicas —</option>';  // reset: evita opciones duplicadas al cambiar de mes
   clinicas.forEach(function(c){ var o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
@@ -5165,8 +5171,8 @@ document.getElementById('headerDate');
     el = document.getElementById('mjRefTitulo');         if (el) el.textContent = mesLbl || 'mes seleccionado';
     el = document.getElementById('mjRefTituloFranq');    if (el) el.textContent = mesLbl || 'mes seleccionado';
 
-    REF_SEDES = datosMes(DATA.sedes, ORDEN_SEDES);
-    var sedes = ORDEN_SEDES.filter(function(c){ return REF_SEDES[c]; });
+    REF_SEDES = datosMes(DATA.sedes, listaSedes());
+    var sedes = listaSedes().filter(function(c){ return REF_SEDES[c]; });
     renderGrupo(REF_SEDES, sedes, {kpis:'mjKpisSedes', tablaRef:'tablaRefSedes', tbody:'tbodyProyectorSedes', tfoot:'tfootProyectorSedes'}, window.mjCalcSedes, 'mjCalcSedes');
 
     var ORDEN_FRANQ = Object.keys(DATA.franquicias || {}).sort();
