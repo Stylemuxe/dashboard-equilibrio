@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "21/12/2026 01:25",
+ "actualizado": "21/12/2026 01:40",
  "periodo": "2026-12-01 a 2026-12-21",
  "diagnostico": [
   {
@@ -91,7 +91,7 @@ window.FATIGA_DATA = {
    "adset": "CHALCO FEED DICIEMBRE",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.63,
-   "gasto": 13566,
+   "gasto": 13568,
    "leads": 159,
    "cpl": 85,
    "pct_nuevos": 765,
@@ -127,7 +127,7 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.54,
-   "gasto": 11527,
+   "gasto": 11528,
    "leads": 199,
    "cpl": 58,
    "pct_nuevos": 50,
@@ -175,7 +175,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.48,
-   "gasto": 20069,
+   "gasto": 20072,
    "leads": 308,
    "cpl": 65,
    "pct_nuevos": 91,
@@ -187,7 +187,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.42,
-   "gasto": 31685,
+   "gasto": 31688,
    "leads": 494,
    "cpl": 64,
    "pct_nuevos": 47,
@@ -247,7 +247,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.31,
-   "gasto": 9339,
+   "gasto": 9340,
    "leads": 119,
    "cpl": 78,
    "pct_nuevos": 34,
@@ -283,7 +283,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "VIGILAR",
    "freq": 2.29,
-   "gasto": 39652,
+   "gasto": 39655,
    "leads": 543,
    "cpl": 73,
    "pct_nuevos": 59,
@@ -295,7 +295,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.28,
-   "gasto": 8512,
+   "gasto": 8513,
    "leads": 209,
    "cpl": 41,
    "pct_nuevos": 85,
@@ -331,7 +331,7 @@ window.FATIGA_DATA = {
    "adset": "COACALCO · BAILE · BOT",
    "veredicto": "VIGILAR",
    "freq": 2.2,
-   "gasto": 2705,
+   "gasto": 2706,
    "leads": 404,
    "cpl": 7,
    "pct_nuevos": 94,
@@ -345,7 +345,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 2476,
+   "gasto": 2479,
    "leads": 453,
    "cpl": 5
   },
@@ -363,7 +363,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE COACALCO HORARIOS CORREGIDOS - 11 DIC",
    "adset": "COACALCO · BAILE · BOT",
    "freq": 1.59,
-   "gasto": 1157,
+   "gasto": 1158,
    "leads": 173,
    "cpl": 7
   },
@@ -570,14 +570,14 @@ window.FATIGA_DATA = {
   {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
-   "freq": 1.92,
-   "gasto": 3025
+   "freq": 1.93,
+   "gasto": 3030
   },
   {
    "cuenta": "Promo/Compl.",
    "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
    "freq": 1.17,
-   "gasto": 1307
+   "gasto": 1308
   }
  ]
 };
