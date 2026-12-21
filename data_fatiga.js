@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "21/12/2026 01:40",
+ "actualizado": "21/12/2026 02:28",
  "periodo": "2026-12-01 a 2026-12-21",
  "diagnostico": [
   {
@@ -67,7 +67,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"📍 ¿Vives en San Juan del Río y te duele la...\"",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.7,
-   "gasto": 9299,
+   "gasto": 9300,
    "leads": 122,
    "cpl": 76,
    "pct_nuevos": 46,
@@ -90,11 +90,11 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "adset": "CHALCO FEED DICIEMBRE",
    "veredicto": "CAMBIAR CREATIVO",
-   "freq": 2.63,
-   "gasto": 13568,
+   "freq": 2.62,
+   "gasto": 13574,
    "leads": 159,
    "cpl": 85,
-   "pct_nuevos": 765,
+   "pct_nuevos": 766,
    "cpm1": 45,
    "cpm2": 45
   },
@@ -115,7 +115,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia - Check",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.61,
-   "gasto": 6482,
+   "gasto": 6483,
    "leads": 114,
    "cpl": 57,
    "pct_nuevos": 31,
@@ -139,7 +139,7 @@ window.FATIGA_DATA = {
    "adset": "PACHUCA PR1 RECORRIDO - FEED DIC",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.51,
-   "gasto": 11661,
+   "gasto": 11662,
    "leads": 159,
    "cpl": 73,
    "pct_nuevos": 88,
@@ -163,7 +163,7 @@ window.FATIGA_DATA = {
    "adset": "Rodilla",
    "veredicto": "VIGILAR",
    "freq": 2.5,
-   "gasto": 8883,
+   "gasto": 8884,
    "leads": 151,
    "cpl": 59,
    "pct_nuevos": 89,
@@ -175,7 +175,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.48,
-   "gasto": 20072,
+   "gasto": 20080,
    "leads": 308,
    "cpl": 65,
    "pct_nuevos": 91,
@@ -187,7 +187,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.42,
-   "gasto": 31688,
+   "gasto": 31693,
    "leads": 494,
    "cpl": 64,
    "pct_nuevos": 47,
@@ -211,7 +211,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia",
    "veredicto": "VIGILAR",
    "freq": 2.39,
-   "gasto": 3516,
+   "gasto": 3517,
    "leads": 69,
    "cpl": 51,
    "pct_nuevos": 93,
@@ -223,7 +223,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.39,
-   "gasto": 6884,
+   "gasto": 6885,
    "leads": 165,
    "cpl": 42,
    "pct_nuevos": 39,
@@ -247,7 +247,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.31,
-   "gasto": 9340,
+   "gasto": 9341,
    "leads": 119,
    "cpl": 78,
    "pct_nuevos": 34,
@@ -283,8 +283,8 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "VIGILAR",
    "freq": 2.29,
-   "gasto": 39655,
-   "leads": 543,
+   "gasto": 39662,
+   "leads": 544,
    "cpl": 73,
    "pct_nuevos": 59,
    "cpm1": 40,
@@ -331,7 +331,7 @@ window.FATIGA_DATA = {
    "adset": "COACALCO · BAILE · BOT",
    "veredicto": "VIGILAR",
    "freq": 2.2,
-   "gasto": 2706,
+   "gasto": 2707,
    "leads": 404,
    "cpl": 7,
    "pct_nuevos": 94,
@@ -345,8 +345,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 2479,
-   "leads": 453,
+   "gasto": 2486,
+   "leads": 454,
    "cpl": 5
   },
   {
@@ -354,7 +354,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.82,
-   "gasto": 1625,
+   "gasto": 1627,
    "leads": 306,
    "cpl": 5
   },
@@ -363,7 +363,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE COACALCO HORARIOS CORREGIDOS - 11 DIC",
    "adset": "COACALCO · BAILE · BOT",
    "freq": 1.59,
-   "gasto": 1158,
+   "gasto": 1159,
    "leads": 173,
    "cpl": 7
   },
@@ -435,7 +435,7 @@ window.FATIGA_DATA = {
    "ad": "QUERÉTARO FEED AGOSTO",
    "adset": "QUERÉTARO FEED AGOSTO",
    "freq": 1.71,
-   "gasto": 3204,
+   "gasto": 3205,
    "leads": 129,
    "cpl": 25
   },
@@ -489,7 +489,7 @@ window.FATIGA_DATA = {
    "ad": "VID - HOMBRO MANGUITO V2 5 JUN",
    "adset": "HOMBRO",
    "freq": 1.48,
-   "gasto": 1768,
+   "gasto": 1769,
    "leads": 63,
    "cpl": 28
   },
@@ -543,7 +543,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
    "freq": 1.59,
-   "gasto": 1381,
+   "gasto": 1382,
    "leads": 44,
    "cpl": 31
   },
@@ -571,13 +571,13 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "freq": 1.93,
-   "gasto": 3030
+   "gasto": 3036
   },
   {
    "cuenta": "Promo/Compl.",
    "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
    "freq": 1.17,
-   "gasto": 1308
+   "gasto": 1314
   }
  ]
 };
