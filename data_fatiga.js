@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "21/12/2026 04:25",
+ "actualizado": "21/12/2026 04:40",
  "periodo": "2026-12-01 a 2026-12-21",
  "diagnostico": [
   {
@@ -67,7 +67,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"📍 ¿Vives en San Juan del Río y te duele la...\"",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.7,
-   "gasto": 9302,
+   "gasto": 9303,
    "leads": 122,
    "cpl": 76,
    "pct_nuevos": 46,
@@ -91,9 +91,9 @@ window.FATIGA_DATA = {
    "adset": "CHALCO FEED DICIEMBRE",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.63,
-   "gasto": 13587,
-   "leads": 160,
-   "cpl": 85,
+   "gasto": 13588,
+   "leads": 161,
+   "cpl": 84,
    "pct_nuevos": 766,
    "cpm1": 45,
    "cpm2": 45
@@ -127,7 +127,7 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.54,
-   "gasto": 11534,
+   "gasto": 11535,
    "leads": 199,
    "cpl": 58,
    "pct_nuevos": 50,
@@ -175,7 +175,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.48,
-   "gasto": 20104,
+   "gasto": 20108,
    "leads": 311,
    "cpl": 65,
    "pct_nuevos": 91,
@@ -187,7 +187,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.42,
-   "gasto": 31712,
+   "gasto": 31718,
    "leads": 495,
    "cpl": 64,
    "pct_nuevos": 47,
@@ -211,7 +211,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia",
    "veredicto": "VIGILAR",
    "freq": 2.39,
-   "gasto": 3519,
+   "gasto": 3520,
    "leads": 69,
    "cpl": 51,
    "pct_nuevos": 93,
@@ -247,7 +247,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.31,
-   "gasto": 9342,
+   "gasto": 9343,
    "leads": 119,
    "cpl": 79,
    "pct_nuevos": 34,
@@ -283,7 +283,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "VIGILAR",
    "freq": 2.29,
-   "gasto": 39671,
+   "gasto": 39673,
    "leads": 544,
    "cpl": 73,
    "pct_nuevos": 60,
@@ -331,7 +331,7 @@ window.FATIGA_DATA = {
    "adset": "COACALCO · BAILE · BOT",
    "veredicto": "VIGILAR",
    "freq": 2.2,
-   "gasto": 2710,
+   "gasto": 2711,
    "leads": 404,
    "cpl": 7,
    "pct_nuevos": 94,
@@ -345,7 +345,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 2497,
+   "gasto": 2498,
    "leads": 458,
    "cpl": 5
   },
@@ -363,7 +363,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE COACALCO HORARIOS CORREGIDOS - 11 DIC",
    "adset": "COACALCO · BAILE · BOT",
    "freq": 1.59,
-   "gasto": 1162,
+   "gasto": 1163,
    "leads": 173,
    "cpl": 7
   },
@@ -577,7 +577,7 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
    "freq": 1.17,
-   "gasto": 1326
+   "gasto": 1327
   }
  ]
 };
