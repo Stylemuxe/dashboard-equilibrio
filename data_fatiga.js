@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "21/12/2026 02:28",
+ "actualizado": "21/12/2026 02:41",
  "periodo": "2026-12-01 a 2026-12-21",
  "diagnostico": [
   {
@@ -79,7 +79,7 @@ window.FATIGA_DATA = {
    "adset": "Directo",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.67,
-   "gasto": 24398,
+   "gasto": 24400,
    "leads": 798,
    "cpl": 31,
    "pct_nuevos": 36,
@@ -115,7 +115,7 @@ window.FATIGA_DATA = {
    "adset": "Neuropatia - Check",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.61,
-   "gasto": 6483,
+   "gasto": 6484,
    "leads": 114,
    "cpl": 57,
    "pct_nuevos": 31,
@@ -127,7 +127,7 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.54,
-   "gasto": 11528,
+   "gasto": 11529,
    "leads": 199,
    "cpl": 58,
    "pct_nuevos": 50,
@@ -175,7 +175,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.48,
-   "gasto": 20080,
+   "gasto": 20083,
    "leads": 308,
    "cpl": 65,
    "pct_nuevos": 91,
@@ -187,7 +187,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.42,
-   "gasto": 31693,
+   "gasto": 31694,
    "leads": 494,
    "cpl": 64,
    "pct_nuevos": 47,
@@ -259,7 +259,7 @@ window.FATIGA_DATA = {
    "adset": "CUAUTITLÁN FEED DICIEMBRE",
    "veredicto": "VIGILAR",
    "freq": 2.31,
-   "gasto": 3173,
+   "gasto": 3174,
    "leads": 49,
    "cpl": 65,
    "pct_nuevos": 578,
@@ -283,7 +283,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "VIGILAR",
    "freq": 2.29,
-   "gasto": 39662,
+   "gasto": 39663,
    "leads": 544,
    "cpl": 73,
    "pct_nuevos": 59,
@@ -345,8 +345,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 2486,
-   "leads": 454,
+   "gasto": 2487,
+   "leads": 455,
    "cpl": 5
   },
   {
@@ -354,7 +354,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.82,
-   "gasto": 1627,
+   "gasto": 1628,
    "leads": 306,
    "cpl": 5
   },
@@ -480,7 +480,7 @@ window.FATIGA_DATA = {
    "ad": "VID_QUIRO _ 1 ABRIL - Copia 2",
    "adset": "Directo",
    "freq": 1.4,
-   "gasto": 2738,
+   "gasto": 2740,
    "leads": 101,
    "cpl": 27
   },
@@ -571,13 +571,13 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "freq": 1.93,
-   "gasto": 3036
+   "gasto": 3037
   },
   {
    "cuenta": "Promo/Compl.",
    "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
    "freq": 1.17,
-   "gasto": 1314
+   "gasto": 1315
   }
  ]
 };
