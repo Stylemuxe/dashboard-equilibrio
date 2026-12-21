@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "21/12/2026 00:40",
+ "actualizado": "21/12/2026 00:57",
  "periodo": "2026-12-01 a 2026-12-21",
  "diagnostico": [
   {
@@ -91,10 +91,10 @@ window.FATIGA_DATA = {
    "adset": "CHALCO FEED DICIEMBRE",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.63,
-   "gasto": 13554,
+   "gasto": 13560,
    "leads": 159,
    "cpl": 85,
-   "pct_nuevos": 764,
+   "pct_nuevos": 765,
    "cpm1": 45,
    "cpm2": 45
   },
@@ -127,7 +127,7 @@ window.FATIGA_DATA = {
    "adset": "Espalda",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.54,
-   "gasto": 11525,
+   "gasto": 11526,
    "leads": 199,
    "cpl": 58,
    "pct_nuevos": 50,
@@ -139,7 +139,7 @@ window.FATIGA_DATA = {
    "adset": "PACHUCA PR1 RECORRIDO - FEED DIC",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.51,
-   "gasto": 11659,
+   "gasto": 11660,
    "leads": 159,
    "cpl": 73,
    "pct_nuevos": 88,
@@ -175,7 +175,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.48,
-   "gasto": 20050,
+   "gasto": 20058,
    "leads": 308,
    "cpl": 65,
    "pct_nuevos": 91,
@@ -187,7 +187,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "VIGILAR",
    "freq": 2.42,
-   "gasto": 31670,
+   "gasto": 31675,
    "leads": 494,
    "cpl": 64,
    "pct_nuevos": 47,
@@ -283,7 +283,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "VIGILAR",
    "freq": 2.29,
-   "gasto": 39632,
+   "gasto": 39639,
    "leads": 542,
    "cpl": 73,
    "pct_nuevos": 59,
@@ -295,7 +295,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.28,
-   "gasto": 8511,
+   "gasto": 8512,
    "leads": 209,
    "cpl": 41,
    "pct_nuevos": 85,
@@ -307,9 +307,9 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "VIGILAR",
    "freq": 2.25,
-   "gasto": 2992,
+   "gasto": 2993,
    "leads": 146,
-   "cpl": 20,
+   "cpl": 21,
    "pct_nuevos": 125,
    "cpm1": 50,
    "cpm2": 52
@@ -333,8 +333,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 2464,
-   "leads": 452,
+   "gasto": 2469,
+   "leads": 453,
    "cpl": 5
   },
   {
@@ -342,7 +342,7 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE NEZA HORARIOS - 24 NOV",
    "adset": "NEZA · BAILE · BOT",
    "freq": 1.82,
-   "gasto": 1620,
+   "gasto": 1622,
    "leads": 306,
    "cpl": 5
   },
@@ -350,8 +350,8 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "GERO BAILE COACALCO HORARIOS CORREGIDOS - 11 DIC",
    "adset": "COACALCO · BAILE · BOT",
-   "freq": 1.6,
-   "gasto": 1155,
+   "freq": 1.59,
+   "gasto": 1156,
    "leads": 173,
    "cpl": 7
   },
@@ -359,8 +359,8 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "ad": "VID _  Gym para personas mayores OMAR _ 08 SEP",
    "adset": "BALBUENA · GYM · DANY",
-   "freq": 1.69,
-   "gasto": 2196,
+   "freq": 1.7,
+   "gasto": 2197,
    "leads": 244,
    "cpl": 9
   },
@@ -530,8 +530,8 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID - ANSIEDAD V1 JUL · 11 DIC",
    "adset": "ESTRÉS Y ANSIEDAD",
-   "freq": 1.64,
-   "gasto": 723,
+   "freq": 1.63,
+   "gasto": 724,
    "leads": 23,
    "cpl": 31
   },
@@ -540,7 +540,7 @@ window.FATIGA_DATA = {
    "ad": "NICOLAS ROMERO 1",
    "adset": "PROMOCIONES EDOMEX",
    "freq": 1.59,
-   "gasto": 1378,
+   "gasto": 1379,
    "leads": 44,
    "cpl": 31
   },
@@ -559,13 +559,13 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "freq": 1.92,
-   "gasto": 3010
+   "gasto": 3018
   },
   {
    "cuenta": "Promo/Compl.",
    "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
    "freq": 1.17,
-   "gasto": 1302
+   "gasto": 1304
   }
  ]
 };
