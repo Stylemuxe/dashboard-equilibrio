@@ -96,7 +96,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 170,
       "pct_meta": 57.1,
       "restan": 73,
-      "cpa": 1083.71
+      "cpa": 1083.71,
+      "cc": {
+        "leads_cc": 181,
+        "reales": 97,
+        "res": 4
+      }
     },
     "Neza": {
       "leads_mes": 1664,
@@ -206,7 +211,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 266,
       "pct_meta": 47.0,
       "restan": 141,
-      "cpa": 767.43
+      "cpa": 767.43,
+      "cc": {
+        "leads_cc": 255,
+        "reales": 125,
+        "res": 6
+      }
     },
     "Balbuena": {
       "leads_mes": 2538,
@@ -271,7 +281,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 235,
       "pct_meta": 70.2,
       "restan": 70,
-      "cpa": 908.96
+      "cpa": 908.96,
+      "cc": {
+        "leads_cc": 275,
+        "reales": 166,
+        "res": 10
+      }
     },
     "Chalco": {
       "leads_mes": 1934,
@@ -366,7 +381,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 256,
       "pct_meta": 93.0,
       "restan": 18,
-      "cpa": 569.72
+      "cpa": 569.72,
+      "cc": {
+        "leads_cc": 389,
+        "reales": 240,
+        "res": 24
+      }
     },
     "Coacalco": {
       "leads_mes": 2246,
@@ -441,7 +461,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 230,
       "pct_meta": 60.4,
       "restan": 91,
-      "cpa": 1009.47
+      "cpa": 1009.47,
+      "cc": {
+        "leads_cc": 237,
+        "reales": 140,
+        "res": 12
+      }
     },
     "Tlahuac": {
       "leads_mes": 1038,
@@ -511,7 +536,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 105,
       "pct_meta": 98.1,
       "restan": 2,
-      "cpa": 793.15
+      "cpa": 793.15,
+      "cc": {
+        "leads_cc": 173,
+        "reales": 104,
+        "res": 8
+      }
     },
     "Milpa Alta": {
       "leads_mes": 459,
@@ -551,7 +581,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 139,
       "pct_meta": 48.9,
       "restan": 71,
-      "cpa": 614.51
+      "cpa": 614.51,
+      "cc": {
+        "leads_cc": 107,
+        "reales": 68,
+        "res": 8
+      }
     },
     "Ecatepec": {
       "leads_mes": 1455,
@@ -631,7 +666,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 161,
       "pct_meta": 71.4,
       "restan": 46,
-      "cpa": 644.87
+      "cpa": 644.87,
+      "cc": {
+        "leads_cc": 240,
+        "reales": 115,
+        "res": 7
+      }
     },
     "La Moderna": {
       "leads_mes": 893,
@@ -645,7 +685,12 @@ MESES_DATA["2026-12"] = {
       "restan": 0,
       "cpa": 705.8,
       "campanas": [],
-      "pp_diario_meta": 0
+      "pp_diario_meta": 0,
+      "cc": {
+        "leads_cc": 73,
+        "reales": 42,
+        "res": 4
+      }
     }
   },
   "franquicias": {
@@ -660,7 +705,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 95,
       "pct_meta": 100.0,
       "restan": 0,
-      "cpa": 641.27
+      "cpa": 641.27,
+      "cc": {
+        "leads_cc": 163,
+        "reales": 95,
+        "res": 8
+      }
     },
     "Pachuca": {
       "leads_mes": 1144,
@@ -673,7 +723,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 130,
       "pct_meta": 56.2,
       "restan": 57,
-      "cpa": 870.87
+      "cpa": 870.87,
+      "cc": {
+        "leads_cc": 141,
+        "reales": 73,
+        "res": 5
+      }
     },
     "Claveria": {
       "leads_mes": 1178,
@@ -686,7 +741,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 120,
       "pct_meta": 106.7,
       "restan": 0,
-      "cpa": 440.09
+      "cpa": 440.09,
+      "cc": {
+        "leads_cc": 197,
+        "reales": 130,
+        "res": 5
+      }
     },
     "Valle Dorado": {
       "leads_mes": 808,
@@ -699,7 +759,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 83,
       "pct_meta": 109.6,
       "restan": 0,
-      "cpa": 507.33
+      "cpa": 507.33,
+      "cc": {
+        "leads_cc": 133,
+        "reales": 91,
+        "res": 4
+      }
     },
     "Satelite": {
       "leads_mes": 1049,
@@ -712,7 +777,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 95,
       "pct_meta": 82.1,
       "restan": 17,
-      "cpa": 708.8
+      "cpa": 708.8,
+      "cc": {
+        "leads_cc": 116,
+        "reales": 78,
+        "res": 5
+      }
     },
     "San Juan del Rio": {
       "leads_mes": 576,
@@ -725,7 +795,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 81,
       "pct_meta": 84.0,
       "restan": 13,
-      "cpa": 582.43
+      "cpa": 582.43,
+      "cc": {
+        "leads_cc": 95,
+        "reales": 68,
+        "res": 6
+      }
     },
     "Queretaro": {
       "leads_mes": 1009,
@@ -738,7 +813,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 70,
       "pct_meta": 80.0,
       "restan": 14,
-      "cpa": 546.96
+      "cpa": 546.96,
+      "cc": {
+        "leads_cc": 85,
+        "reales": 56,
+        "res": 2
+      }
     },
     "Tepeyac": {
       "leads_mes": 1481,
@@ -751,7 +831,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 138,
       "pct_meta": 63.0,
       "restan": 51,
-      "cpa": 697.33
+      "cpa": 697.33,
+      "cc": {
+        "leads_cc": 121,
+        "reales": 87,
+        "res": 12
+      }
     },
     "Xochimilco": {
       "leads_mes": 951,
@@ -764,7 +849,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 120,
       "pct_meta": 102.5,
       "restan": 0,
-      "cpa": 411.56
+      "cpa": 411.56,
+      "cc": {
+        "leads_cc": 173,
+        "reales": 123,
+        "res": 10
+      }
     },
     "Cuautitlan": {
       "leads_mes": 1186,
@@ -777,7 +867,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 93,
       "pct_meta": 86.0,
       "restan": 13,
-      "cpa": 473.64
+      "cpa": 473.64,
+      "cc": {
+        "leads_cc": 164,
+        "reales": 82,
+        "res": 5
+      }
     },
     "Nicolas Romero": {
       "leads_mes": 1026,
@@ -790,7 +885,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 95,
       "pct_meta": 118.9,
       "restan": 0,
-      "cpa": 433.86
+      "cpa": 433.86,
+      "cc": {
+        "leads_cc": 167,
+        "reales": 113,
+        "res": 8
+      }
     },
     "Cuautla": {
       "leads_mes": 625,
@@ -803,7 +903,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 70,
       "pct_meta": 101.4,
       "restan": 0,
-      "cpa": 401.68
+      "cpa": 401.68,
+      "cc": {
+        "leads_cc": 120,
+        "reales": 71,
+        "res": 5
+      }
     },
     "Lindavista": {
       "leads_mes": 678,
@@ -816,7 +921,12 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 70,
       "pct_meta": 91.4,
       "restan": 6,
-      "cpa": 682.91
+      "cpa": 682.91,
+      "cc": {
+        "leads_cc": 114,
+        "reales": 64,
+        "res": 10
+      }
     },
     "Mixquiahuala": {
       "leads_mes": 792,
@@ -829,7 +939,12 @@ MESES_DATA["2026-12"] = {
       "pct_meta": 104.1,
       "restan": 0,
       "cpa": 456.39,
-      "account_id": ""
+      "account_id": "",
+      "cc": {
+        "leads_cc": 140,
+        "reales": 103,
+        "res": 0
+      }
     }
   },
   "top_ads_sedes": [
@@ -9534,7 +9649,7 @@ MESES_DATA["2026-12"] = {
       "impresiones": 1313
     },
     {
-      "clinica": "Plaza Neza",
+      "clinica": "Chalco",
       "campana": "CHALCO FEED OCTUBRE",
       "adset": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
       "anuncio": "Publicación: \"📍 Equilibrio Total Plaza Neza\"",
@@ -36809,5 +36924,254 @@ MESES_DATA["2026-12"] = {
   },
   "reclutamiento": {
     "gasto_mes": 0.0
+  },
+  "cc_dx": {
+    "Tlahuac": {
+      "Cervical": 6,
+      "Espalda": 24,
+      "Neuropatia": 11,
+      "Pie/Tobillo": 11,
+      "Rodilla": 21,
+      "Tunel Carpiano": 1,
+      "Acupuntura": 5,
+      "Hombro": 12,
+      "Quiropractica": 3
+    },
+    "Tepeyac": {
+      "Pie/Tobillo": 3,
+      "Espalda": 11,
+      "Rodilla": 6,
+      "Neuropatia": 12,
+      "Hombro": 27,
+      "Quiropractica": 5,
+      "Tunel Carpiano": 1,
+      "Varices": 3,
+      "Cervical": 1,
+      "Acupuntura": 3
+    },
+    "Cuautitlan": {
+      "Hombro": 7,
+      "Neuropatia": 15,
+      "Espalda": 23,
+      "Cervical": 6,
+      "Quiropractica": 3,
+      "Rodilla": 12,
+      "Acupuntura": 4,
+      "Pie/Tobillo": 3
+    },
+    "Chalco": {
+      "Neuropatia": 25,
+      "Pie/Tobillo": 19,
+      "Rodilla": 42,
+      "Espalda": 78,
+      "Hombro": 19,
+      "Cervical": 12,
+      "Varices": 3,
+      "Acupuntura": 12,
+      "Quiropractica": 9,
+      "Tunel Carpiano": 1
+    },
+    "Milpa Alta": {
+      "Rodilla": 12,
+      "Espalda": 19,
+      "Quiropractica": 7,
+      "Hombro": 13,
+      "Neuropatia": 15,
+      "Pie/Tobillo": 2
+    },
+    "Satelite": {
+      "Pie/Tobillo": 2,
+      "Quiropractica": 10,
+      "Espalda": 10,
+      "Neuropatia": 9,
+      "Hombro": 16,
+      "Acupuntura": 6,
+      "Artritis": 1,
+      "Rodilla": 16,
+      "Cervical": 3,
+      "Varices": 1
+    },
+    "Ajusco": {
+      "Cervical": 7,
+      "Rodilla": 10,
+      "Espalda": 25,
+      "Hombro": 22,
+      "Neuropatia": 5,
+      "Pie/Tobillo": 4,
+      "Quiropractica": 4,
+      "Acupuntura": 3,
+      "Tunel Carpiano": 1,
+      "Artritis": 1
+    },
+    "Xochimilco": {
+      "Cervical": 10,
+      "Acupuntura": 17,
+      "Espalda": 30,
+      "Hombro": 11,
+      "Pie/Tobillo": 10,
+      "Neuropatia": 5,
+      "Quiropractica": 11,
+      "Rodilla": 15,
+      "Varices": 1,
+      "Tunel Carpiano": 2
+    },
+    "Plaza Neza": {
+      "Espalda": 24,
+      "Rodilla": 26,
+      "Hombro": 16,
+      "Neuropatia": 16,
+      "Artritis": 2,
+      "Pie/Tobillo": 3,
+      "Cervical": 1,
+      "Quiropractica": 2
+    },
+    "Coacalco": {
+      "Espalda": 37,
+      "Hombro": 8,
+      "Acupuntura": 12,
+      "Pie/Tobillo": 18,
+      "Neuropatia": 21,
+      "Rodilla": 25,
+      "Artritis": 1,
+      "Cervical": 2,
+      "Quiropractica": 3,
+      "Tunel Carpiano": 1
+    },
+    "Lindavista": {
+      "Cervical": 5,
+      "Acupuntura": 4,
+      "Espalda": 16,
+      "Hombro": 8,
+      "Rodilla": 10,
+      "Neuropatia": 4,
+      "Pie/Tobillo": 6,
+      "Quiropractica": 3
+    },
+    "Balbuena": {
+      "Espalda": 48,
+      "Acupuntura": 16,
+      "Cervical": 13,
+      "Pie/Tobillo": 7,
+      "Hombro": 23,
+      "Rodilla": 20,
+      "Neuropatia": 10,
+      "Quiropractica": 3
+    },
+    "Claveria": {
+      "Espalda": 38,
+      "Hombro": 19,
+      "Neuropatia": 13,
+      "Cervical": 11,
+      "Rodilla": 20,
+      "Pie/Tobillo": 6,
+      "Acupuntura": 3,
+      "Varices": 1,
+      "Quiropractica": 1,
+      "Tunel Carpiano": 2
+    },
+    "Nicolas Romero": {
+      "Espalda": 32,
+      "Rodilla": 19,
+      "Hombro": 18,
+      "Cervical": 5,
+      "Neuropatia": 11,
+      "Pie/Tobillo": 10,
+      "Quiropractica": 5,
+      "Acupuntura": 3,
+      "Varices": 1
+    },
+    "La Moderna": {
+      "Hombro": 13,
+      "Cervical": 2,
+      "Neuropatia": 4,
+      "Espalda": 10,
+      "Rodilla": 3,
+      "Pie/Tobillo": 1,
+      "Varices": 2,
+      "Quiropractica": 2
+    },
+    "Cuautla": {
+      "Espalda": 23,
+      "Pie/Tobillo": 3,
+      "Neuropatia": 9,
+      "Rodilla": 10,
+      "Hombro": 8,
+      "Acupuntura": 3,
+      "Cervical": 5
+    },
+    "Valle Dorado": {
+      "Hombro": 28,
+      "Rodilla": 17,
+      "Pie/Tobillo": 5,
+      "Espalda": 13,
+      "Neuropatia": 7,
+      "Cervical": 5,
+      "Quiropractica": 5,
+      "Varices": 1,
+      "Acupuntura": 2
+    },
+    "Mixquiahuala": {
+      "Cervical": 2,
+      "Espalda": 28,
+      "Neuropatia": 17,
+      "Rodilla": 26,
+      "Hombro": 15,
+      "Pie/Tobillo": 5,
+      "Tunel Carpiano": 2
+    },
+    "Queretaro": {
+      "Neuropatia": 15,
+      "Hombro": 9,
+      "Pie/Tobillo": 3,
+      "Cervical": 2,
+      "Rodilla": 4,
+      "Espalda": 10,
+      "Acupuntura": 1,
+      "Tunel Carpiano": 2,
+      "Quiropractica": 1
+    },
+    "San Juan del Rio": {
+      "Espalda": 11,
+      "Acupuntura": 4,
+      "Hombro": 14,
+      "Rodilla": 7,
+      "Pie/Tobillo": 8,
+      "Neuropatia": 8,
+      "Quiropractica": 3,
+      "Cervical": 4
+    },
+    "Ecatepec": {
+      "Espalda": 21,
+      "Neuropatia": 18,
+      "Pie/Tobillo": 8,
+      "Cervical": 7,
+      "Varices": 2,
+      "Rodilla": 27,
+      "Acupuntura": 8,
+      "Hombro": 7,
+      "Quiropractica": 4
+    },
+    "Neza": {
+      "Quiropractica": 6,
+      "Pie/Tobillo": 6,
+      "Rodilla": 29,
+      "Neuropatia": 11,
+      "Hombro": 23,
+      "Espalda": 32,
+      "Cervical": 6,
+      "Acupuntura": 4
+    },
+    "Pachuca": {
+      "Quiropractica": 3,
+      "Acupuntura": 4,
+      "Rodilla": 12,
+      "Espalda": 12,
+      "Hombro": 10,
+      "Pie/Tobillo": 8,
+      "Neuropatia": 17,
+      "Artritis": 1,
+      "Varices": 1,
+      "Cervical": 2
+    }
   }
 };
