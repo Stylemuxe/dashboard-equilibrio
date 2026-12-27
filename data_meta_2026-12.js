@@ -1,36 +1,36 @@
 if(!window.MESES_DATA)window.MESES_DATA={};
 MESES_DATA["2026-12"] = {
-  "actualizado": "27/12/2026 13:14",
+  "actualizado": "27/12/2026 13:30",
   "fecha_ayer": "2026-12-27",
   "sedes": {
     "Plaza Neza": {
       "leads_mes": 1566,
-      "gasto_mes": 105644.39,
+      "gasto_mes": 105691.27,
       "campanas": [
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / NEUROPATIA",
           "leads": 414,
-          "gasto": 26735.68
+          "gasto": 26750.11
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / HOMBRO",
           "leads": 287,
-          "gasto": 15253.16
+          "gasto": 15253.17
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / ESPOLON",
           "leads": 5,
-          "gasto": 360.92
+          "gasto": 360.93
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / ESPALDA",
           "leads": 222,
-          "gasto": 14094.63
+          "gasto": 14114.33
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / RODILLA",
           "leads": 197,
-          "gasto": 17800.9
+          "gasto": 17810.54
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / MIX · línea 8259 (pausado 17 DIC)",
@@ -50,7 +50,7 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 16,
-          "gasto": 891.44
+          "gasto": 891.78
         },
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / V1 ORIGINAL",
@@ -85,10 +85,10 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 PLAZA NEZA - PADECIMIENTOS / MIX",
           "leads": 99,
-          "gasto": 5746.55
+          "gasto": 5749.3
         }
       ],
-      "cpl": 67.46,
+      "cpl": 67.49,
       "pp_diario_meta": 3933.97,
       "meta_leads": 1437,
       "asistidas": 99,
@@ -96,7 +96,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 170,
       "pct_meta": 58.2,
       "restan": 71,
-      "cpa": 1067.12,
+      "cpa": 1067.59,
       "cc": {
         "leads_cc": 182,
         "reales": 99,
@@ -105,27 +105,27 @@ MESES_DATA["2026-12"] = {
     },
     "Neza": {
       "leads_mes": 1669,
-      "gasto_mes": 96093.05,
+      "gasto_mes": 96114.33,
       "campanas": [
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / RODILLA",
           "leads": 148,
-          "gasto": 8985.4
+          "gasto": 8986.02
         },
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / NEUROPATIA",
           "leads": 160,
-          "gasto": 8928.2
+          "gasto": 8928.84
         },
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / ESPALDA",
           "leads": 118,
-          "gasto": 5410.77
+          "gasto": 5414.66
         },
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / HOMBRO",
           "leads": 598,
-          "gasto": 35814.02
+          "gasto": 35816.01
         },
         {
           "nombre": "🟣 NEZA ATEMPORAL / NEZA NAVIDAD · PEREGRINACIÓN 25-65+",
@@ -170,12 +170,12 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / V1 ORIGINAL Y V3 CORTA",
           "leads": 128,
-          "gasto": 7664.04
+          "gasto": 7673.6
         },
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / CERVICALGIA OCT",
           "leads": 67,
-          "gasto": 3551.05
+          "gasto": 3552.9
         },
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / CIÁTICA · NC2 POR QUÉ DUELE",
@@ -200,10 +200,10 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 NEZA - PADECIMIENTOS / CUELLO · NV1 SÍNTOMAS",
           "leads": 10,
-          "gasto": 838.1
+          "gasto": 839.29
         }
       ],
-      "cpl": 57.58,
+      "cpl": 57.59,
       "pp_diario_meta": 1243.2,
       "meta_leads": 2493,
       "asistidas": 129,
@@ -211,7 +211,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 266,
       "pct_meta": 48.5,
       "restan": 137,
-      "cpa": 744.91,
+      "cpa": 745.07,
       "cc": {
         "leads_cc": 263,
         "reales": 129,
@@ -219,33 +219,33 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Balbuena": {
-      "leads_mes": 2555,
-      "gasto_mes": 150859.49,
+      "leads_mes": 2556,
+      "gasto_mes": 150942.04,
       "campanas": [
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / ESPALDA - CHECK",
           "leads": 209,
-          "gasto": 9133.1
+          "gasto": 9140.55
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / RODILLA CHECK",
-          "leads": 232,
-          "gasto": 11372.71
+          "leads": 233,
+          "gasto": 11391.29
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / HOMBRO CHECK",
           "leads": 461,
-          "gasto": 24477.95
+          "gasto": 24480.03
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / NEUROPATIA CHECK",
           "leads": 312,
-          "gasto": 15235.14
+          "gasto": 15243.73
         },
         {
           "nombre": "⚪ VIDEO AJUSCO / BALBUENA / VIDEO BALBUENA",
           "leads": 777,
-          "gasto": 50185.83
+          "gasto": 50211.96
         },
         {
           "nombre": "🟣 BALBUENA ATEMPORAL / BALBUENA · NAVIDAD (hasta 31-dic)",
@@ -255,25 +255,25 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 7,
-          "gasto": 837.12
+          "gasto": 837.83
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / CUELLO · BV1 SÍNTOMAS",
           "leads": 7,
-          "gasto": 846.83
+          "gasto": 847.78
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / CUELLO · BV2 POR QUÉ DUELE",
           "leads": 15,
-          "gasto": 784.43
+          "gasto": 784.66
         },
         {
           "nombre": "🔵 BALBUENA - PADECIMIENTOS / NEUROPATÍA · BN3 DIABÉTICA",
           "leads": 37,
-          "gasto": 1922.29
+          "gasto": 1922.55
         }
       ],
-      "cpl": 59.04,
+      "cpl": 59.05,
       "pp_diario_meta": 2946.54,
       "meta_leads": 2292,
       "asistidas": 170,
@@ -281,7 +281,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 235,
       "pct_meta": 72.3,
       "restan": 65,
-      "cpa": 887.41,
+      "cpa": 887.89,
       "cc": {
         "leads_cc": 281,
         "reales": 171,
@@ -289,8 +289,8 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Chalco": {
-      "leads_mes": 1943,
-      "gasto_mes": 136368.9,
+      "leads_mes": 1944,
+      "gasto_mes": 136446.74,
       "campanas": [
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / HOMBRO",
@@ -300,22 +300,22 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / RODILLA",
           "leads": 151,
-          "gasto": 10080.01
+          "gasto": 10087.42
         },
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / NEUROPATIA",
           "leads": 88,
-          "gasto": 5027.39
+          "gasto": 5027.41
         },
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / ESPALDA",
           "leads": 715,
-          "gasto": 48261.18
+          "gasto": 48292.58
         },
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / MIX",
           "leads": 28,
-          "gasto": 1867.3
+          "gasto": 1867.94
         },
         {
           "nombre": "🟣 CHALCO ATEMPORAL / CHALCO · NAVIDAD (hasta 31-dic)",
@@ -325,12 +325,12 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 5,
-          "gasto": 589.04
+          "gasto": 589.05
         },
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / ESTRÉS Y ANSIEDAD",
           "leads": 48,
-          "gasto": 1517.38
+          "gasto": 1519.43
         },
         {
           "nombre": "🔵 CHALCO - PADECIMIENTOS / VID-NEURO-6-MAY",
@@ -373,7 +373,7 @@ MESES_DATA["2026-12"] = {
           "gasto": 183.86
         }
       ],
-      "cpl": 70.18,
+      "cpl": 70.19,
       "pp_diario_meta": 3144.38,
       "meta_leads": 2369,
       "asistidas": 248,
@@ -381,7 +381,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 256,
       "pct_meta": 96.9,
       "restan": 8,
-      "cpa": 549.87,
+      "cpa": 550.19,
       "cc": {
         "leads_cc": 399,
         "reales": 250,
@@ -389,23 +389,23 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Coacalco": {
-      "leads_mes": 2259,
-      "gasto_mes": 141062.2,
+      "leads_mes": 2260,
+      "gasto_mes": 141133.05,
       "campanas": [
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / RODILLA",
           "leads": 502,
-          "gasto": 26727.85
+          "gasto": 26742.66
         },
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / ESPALDA",
-          "leads": 650,
-          "gasto": 44204.51
+          "leads": 651,
+          "gasto": 44231.57
         },
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / Tropicalizados",
           "leads": 124,
-          "gasto": 7806.87
+          "gasto": 7808.82
         },
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / Hombro",
@@ -415,7 +415,7 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 9,
-          "gasto": 1621.12
+          "gasto": 1621.19
         },
         {
           "nombre": "🔵 COACALCO - PADECIMIENTOS / RODILLA TROPICALIZADO",
@@ -430,17 +430,17 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🟣 COACALCO ATEMPORAL / PADECIMIENTOS + RECORRIDOS · 10 KM 25-65+",
           "leads": 428,
-          "gasto": 19200.79
+          "gasto": 19213.25
         },
         {
           "nombre": "🟣 COACALCO ATEMPORAL / COACALCO · 2027 (25-dic al 15-ene)",
           "leads": 6,
-          "gasto": 628.46
+          "gasto": 629.8
         },
         {
           "nombre": "🟣 COACALCO ATEMPORAL / COACALCO · NAVIDAD (hasta 31-dic)",
           "leads": 35,
-          "gasto": 2115.31
+          "gasto": 2116.65
         },
         {
           "nombre": "🟣 COACALCO ATEMPORAL / COACALCO · PEREGRINACIÓN (hasta 16-dic)",
@@ -450,10 +450,10 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🟣 COACALCO ATEMPORAL / COACALCO · DÍAS LIBRES (17-dic al 6-ene)",
           "leads": 3,
-          "gasto": 292.32
+          "gasto": 294.07
         }
       ],
-      "cpl": 62.44,
+      "cpl": 62.45,
       "pp_diario_meta": 3793.26,
       "meta_leads": 2213,
       "asistidas": 143,
@@ -461,7 +461,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 230,
       "pct_meta": 62.2,
       "restan": 87,
-      "cpa": 986.45,
+      "cpa": 986.94,
       "cc": {
         "leads_cc": 242,
         "reales": 144,
@@ -470,27 +470,27 @@ MESES_DATA["2026-12"] = {
     },
     "Tlahuac": {
       "leads_mes": 1042,
-      "gasto_mes": 81964.44,
+      "gasto_mes": 81990.58,
       "campanas": [
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Espalda",
           "leads": 15,
-          "gasto": 1932.88
+          "gasto": 1933.11
         },
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Rodilla",
           "leads": 19,
-          "gasto": 2273.48
+          "gasto": 2274.8
         },
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Hombro",
           "leads": 130,
-          "gasto": 8175.89
+          "gasto": 8179.94
         },
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Neuropatia",
           "leads": 84,
-          "gasto": 7804.91
+          "gasto": 7805.34
         },
         {
           "nombre": "🟣 TLÁHUAC ATEMPORAL / TLÁHUAC · NAVIDAD (hasta 31-dic)",
@@ -500,7 +500,7 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 4,
-          "gasto": 544.26
+          "gasto": 544.29
         },
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Ciática",
@@ -515,7 +515,7 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / Estrés y ansiedad",
           "leads": 11,
-          "gasto": 636.94
+          "gasto": 637.13
         },
         {
           "nombre": "🔵 TLAHUAC - PADECIMIENTOS / DESGASTE SEP",
@@ -528,7 +528,7 @@ MESES_DATA["2026-12"] = {
           "gasto": 419.68
         }
       ],
-      "cpl": 78.66,
+      "cpl": 78.69,
       "pp_diario_meta": 602.7,
       "meta_leads": 1100,
       "asistidas": 106,
@@ -536,7 +536,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 105,
       "pct_meta": 101.0,
       "restan": 0,
-      "cpa": 773.25,
+      "cpa": 773.5,
       "cc": {
         "leads_cc": 180,
         "reales": 108,
@@ -545,35 +545,35 @@ MESES_DATA["2026-12"] = {
     },
     "Milpa Alta": {
       "leads_mes": 459,
-      "gasto_mes": 41859.22,
+      "gasto_mes": 41868.8,
       "campanas": [
         {
           "nombre": "🔵 MILPA ALTA - PADECIMIENTOS / NEUROPATIA",
           "leads": 125,
-          "gasto": 9729.72
+          "gasto": 9729.75
         },
         {
           "nombre": "🔵 MILPA ALTA - PADECIMIENTOS / HOMBRO",
           "leads": 57,
-          "gasto": 6439.88
+          "gasto": 6439.91
         },
         {
           "nombre": "🔵 MILPA ALTA - PADECIMIENTOS / ESPALDA",
           "leads": 27,
-          "gasto": 2092.51
+          "gasto": 2092.72
         },
         {
           "nombre": "🔵 MILPA ALTA - PADECIMIENTOS / RODILLA",
           "leads": 34,
-          "gasto": 3178.68
+          "gasto": 3180.03
         },
         {
           "nombre": "🔵 MILPA ALTA - PADECIMIENTOS / CÓMO LLEGAR",
           "leads": 67,
-          "gasto": 6271.48
+          "gasto": 6276.77
         }
       ],
-      "cpl": 91.2,
+      "cpl": 91.22,
       "pp_diario_meta": 461.89,
       "meta_leads": 1116,
       "asistidas": 73,
@@ -581,7 +581,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 139,
       "pct_meta": 52.5,
       "restan": 66,
-      "cpa": 573.41,
+      "cpa": 573.55,
       "cc": {
         "leads_cc": 108,
         "reales": 73,
@@ -590,22 +590,22 @@ MESES_DATA["2026-12"] = {
     },
     "Ecatepec": {
       "leads_mes": 1463,
-      "gasto_mes": 74495.57,
+      "gasto_mes": 74525.86,
       "campanas": [
         {
           "nombre": "🔵 ECATEPEC - PADECIMIENTOS / Neuropatia",
           "leads": 110,
-          "gasto": 5522.81
+          "gasto": 5528.99
         },
         {
           "nombre": "🔵 ECATEPEC - PADECIMIENTOS / Rodilla",
           "leads": 53,
-          "gasto": 2883.88
+          "gasto": 2884.01
         },
         {
           "nombre": "🔵 ECATEPEC - PADECIMIENTOS / Espalda",
           "leads": 247,
-          "gasto": 13243.33
+          "gasto": 13261.27
         },
         {
           "nombre": "🔵 ECATEPEC - PADECIMIENTOS / CERVICALGIA OCT",
@@ -655,10 +655,10 @@ MESES_DATA["2026-12"] = {
         {
           "nombre": "🔵 ECATEPEC - PADECIMIENTOS / V3 TESTIMONIO Y ET6 CÓMO LLEGAR",
           "leads": 14,
-          "gasto": 993.72
+          "gasto": 994.6
         }
       ],
-      "cpl": 50.92,
+      "cpl": 50.94,
       "pp_diario_meta": 2042.74,
       "meta_leads": 1808,
       "asistidas": 119,
@@ -666,7 +666,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 161,
       "pct_meta": 73.9,
       "restan": 42,
-      "cpa": 626.01,
+      "cpa": 626.27,
       "cc": {
         "leads_cc": 243,
         "reales": 119,
@@ -675,15 +675,15 @@ MESES_DATA["2026-12"] = {
     },
     "La Moderna": {
       "leads_mes": 898,
-      "gasto_mes": 29803.22,
-      "cpl": 33.19,
+      "gasto_mes": 29817.14,
+      "cpl": 33.2,
       "meta_leads": 257,
       "agendadas": 69,
       "asistidas": 44,
       "meta_cc": 15,
       "pct_meta": 293.3,
       "restan": 0,
-      "cpa": 677.35,
+      "cpa": 677.66,
       "campanas": [],
       "pp_diario_meta": 0,
       "cc": {
@@ -695,17 +695,17 @@ MESES_DATA["2026-12"] = {
   },
   "franquicias": {
     "Ajusco": {
-      "leads_mes": 1051,
-      "gasto_mes": 61097.51,
+      "leads_mes": 1052,
+      "gasto_mes": 61118.48,
       "account_id": "act_671602108380869",
-      "cpl": 58.13,
+      "cpl": 58.1,
       "meta_leads": 903,
       "agendadas": 155,
       "asistidas": 101,
       "meta_cc": 95,
       "pct_meta": 106.3,
       "restan": 0,
-      "cpa": 604.93,
+      "cpa": 605.13,
       "cc": {
         "leads_cc": 164,
         "reales": 101,
@@ -713,17 +713,17 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Pachuca": {
-      "leads_mes": 1150,
-      "gasto_mes": 63786.76,
+      "leads_mes": 1151,
+      "gasto_mes": 63811.75,
       "account_id": "act_671602108380869",
-      "cpl": 55.47,
+      "cpl": 55.44,
       "meta_leads": 1356,
       "agendadas": 138,
       "asistidas": 77,
       "meta_cc": 130,
       "pct_meta": 59.2,
       "restan": 53,
-      "cpa": 828.4,
+      "cpa": 828.72,
       "cc": {
         "leads_cc": 146,
         "reales": 77,
@@ -732,16 +732,16 @@ MESES_DATA["2026-12"] = {
     },
     "Claveria": {
       "leads_mes": 1181,
-      "gasto_mes": 56481.92,
+      "gasto_mes": 56498.51,
       "account_id": "act_611554683609868",
-      "cpl": 47.83,
+      "cpl": 47.84,
       "meta_leads": 1112,
       "agendadas": 193,
       "asistidas": 132,
       "meta_cc": 120,
       "pct_meta": 110.0,
       "restan": 0,
-      "cpa": 427.89,
+      "cpa": 428.02,
       "cc": {
         "leads_cc": 198,
         "reales": 134,
@@ -749,17 +749,17 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Valle Dorado": {
-      "leads_mes": 813,
-      "gasto_mes": 46355.99,
+      "leads_mes": 814,
+      "gasto_mes": 46371.86,
       "account_id": "act_1232053057415419",
-      "cpl": 57.02,
+      "cpl": 56.97,
       "meta_leads": 976,
       "agendadas": 129,
       "asistidas": 93,
       "meta_cc": 83,
       "pct_meta": 112.0,
       "restan": 0,
-      "cpa": 498.45,
+      "cpa": 498.62,
       "cc": {
         "leads_cc": 134,
         "reales": 93,
@@ -768,16 +768,16 @@ MESES_DATA["2026-12"] = {
     },
     "Satelite": {
       "leads_mes": 1052,
-      "gasto_mes": 55498.02,
+      "gasto_mes": 55518.3,
       "account_id": "act_881927326880225",
-      "cpl": 52.75,
+      "cpl": 52.77,
       "meta_leads": 1066,
       "agendadas": 110,
       "asistidas": 81,
       "meta_cc": 95,
       "pct_meta": 85.3,
       "restan": 14,
-      "cpa": 685.16,
+      "cpa": 685.41,
       "cc": {
         "leads_cc": 118,
         "reales": 81,
@@ -786,16 +786,16 @@ MESES_DATA["2026-12"] = {
     },
     "San Juan del Rio": {
       "leads_mes": 578,
-      "gasto_mes": 39886.57,
+      "gasto_mes": 39921.35,
       "account_id": "act_1759710301212519",
-      "cpl": 69.01,
+      "cpl": 69.07,
       "meta_leads": 636,
       "agendadas": 89,
       "asistidas": 73,
       "meta_cc": 81,
       "pct_meta": 90.1,
       "restan": 8,
-      "cpa": 546.39,
+      "cpa": 546.87,
       "cc": {
         "leads_cc": 98,
         "reales": 73,
@@ -803,8 +803,8 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Queretaro": {
-      "leads_mes": 1018,
-      "gasto_mes": 30805.94,
+      "leads_mes": 1019,
+      "gasto_mes": 30830.39,
       "account_id": "act_1534175958194422",
       "cpl": 30.26,
       "meta_leads": 963,
@@ -813,7 +813,7 @@ MESES_DATA["2026-12"] = {
       "meta_cc": 70,
       "pct_meta": 80.0,
       "restan": 14,
-      "cpa": 550.11,
+      "cpa": 550.54,
       "cc": {
         "leads_cc": 88,
         "reales": 56,
@@ -821,17 +821,17 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Tepeyac": {
-      "leads_mes": 1490,
-      "gasto_mes": 60999.61,
+      "leads_mes": 1492,
+      "gasto_mes": 61024.47,
       "account_id": "act_2069154100612974",
-      "cpl": 40.94,
+      "cpl": 40.9,
       "meta_leads": 1460,
       "agendadas": 118,
       "asistidas": 96,
       "meta_cc": 138,
       "pct_meta": 69.6,
       "restan": 42,
-      "cpa": 635.41,
+      "cpa": 635.67,
       "cc": {
         "leads_cc": 124,
         "reales": 96,
@@ -839,17 +839,17 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Xochimilco": {
-      "leads_mes": 953,
-      "gasto_mes": 50849.98,
+      "leads_mes": 954,
+      "gasto_mes": 50870.14,
       "account_id": "act_7756808404352134",
-      "cpl": 53.36,
+      "cpl": 53.32,
       "meta_leads": 851,
       "agendadas": 169,
       "asistidas": 129,
       "meta_cc": 120,
       "pct_meta": 107.5,
       "restan": 0,
-      "cpa": 394.19,
+      "cpa": 394.34,
       "cc": {
         "leads_cc": 174,
         "reales": 129,
@@ -857,17 +857,17 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Cuautitlan": {
-      "leads_mes": 1192,
-      "gasto_mes": 38051.4,
+      "leads_mes": 1193,
+      "gasto_mes": 38068.34,
       "account_id": "act_964439132412643",
-      "cpl": 31.92,
+      "cpl": 31.91,
       "meta_leads": 1470,
       "agendadas": 162,
       "asistidas": 84,
       "meta_cc": 93,
       "pct_meta": 90.3,
       "restan": 9,
-      "cpa": 452.99,
+      "cpa": 453.19,
       "cc": {
         "leads_cc": 168,
         "reales": 86,
@@ -876,16 +876,16 @@ MESES_DATA["2026-12"] = {
     },
     "Nicolas Romero": {
       "leads_mes": 1027,
-      "gasto_mes": 49176.61,
+      "gasto_mes": 49189.2,
       "account_id": "act_572805598607345",
-      "cpl": 47.88,
+      "cpl": 47.9,
       "meta_leads": 1029,
       "agendadas": 169,
       "asistidas": 120,
       "meta_cc": 95,
       "pct_meta": 126.3,
       "restan": 0,
-      "cpa": 409.81,
+      "cpa": 409.91,
       "cc": {
         "leads_cc": 172,
         "reales": 120,
@@ -894,16 +894,16 @@ MESES_DATA["2026-12"] = {
     },
     "Cuautla": {
       "leads_mes": 632,
-      "gasto_mes": 28591.23,
+      "gasto_mes": 28605.06,
       "account_id": "act_647662238035240",
-      "cpl": 45.24,
+      "cpl": 45.26,
       "meta_leads": 714,
       "agendadas": 116,
       "asistidas": 72,
       "meta_cc": 70,
       "pct_meta": 102.9,
       "restan": 0,
-      "cpa": 397.1,
+      "cpa": 397.29,
       "cc": {
         "leads_cc": 123,
         "reales": 72,
@@ -912,16 +912,16 @@ MESES_DATA["2026-12"] = {
     },
     "Lindavista": {
       "leads_mes": 680,
-      "gasto_mes": 43867.48,
+      "gasto_mes": 43883.35,
       "account_id": "act_2343235543105922",
-      "cpl": 64.51,
+      "cpl": 64.53,
       "meta_leads": 601,
       "agendadas": 115,
       "asistidas": 69,
       "meta_cc": 70,
       "pct_meta": 98.6,
       "restan": 1,
-      "cpa": 635.76,
+      "cpa": 635.99,
       "cc": {
         "leads_cc": 117,
         "reales": 69,
@@ -929,16 +929,16 @@ MESES_DATA["2026-12"] = {
       }
     },
     "Mixquiahuala": {
-      "leads_mes": 793,
-      "gasto_mes": 46735.59,
-      "cpl": 58.94,
+      "leads_mes": 794,
+      "gasto_mes": 46752.5,
+      "cpl": 58.88,
       "meta_leads": 0,
       "asistidas": 102,
       "agendadas": 136,
       "meta_cc": 98,
       "pct_meta": 104.1,
       "restan": 0,
-      "cpa": 458.19,
+      "cpa": 458.36,
       "account_id": "",
       "cc": {
         "leads_cc": 142,
@@ -958,10 +958,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-11",
       "es_nuevo": false,
       "leads": 777,
-      "gasto": 50185.83,
-      "cpl": 64.59,
+      "gasto": 50211.96,
+      "cpl": 64.62,
       "frecuencia": 1.49,
-      "impresiones": 825191
+      "impresiones": 825768
     },
     {
       "clinica": "Coacalco",
@@ -972,11 +972,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-09-11",
       "es_nuevo": false,
-      "leads": 633,
-      "gasto": 42909.44,
-      "cpl": 67.79,
-      "frecuencia": 1.82,
-      "impresiones": 1284395
+      "leads": 634,
+      "gasto": 42935.59,
+      "cpl": 67.72,
+      "frecuencia": 1.81,
+      "impresiones": 1285606
     },
     {
       "clinica": "Neza",
@@ -988,10 +988,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 495,
-      "gasto": 31545.64,
+      "gasto": 31547.6,
       "cpl": 63.73,
       "frecuencia": 1.87,
-      "impresiones": 841195
+      "impresiones": 841264
     },
     {
       "clinica": "Coacalco",
@@ -1003,10 +1003,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-06",
       "es_nuevo": false,
       "leads": 382,
-      "gasto": 17511.77,
-      "cpl": 45.84,
+      "gasto": 17516.48,
+      "cpl": 45.85,
       "frecuencia": 1.87,
-      "impresiones": 401886
+      "impresiones": 402002
     },
     {
       "clinica": "Chalco",
@@ -1018,10 +1018,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 362,
-      "gasto": 27575.67,
-      "cpl": 76.18,
+      "gasto": 27591.39,
+      "cpl": 76.22,
       "frecuencia": 2.01,
-      "impresiones": 918539
+      "impresiones": 919134
     },
     {
       "clinica": "Balbuena",
@@ -1063,10 +1063,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 228,
-      "gasto": 13227.86,
-      "cpl": 58.02,
-      "frecuencia": 1.61,
-      "impresiones": 534817
+      "gasto": 13234.87,
+      "cpl": 58.05,
+      "frecuencia": 1.62,
+      "impresiones": 535192
     },
     {
       "clinica": "Ecatepec",
@@ -1078,10 +1078,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 200,
-      "gasto": 10387.61,
-      "cpl": 51.94,
+      "gasto": 10403.31,
+      "cpl": 52.02,
       "frecuencia": 1.39,
-      "impresiones": 260483
+      "impresiones": 261090
     },
     {
       "clinica": "Balbuena",
@@ -1093,10 +1093,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-05",
       "es_nuevo": false,
       "leads": 197,
-      "gasto": 9929.41,
-      "cpl": 50.4,
+      "gasto": 9933.84,
+      "cpl": 50.43,
       "frecuencia": 1.53,
-      "impresiones": 152428
+      "impresiones": 152520
     },
     {
       "clinica": "Balbuena",
@@ -1108,10 +1108,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-25",
       "es_nuevo": false,
       "leads": 194,
-      "gasto": 7858.58,
-      "cpl": 40.51,
+      "gasto": 7864.05,
+      "cpl": 40.54,
       "frecuencia": 1.54,
-      "impresiones": 174294
+      "impresiones": 174455
     },
     {
       "clinica": "La Moderna",
@@ -1123,10 +1123,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 180,
-      "gasto": 4116.86,
-      "cpl": 22.87,
+      "gasto": 4122.05,
+      "cpl": 22.9,
       "frecuencia": 1.53,
-      "impresiones": 81320
+      "impresiones": 81430
     },
     {
       "clinica": "Plaza Neza",
@@ -1138,10 +1138,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 154,
-      "gasto": 9356.56,
-      "cpl": 60.76,
+      "gasto": 9363.63,
+      "cpl": 60.8,
       "frecuencia": 1.82,
-      "impresiones": 266474
+      "impresiones": 266701
     },
     {
       "clinica": "Plaza Neza",
@@ -1152,11 +1152,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-09-29",
       "es_nuevo": false,
-      "leads": 144,
-      "gasto": 9559.97,
-      "cpl": 66.39,
+      "leads": 145,
+      "gasto": 9570.48,
+      "cpl": 66.0,
       "frecuencia": 1.74,
-      "impresiones": 363536
+      "impresiones": 363974
     },
     {
       "clinica": "Balbuena",
@@ -1167,11 +1167,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-06-05",
       "es_nuevo": false,
-      "leads": 139,
-      "gasto": 6782.95,
-      "cpl": 48.8,
-      "frecuencia": 1.27,
-      "impresiones": 213044
+      "leads": 140,
+      "gasto": 6794.42,
+      "cpl": 48.53,
+      "frecuencia": 1.26,
+      "impresiones": 213528
     },
     {
       "clinica": "Neza",
@@ -1183,10 +1183,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 123,
-      "gasto": 6978.34,
-      "cpl": 56.73,
+      "gasto": 6985.37,
+      "cpl": 56.79,
       "frecuencia": 1.43,
-      "impresiones": 149894
+      "impresiones": 150055
     },
     {
       "clinica": "Plaza Neza",
@@ -1198,10 +1198,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 121,
-      "gasto": 6390.02,
-      "cpl": 52.81,
+      "gasto": 6392.04,
+      "cpl": 52.83,
       "frecuencia": 1.93,
-      "impresiones": 115813
+      "impresiones": 115849
     },
     {
       "clinica": "Tlahuac",
@@ -1213,10 +1213,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 121,
-      "gasto": 6254.41,
-      "cpl": 51.69,
+      "gasto": 6258.32,
+      "cpl": 51.72,
       "frecuencia": 1.7,
-      "impresiones": 251090
+      "impresiones": 251289
     },
     {
       "clinica": "Neza",
@@ -1228,10 +1228,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-25",
       "es_nuevo": false,
       "leads": 112,
-      "gasto": 7174.65,
+      "gasto": 7175.2,
       "cpl": 64.06,
       "frecuencia": 1.46,
-      "impresiones": 195851
+      "impresiones": 195852
     },
     {
       "clinica": "Balbuena",
@@ -1243,10 +1243,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-05",
       "es_nuevo": false,
       "leads": 105,
-      "gasto": 5194.33,
-      "cpl": 49.47,
+      "gasto": 5196.41,
+      "cpl": 49.49,
       "frecuencia": 1.5,
-      "impresiones": 77224
+      "impresiones": 77268
     },
     {
       "clinica": "Neza",
@@ -1258,10 +1258,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-25",
       "es_nuevo": false,
       "leads": 97,
-      "gasto": 4454.77,
-      "cpl": 45.93,
+      "gasto": 4458.06,
+      "cpl": 45.96,
       "frecuencia": 1.47,
-      "impresiones": 165145
+      "impresiones": 165333
     },
     {
       "clinica": "Plaza Neza",
@@ -1273,10 +1273,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-06",
       "es_nuevo": false,
       "leads": 89,
-      "gasto": 8094.55,
-      "cpl": 90.95,
+      "gasto": 8097.98,
+      "cpl": 90.99,
       "frecuencia": 1.57,
-      "impresiones": 325366
+      "impresiones": 325611
     },
     {
       "clinica": "Coacalco",
@@ -1288,10 +1288,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-19",
       "es_nuevo": false,
       "leads": 87,
-      "gasto": 5108.72,
-      "cpl": 58.72,
+      "gasto": 5109.68,
+      "cpl": 58.73,
       "frecuencia": 1.65,
-      "impresiones": 80764
+      "impresiones": 80783
     },
     {
       "clinica": "Milpa Alta",
@@ -1303,10 +1303,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 86,
-      "gasto": 5982.65,
+      "gasto": 5982.68,
       "cpl": 69.57,
       "frecuencia": 1.97,
-      "impresiones": 127905
+      "impresiones": 127907
     },
     {
       "clinica": "Neza",
@@ -1333,10 +1333,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 81,
-      "gasto": 3823.46,
-      "cpl": 47.2,
+      "gasto": 3825.95,
+      "cpl": 47.23,
       "frecuencia": 1.31,
-      "impresiones": 69388
+      "impresiones": 69461
     },
     {
       "clinica": "Coacalco",
@@ -1348,10 +1348,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-11",
       "es_nuevo": false,
       "leads": 77,
-      "gasto": 5019.2,
-      "cpl": 65.18,
+      "gasto": 5027.57,
+      "cpl": 65.29,
       "frecuencia": 1.62,
-      "impresiones": 97952
+      "impresiones": 98107
     },
     {
       "clinica": "Plaza Neza",
@@ -1363,10 +1363,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 77,
-      "gasto": 6564.09,
-      "cpl": 85.25,
+      "gasto": 6565.12,
+      "cpl": 85.26,
       "frecuencia": 1.74,
-      "impresiones": 120768
+      "impresiones": 120787
     },
     {
       "clinica": "Plaza Neza",
@@ -1378,10 +1378,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 73,
-      "gasto": 3969.88,
-      "cpl": 54.38,
+      "gasto": 3971.75,
+      "cpl": 54.41,
       "frecuencia": 1.35,
-      "impresiones": 165164
+      "impresiones": 165280
     },
     {
       "clinica": "Tlahuac",
@@ -1393,10 +1393,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-22",
       "es_nuevo": false,
       "leads": 71,
-      "gasto": 6460.24,
+      "gasto": 6460.63,
       "cpl": 90.99,
       "frecuencia": 1.92,
-      "impresiones": 171955
+      "impresiones": 171966
     },
     {
       "clinica": "Neza",
@@ -1408,10 +1408,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 69,
-      "gasto": 3287.43,
-      "cpl": 47.64,
+      "gasto": 3287.95,
+      "cpl": 47.65,
       "frecuencia": 1.38,
-      "impresiones": 76769
+      "impresiones": 76773
     },
     {
       "clinica": "Ecatepec",
@@ -1423,10 +1423,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 69,
-      "gasto": 3334.24,
-      "cpl": 48.32,
+      "gasto": 3337.57,
+      "cpl": 48.37,
       "frecuencia": 1.44,
-      "impresiones": 80658
+      "impresiones": 80752
     },
     {
       "clinica": "Chalco",
@@ -1453,10 +1453,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 67,
-      "gasto": 3551.05,
-      "cpl": 53.0,
+      "gasto": 3552.9,
+      "cpl": 53.03,
       "frecuencia": 1.55,
-      "impresiones": 79794
+      "impresiones": 79849
     },
     {
       "clinica": "La Moderna",
@@ -1468,10 +1468,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 66,
-      "gasto": 2114.5,
-      "cpl": 32.04,
+      "gasto": 2118.63,
+      "cpl": 32.1,
       "frecuencia": 1.25,
-      "impresiones": 61023
+      "impresiones": 61209
     },
     {
       "clinica": "Coacalco",
@@ -1498,10 +1498,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 64,
-      "gasto": 6189.69,
-      "cpl": 96.71,
+      "gasto": 6193.62,
+      "cpl": 96.78,
       "frecuencia": 1.64,
-      "impresiones": 175463
+      "impresiones": 175648
     },
     {
       "clinica": "Chalco",
@@ -1513,10 +1513,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-08-23",
       "es_nuevo": false,
       "leads": 61,
-      "gasto": 3496.64,
-      "cpl": 57.32,
+      "gasto": 3499.76,
+      "cpl": 57.37,
       "frecuencia": 1.55,
-      "impresiones": 126189
+      "impresiones": 126353
     },
     {
       "clinica": "Balbuena",
@@ -1528,10 +1528,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-05",
       "es_nuevo": false,
       "leads": 54,
-      "gasto": 2433.19,
-      "cpl": 45.06,
+      "gasto": 2435.93,
+      "cpl": 45.11,
       "frecuencia": 1.76,
-      "impresiones": 22625
+      "impresiones": 22660
     },
     {
       "clinica": "Chalco",
@@ -1543,10 +1543,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-12",
       "es_nuevo": false,
       "leads": 54,
-      "gasto": 3696.18,
+      "gasto": 3696.51,
       "cpl": 68.45,
       "frecuencia": 1.56,
-      "impresiones": 126543
+      "impresiones": 126563
     },
     {
       "clinica": "Ecatepec",
@@ -1558,10 +1558,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 52,
-      "gasto": 2743.2,
-      "cpl": 52.75,
+      "gasto": 2743.28,
+      "cpl": 52.76,
       "frecuencia": 1.38,
-      "impresiones": 69765
+      "impresiones": 69768
     },
     {
       "clinica": "Plaza Neza",
@@ -1573,10 +1573,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-06",
       "es_nuevo": false,
       "leads": 51,
-      "gasto": 3604.31,
-      "cpl": 70.67,
+      "gasto": 3606.15,
+      "cpl": 70.71,
       "frecuencia": 1.6,
-      "impresiones": 85506
+      "impresiones": 85592
     },
     {
       "clinica": "Chalco",
@@ -1603,10 +1603,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-05",
       "es_nuevo": false,
       "leads": 49,
-      "gasto": 2133.36,
-      "cpl": 43.54,
+      "gasto": 2135.98,
+      "cpl": 43.59,
       "frecuencia": 1.29,
-      "impresiones": 32754
+      "impresiones": 32809
     },
     {
       "clinica": "Chalco",
@@ -1618,10 +1618,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-11",
       "es_nuevo": false,
       "leads": 47,
-      "gasto": 1486.27,
-      "cpl": 31.62,
-      "frecuencia": 1.92,
-      "impresiones": 25240
+      "gasto": 1488.32,
+      "cpl": 31.67,
+      "frecuencia": 1.93,
+      "impresiones": 25266
     },
     {
       "clinica": "Milpa Alta",
@@ -1648,10 +1648,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 43,
-      "gasto": 4041.7,
-      "cpl": 93.99,
-      "frecuencia": 1.97,
-      "impresiones": 110812
+      "gasto": 4043.79,
+      "cpl": 94.04,
+      "frecuencia": 1.98,
+      "impresiones": 110903
     },
     {
       "clinica": "Chalco",
@@ -1663,10 +1663,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-08-23",
       "es_nuevo": false,
       "leads": 42,
-      "gasto": 2135.91,
-      "cpl": 50.85,
-      "frecuencia": 1.53,
-      "impresiones": 67213
+      "gasto": 2140.51,
+      "cpl": 50.96,
+      "frecuencia": 1.52,
+      "impresiones": 67392
     },
     {
       "clinica": "Coacalco",
@@ -1678,10 +1678,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-11",
       "es_nuevo": false,
       "leads": 37,
-      "gasto": 3129.56,
-      "cpl": 84.58,
-      "frecuencia": 1.37,
-      "impresiones": 111442
+      "gasto": 3131.06,
+      "cpl": 84.62,
+      "frecuencia": 1.36,
+      "impresiones": 111517
     },
     {
       "clinica": "Coacalco",
@@ -1693,10 +1693,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-19",
       "es_nuevo": false,
       "leads": 37,
-      "gasto": 2503.86,
-      "cpl": 67.67,
+      "gasto": 2504.85,
+      "cpl": 67.7,
       "frecuencia": 1.63,
-      "impresiones": 49444
+      "impresiones": 49478
     },
     {
       "clinica": "Balbuena",
@@ -1708,10 +1708,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 37,
-      "gasto": 1922.29,
-      "cpl": 51.95,
+      "gasto": 1922.55,
+      "cpl": 51.96,
       "frecuencia": 1.48,
-      "impresiones": 23290
+      "impresiones": 23297
     },
     {
       "clinica": "Plaza Neza",
@@ -1723,10 +1723,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-23",
       "es_nuevo": false,
       "leads": 36,
-      "gasto": 2024.55,
-      "cpl": 56.24,
+      "gasto": 2026.57,
+      "cpl": 56.29,
       "frecuencia": 1.79,
-      "impresiones": 47300
+      "impresiones": 47358
     },
     {
       "clinica": "Ecatepec",
@@ -1738,10 +1738,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 36,
-      "gasto": 2114.21,
-      "cpl": 58.73,
-      "frecuencia": 1.53,
-      "impresiones": 67465
+      "gasto": 2115.37,
+      "cpl": 58.76,
+      "frecuencia": 1.52,
+      "impresiones": 67528
     },
     {
       "clinica": "La Moderna",
@@ -1753,10 +1753,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 35,
-      "gasto": 785.84,
-      "cpl": 22.45,
+      "gasto": 787.09,
+      "cpl": 22.49,
       "frecuencia": 1.21,
-      "impresiones": 10634
+      "impresiones": 10651
     },
     {
       "clinica": "Chalco",
@@ -1768,10 +1768,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 34,
-      "gasto": 1157.92,
-      "cpl": 34.06,
+      "gasto": 1161.81,
+      "cpl": 34.17,
       "frecuencia": 1.4,
-      "impresiones": 40927
+      "impresiones": 41085
     },
     {
       "clinica": "Neza",
@@ -1798,10 +1798,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 28,
-      "gasto": 1386.11,
-      "cpl": 49.5,
+      "gasto": 1386.89,
+      "cpl": 49.53,
       "frecuencia": 1.37,
-      "impresiones": 27674
+      "impresiones": 27696
     },
     {
       "clinica": "Tlahuac",
@@ -1843,10 +1843,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 24,
-      "gasto": 2229.78,
-      "cpl": 92.91,
+      "gasto": 2232.98,
+      "cpl": 93.04,
       "frecuencia": 1.77,
-      "impresiones": 69600
+      "impresiones": 69704
     },
     {
       "clinica": "Plaza Neza",
@@ -1858,10 +1858,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-21",
       "es_nuevo": false,
       "leads": 23,
-      "gasto": 994.32,
-      "cpl": 43.23,
+      "gasto": 998.48,
+      "cpl": 43.41,
       "frecuencia": 1.33,
-      "impresiones": 25820
+      "impresiones": 25950
     },
     {
       "clinica": "Ecatepec",
@@ -1873,10 +1873,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 22,
-      "gasto": 1077.85,
+      "gasto": 1077.88,
       "cpl": 48.99,
       "frecuencia": 1.32,
-      "impresiones": 18013
+      "impresiones": 18014
     },
     {
       "clinica": "Chalco",
@@ -1888,10 +1888,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-11",
       "es_nuevo": false,
       "leads": 22,
-      "gasto": 1933.12,
-      "cpl": 87.87,
+      "gasto": 1935.76,
+      "cpl": 87.99,
       "frecuencia": 1.27,
-      "impresiones": 59076
+      "impresiones": 59156
     },
     {
       "clinica": "Ecatepec",
@@ -1933,10 +1933,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 21,
-      "gasto": 1024.51,
-      "cpl": 48.79,
+      "gasto": 1024.81,
+      "cpl": 48.8,
       "frecuencia": 1.49,
-      "impresiones": 12286
+      "impresiones": 12295
     },
     {
       "clinica": "Neza",
@@ -1963,10 +1963,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-05",
       "es_nuevo": false,
       "leads": 18,
-      "gasto": 841.98,
+      "gasto": 842.1,
       "cpl": 46.78,
       "frecuencia": 1.3,
-      "impresiones": 14597
+      "impresiones": 14598
     },
     {
       "clinica": "Chalco",
@@ -1993,10 +1993,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 17,
-      "gasto": 809.57,
-      "cpl": 47.62,
+      "gasto": 810.49,
+      "cpl": 47.68,
       "frecuencia": 1.24,
-      "impresiones": 15063
+      "impresiones": 15090
     },
     {
       "clinica": "Milpa Alta",
@@ -2023,10 +2023,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-06",
       "es_nuevo": false,
       "leads": 17,
-      "gasto": 1069.58,
+      "gasto": 1069.72,
       "cpl": 62.92,
       "frecuencia": 1.55,
-      "impresiones": 32009
+      "impresiones": 32015
     },
     {
       "clinica": "Milpa Alta",
@@ -2053,10 +2053,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-11",
       "es_nuevo": false,
       "leads": 17,
-      "gasto": 983.18,
-      "cpl": 57.83,
+      "gasto": 983.2,
+      "cpl": 57.84,
       "frecuencia": 1.48,
-      "impresiones": 26543
+      "impresiones": 26545
     },
     {
       "clinica": "Plaza Neza",
@@ -2098,10 +2098,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 15,
-      "gasto": 1344.7,
+      "gasto": 1344.75,
       "cpl": 89.65,
       "frecuencia": 1.51,
-      "impresiones": 48429
+      "impresiones": 48435
     },
     {
       "clinica": "Plaza Neza",
@@ -2113,10 +2113,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 15,
-      "gasto": 1201.7,
-      "cpl": 80.11,
+      "gasto": 1202.84,
+      "cpl": 80.19,
       "frecuencia": 1.85,
-      "impresiones": 24682
+      "impresiones": 24713
     },
     {
       "clinica": "Balbuena",
@@ -2143,10 +2143,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 15,
-      "gasto": 784.43,
-      "cpl": 52.3,
+      "gasto": 784.66,
+      "cpl": 52.31,
       "frecuencia": 1.45,
-      "impresiones": 7273
+      "impresiones": 7275
     },
     {
       "clinica": "Ecatepec",
@@ -2218,10 +2218,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 13,
-      "gasto": 664.71,
-      "cpl": 51.13,
+      "gasto": 665.05,
+      "cpl": 51.16,
       "frecuencia": 1.55,
-      "impresiones": 12675
+      "impresiones": 12684
     },
     {
       "clinica": "Tlahuac",
@@ -2233,10 +2233,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 1317.92,
-      "cpl": 109.83,
+      "gasto": 1318.15,
+      "cpl": 109.85,
       "frecuencia": 1.43,
-      "impresiones": 39764
+      "impresiones": 39774
     },
     {
       "clinica": "Balbuena",
@@ -2248,10 +2248,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 609.53,
-      "cpl": 50.79,
+      "gasto": 609.71,
+      "cpl": 50.81,
       "frecuencia": 1.35,
-      "impresiones": 7993
+      "impresiones": 7999
     },
     {
       "clinica": "Balbuena",
@@ -2263,10 +2263,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 710.16,
-      "cpl": 64.56,
-      "frecuencia": 1.23,
-      "impresiones": 14900
+      "gasto": 713.74,
+      "cpl": 64.89,
+      "frecuencia": 1.24,
+      "impresiones": 14911
     },
     {
       "clinica": "Balbuena",
@@ -2278,10 +2278,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 889.62,
-      "cpl": 80.87,
+      "gasto": 891.51,
+      "cpl": 81.05,
       "frecuencia": 1.39,
-      "impresiones": 14994
+      "impresiones": 15012
     },
     {
       "clinica": "Plaza Neza",
@@ -2293,10 +2293,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 1044.14,
-      "cpl": 94.92,
+      "gasto": 1044.56,
+      "cpl": 94.96,
       "frecuencia": 1.3,
-      "impresiones": 17028
+      "impresiones": 17039
     },
     {
       "clinica": "Milpa Alta",
@@ -2308,10 +2308,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 847.69,
-      "cpl": 84.77,
+      "gasto": 847.78,
+      "cpl": 84.78,
       "frecuencia": 1.52,
-      "impresiones": 21458
+      "impresiones": 21462
     },
     {
       "clinica": "Balbuena",
@@ -2338,10 +2338,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 593.2,
-      "cpl": 59.32,
+      "gasto": 593.39,
+      "cpl": 59.34,
       "frecuencia": 1.72,
-      "impresiones": 6739
+      "impresiones": 6742
     },
     {
       "clinica": "Neza",
@@ -2353,10 +2353,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 838.1,
-      "cpl": 83.81,
+      "gasto": 839.29,
+      "cpl": 83.93,
       "frecuencia": 1.52,
-      "impresiones": 16359
+      "impresiones": 16387
     },
     {
       "clinica": "Tlahuac",
@@ -2383,10 +2383,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-07",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 628.89,
-      "cpl": 69.88,
+      "gasto": 630.59,
+      "cpl": 70.07,
       "frecuencia": 1.62,
-      "impresiones": 9708
+      "impresiones": 9741
     },
     {
       "clinica": "Plaza Neza",
@@ -2413,10 +2413,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-08-23",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 532.95,
-      "cpl": 59.22,
+      "gasto": 533.59,
+      "cpl": 59.29,
       "frecuencia": 1.71,
-      "impresiones": 13450
+      "impresiones": 13459
     },
     {
       "clinica": "Tlahuac",
@@ -2503,10 +2503,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 253.8,
-      "cpl": 28.2,
+      "gasto": 254.0,
+      "cpl": 28.22,
       "frecuencia": 1.34,
-      "impresiones": 3857
+      "impresiones": 3863
     },
     {
       "clinica": "Chalco",
@@ -2518,10 +2518,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 862.97,
-      "cpl": 107.87,
+      "gasto": 863.27,
+      "cpl": 107.91,
       "frecuencia": 1.49,
-      "impresiones": 23912
+      "impresiones": 23918
     },
     {
       "clinica": "Coacalco",
@@ -2533,10 +2533,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-06",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 405.54,
-      "cpl": 50.69,
+      "gasto": 405.91,
+      "cpl": 50.74,
       "frecuencia": 1.54,
-      "impresiones": 8114
+      "impresiones": 8123
     },
     {
       "clinica": "Tlahuac",
@@ -2548,10 +2548,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 1026.78,
+      "gasto": 1026.81,
       "cpl": 128.35,
       "frecuencia": 1.28,
-      "impresiones": 34133
+      "impresiones": 34137
     },
     {
       "clinica": "Coacalco",
@@ -2608,10 +2608,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 440.11,
-      "cpl": 55.01,
+      "gasto": 441.38,
+      "cpl": 55.17,
       "frecuencia": 1.3,
-      "impresiones": 9503
+      "impresiones": 9539
     },
     {
       "clinica": "Milpa Alta",
@@ -2623,10 +2623,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 824.65,
-      "cpl": 117.81,
+      "gasto": 824.75,
+      "cpl": 117.82,
       "frecuencia": 1.46,
-      "impresiones": 23206
+      "impresiones": 23209
     },
     {
       "clinica": "Milpa Alta",
@@ -2668,10 +2668,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 846.83,
-      "cpl": 120.98,
+      "gasto": 847.78,
+      "cpl": 121.11,
       "frecuencia": 1.51,
-      "impresiones": 7272
+      "impresiones": 7277
     },
     {
       "clinica": "Plaza Neza",
@@ -2683,10 +2683,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 291.81,
-      "cpl": 41.69,
+      "gasto": 292.11,
+      "cpl": 41.73,
       "frecuencia": 1.56,
-      "impresiones": 6628
+      "impresiones": 6639
     },
     {
       "clinica": "Plaza Neza",
@@ -2698,10 +2698,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 366.39,
-      "cpl": 52.34,
+      "gasto": 366.53,
+      "cpl": 52.36,
       "frecuencia": 1.34,
-      "impresiones": 8529
+      "impresiones": 8540
     },
     {
       "clinica": "Neza",
@@ -2728,10 +2728,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-05",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 269.18,
-      "cpl": 44.86,
+      "gasto": 269.21,
+      "cpl": 44.87,
       "frecuencia": 1.15,
-      "impresiones": 5835
+      "impresiones": 5836
     },
     {
       "clinica": "Neza",
@@ -2788,10 +2788,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 891.12,
-      "cpl": 148.52,
+      "gasto": 891.19,
+      "cpl": 148.53,
       "frecuencia": 1.68,
-      "impresiones": 11609
+      "impresiones": 11613
     },
     {
       "clinica": "Tlahuac",
@@ -2833,10 +2833,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 6,
-      "gasto": 192.28,
-      "cpl": 32.05,
+      "gasto": 193.74,
+      "cpl": 32.29,
       "frecuencia": 1.49,
-      "impresiones": 6103
+      "impresiones": 6160
     },
     {
       "clinica": "Coacalco",
@@ -2848,10 +2848,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 6,
-      "gasto": 338.75,
-      "cpl": 56.46,
+      "gasto": 339.1,
+      "cpl": 56.52,
       "frecuencia": 1.45,
-      "impresiones": 6683
+      "impresiones": 6689
     },
     {
       "clinica": "Neza",
@@ -2878,10 +2878,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 246.33,
-      "cpl": 49.27,
+      "gasto": 246.38,
+      "cpl": 49.28,
       "frecuencia": 1.25,
-      "impresiones": 4252
+      "impresiones": 4254
     },
     {
       "clinica": "Balbuena",
@@ -2923,10 +2923,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 685.7,
-      "cpl": 137.14,
+      "gasto": 688.23,
+      "cpl": 137.65,
       "frecuencia": 1.17,
-      "impresiones": 16261
+      "impresiones": 16293
     },
     {
       "clinica": "Chalco",
@@ -2953,10 +2953,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 397.89,
-      "cpl": 79.58,
+      "gasto": 398.77,
+      "cpl": 79.75,
       "frecuencia": 1.29,
-      "impresiones": 8200
+      "impresiones": 8227
     },
     {
       "clinica": "Ecatepec",
@@ -2968,10 +2968,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 212.18,
-      "cpl": 42.44,
+      "gasto": 213.68,
+      "cpl": 42.74,
       "frecuencia": 1.32,
-      "impresiones": 5059
+      "impresiones": 5091
     },
     {
       "clinica": "Plaza Neza",
@@ -2983,10 +2983,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 343.68,
-      "cpl": 68.74,
+      "gasto": 343.91,
+      "cpl": 68.78,
       "frecuencia": 1.39,
-      "impresiones": 5381
+      "impresiones": 5391
     },
     {
       "clinica": "Neza",
@@ -3073,10 +3073,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 331.88,
-      "cpl": 82.97,
+      "gasto": 331.92,
+      "cpl": 82.98,
       "frecuencia": 1.24,
-      "impresiones": 8612
+      "impresiones": 8614
     },
     {
       "clinica": "Tlahuac",
@@ -3088,10 +3088,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 502.16,
-      "cpl": 125.54,
+      "gasto": 502.19,
+      "cpl": 125.55,
       "frecuencia": 1.57,
-      "impresiones": 10084
+      "impresiones": 10087
     },
     {
       "clinica": "Chalco",
@@ -3103,10 +3103,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 298.54,
+      "gasto": 298.55,
       "cpl": 74.64,
       "frecuencia": 1.29,
-      "impresiones": 6580
+      "impresiones": 6581
     },
     {
       "clinica": "Chalco",
@@ -3148,10 +3148,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 4,
-      "gasto": 304.22,
-      "cpl": 76.06,
+      "gasto": 305.07,
+      "cpl": 76.27,
       "frecuencia": 1.39,
-      "impresiones": 8767
+      "impresiones": 8795
     },
     {
       "clinica": "Neza",
@@ -3193,10 +3193,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-15",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 90.15,
-      "cpl": 30.05,
+      "gasto": 90.2,
+      "cpl": 30.07,
       "frecuencia": 1.24,
-      "impresiones": 1108
+      "impresiones": 1109
     },
     {
       "clinica": "Neza",
@@ -3238,10 +3238,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-17",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 50.17,
-      "cpl": 16.72,
-      "frecuencia": 1.18,
-      "impresiones": 1136
+      "gasto": 50.71,
+      "cpl": 16.9,
+      "frecuencia": 1.19,
+      "impresiones": 1146
     },
     {
       "clinica": "Tlahuac",
@@ -3268,10 +3268,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 322.51,
-      "cpl": 107.5,
+      "gasto": 322.58,
+      "cpl": 107.53,
       "frecuencia": 1.19,
-      "impresiones": 7089
+      "impresiones": 7091
     },
     {
       "clinica": "Coacalco",
@@ -3403,10 +3403,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 169.08,
-      "cpl": 56.36,
+      "gasto": 170.37,
+      "cpl": 56.79,
       "frecuencia": 1.32,
-      "impresiones": 4535
+      "impresiones": 4574
     },
     {
       "clinica": "Chalco",
@@ -3418,10 +3418,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 3,
-      "gasto": 233.63,
-      "cpl": 77.88,
+      "gasto": 233.86,
+      "cpl": 77.95,
       "frecuencia": 1.4,
-      "impresiones": 5126
+      "impresiones": 5131
     },
     {
       "clinica": "Neza",
@@ -3493,10 +3493,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-25",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 122.21,
-      "cpl": 61.1,
+      "gasto": 122.22,
+      "cpl": 61.11,
       "frecuencia": 1.36,
-      "impresiones": 2831
+      "impresiones": 2832
     },
     {
       "clinica": "Milpa Alta",
@@ -3598,10 +3598,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 121.79,
-      "cpl": 60.9,
+      "gasto": 121.82,
+      "cpl": 60.91,
       "frecuencia": 1.24,
-      "impresiones": 2551
+      "impresiones": 2553
     },
     {
       "clinica": "Ecatepec",
@@ -3613,10 +3613,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 57.99,
-      "cpl": 29.0,
-      "frecuencia": 1.27,
-      "impresiones": 1322
+      "gasto": 58.1,
+      "cpl": 29.05,
+      "frecuencia": 1.26,
+      "impresiones": 1327
     },
     {
       "clinica": "Balbuena",
@@ -3628,10 +3628,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 205.23,
-      "cpl": 102.61,
-      "frecuencia": 1.15,
-      "impresiones": 2088
+      "gasto": 205.94,
+      "cpl": 102.97,
+      "frecuencia": 1.14,
+      "impresiones": 2098
     },
     {
       "clinica": "Tlahuac",
@@ -3823,10 +3823,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 358.1,
-      "cpl": 179.05,
+      "gasto": 358.25,
+      "cpl": 179.12,
       "frecuencia": 1.54,
-      "impresiones": 9747
+      "impresiones": 9749
     },
     {
       "clinica": "Chalco",
@@ -3838,10 +3838,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 33.49,
-      "cpl": 16.75,
+      "gasto": 33.54,
+      "cpl": 16.77,
       "frecuencia": 1.37,
-      "impresiones": 526
+      "impresiones": 527
     },
     {
       "clinica": "Chalco",
@@ -3868,10 +3868,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 71.67,
+      "gasto": 71.69,
       "cpl": 35.84,
       "frecuencia": 1.28,
-      "impresiones": 1148
+      "impresiones": 1149
     },
     {
       "clinica": "Ecatepec",
@@ -3883,10 +3883,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 76.96,
-      "cpl": 38.48,
+      "gasto": 77.33,
+      "cpl": 38.66,
       "frecuencia": 1.45,
-      "impresiones": 1549
+      "impresiones": 1558
     },
     {
       "clinica": "Plaza Neza",
@@ -3898,10 +3898,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 2,
-      "gasto": 151.73,
-      "cpl": 75.86,
-      "frecuencia": 1.3,
-      "impresiones": 3976
+      "gasto": 152.49,
+      "cpl": 76.25,
+      "frecuencia": 1.29,
+      "impresiones": 3996
     },
     {
       "clinica": "Neza",
@@ -3943,10 +3943,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 49.32,
-      "cpl": 49.32,
-      "frecuencia": 1.21,
-      "impresiones": 707
+      "gasto": 49.38,
+      "cpl": 49.38,
+      "frecuencia": 1.22,
+      "impresiones": 710
     },
     {
       "clinica": "Neza",
@@ -4408,10 +4408,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-12",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 63.02,
-      "cpl": 63.02,
+      "gasto": 63.36,
+      "cpl": 63.36,
       "frecuencia": 1.36,
-      "impresiones": 1206
+      "impresiones": 1209
     },
     {
       "clinica": "Chalco",
@@ -4633,10 +4633,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 84.94,
-      "cpl": 84.94,
+      "gasto": 84.97,
+      "cpl": 84.97,
       "frecuencia": 1.63,
-      "impresiones": 2517
+      "impresiones": 2521
     },
     {
       "clinica": "Milpa Alta",
@@ -4693,10 +4693,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 116.93,
-      "cpl": 116.93,
-      "frecuencia": 1.73,
-      "impresiones": 2594
+      "gasto": 117.97,
+      "cpl": 117.97,
+      "frecuencia": 1.72,
+      "impresiones": 2610
     },
     {
       "clinica": "Plaza Neza",
@@ -4708,10 +4708,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 60.65,
-      "cpl": 60.65,
-      "frecuencia": 1.29,
-      "impresiones": 1326
+      "gasto": 60.66,
+      "cpl": 60.66,
+      "frecuencia": 1.3,
+      "impresiones": 1327
     },
     {
       "clinica": "Balbuena",
@@ -4738,10 +4738,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 192.68,
-      "cpl": 192.68,
+      "gasto": 192.72,
+      "cpl": 192.72,
       "frecuencia": 1.5,
-      "impresiones": 2451
+      "impresiones": 2452
     },
     {
       "clinica": "Milpa Alta",
@@ -4798,10 +4798,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 130.2,
-      "cpl": 130.2,
+      "gasto": 130.25,
+      "cpl": 130.25,
       "frecuencia": 1.38,
-      "impresiones": 2159
+      "impresiones": 2161
     },
     {
       "clinica": "Chalco",
@@ -4813,10 +4813,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 105.03,
-      "cpl": 105.03,
+      "gasto": 105.1,
+      "cpl": 105.1,
       "frecuencia": 1.3,
-      "impresiones": 2145
+      "impresiones": 2148
     },
     {
       "clinica": "Chalco",
@@ -4828,10 +4828,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 59.07,
-      "cpl": 59.07,
+      "gasto": 59.11,
+      "cpl": 59.11,
       "frecuencia": 1.31,
-      "impresiones": 1484
+      "impresiones": 1486
     },
     {
       "clinica": "Ecatepec",
@@ -4843,10 +4843,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 121.99,
-      "cpl": 121.99,
+      "gasto": 122.15,
+      "cpl": 122.15,
       "frecuencia": 1.3,
-      "impresiones": 2258
+      "impresiones": 2263
     },
     {
       "clinica": "Ecatepec",
@@ -4858,10 +4858,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 189.13,
-      "cpl": 189.13,
+      "gasto": 189.52,
+      "cpl": 189.52,
       "frecuencia": 1.17,
-      "impresiones": 3987
+      "impresiones": 3989
     },
     {
       "clinica": "Ecatepec",
@@ -4873,10 +4873,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 16.15,
-      "cpl": 16.15,
-      "frecuencia": 1.13,
-      "impresiones": 176
+      "gasto": 16.2,
+      "cpl": 16.2,
+      "frecuencia": 1.11,
+      "impresiones": 179
     },
     {
       "clinica": "Ecatepec",
@@ -4903,10 +4903,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 165.76,
-      "cpl": 165.76,
+      "gasto": 165.85,
+      "cpl": 165.85,
       "frecuencia": 1.42,
-      "impresiones": 2374
+      "impresiones": 2378
     },
     {
       "clinica": "Plaza Neza",
@@ -4948,10 +4948,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 76.17,
-      "cpl": 76.17,
+      "gasto": 76.23,
+      "cpl": 76.23,
       "frecuencia": 1.26,
-      "impresiones": 745
+      "impresiones": 747
     },
     {
       "clinica": "La Moderna",
@@ -4963,10 +4963,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 66.21,
-      "cpl": 66.21,
+      "gasto": 66.8,
+      "cpl": 66.8,
       "frecuencia": 1.33,
-      "impresiones": 927
+      "impresiones": 931
     },
     {
       "clinica": "Chalco",
@@ -4978,10 +4978,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 46.99,
-      "cpl": 46.99,
+      "gasto": 47.08,
+      "cpl": 47.08,
       "frecuencia": 1.22,
-      "impresiones": 1412
+      "impresiones": 1418
     },
     {
       "clinica": "Chalco",
@@ -4993,10 +4993,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 48.68,
-      "cpl": 48.68,
+      "gasto": 48.7,
+      "cpl": 48.7,
       "frecuencia": 1.38,
-      "impresiones": 1276
+      "impresiones": 1279
     },
     {
       "clinica": "Chalco",
@@ -5008,10 +5008,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 21.99,
-      "cpl": 21.99,
-      "frecuencia": 1.42,
-      "impresiones": 682
+      "gasto": 22.01,
+      "cpl": 22.01,
+      "frecuencia": 1.43,
+      "impresiones": 683
     },
     {
       "clinica": "Tlahuac",
@@ -5025,7 +5025,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 8.06,
       "cpl": 8.06,
-      "frecuencia": 1.19,
+      "frecuencia": 1.18,
       "impresiones": 170
     },
     {
@@ -5070,7 +5070,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 21.63,
       "cpl": 21.63,
-      "frecuencia": 1.21,
+      "frecuencia": 1.2,
       "impresiones": 285
     },
     {
@@ -5113,10 +5113,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-05",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 19.57,
+      "gasto": 19.58,
       "cpl": 0,
-      "frecuencia": 1.19,
-      "impresiones": 376
+      "frecuencia": 1.18,
+      "impresiones": 377
     },
     {
       "clinica": "Neza",
@@ -5593,10 +5593,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 320.88,
+      "gasto": 322.09,
       "cpl": 0,
-      "frecuencia": 1.32,
-      "impresiones": 7581
+      "frecuencia": 1.33,
+      "impresiones": 7625
     },
     {
       "clinica": "Milpa Alta",
@@ -5878,10 +5878,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-12",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 82.47,
+      "gasto": 82.49,
       "cpl": 0,
       "frecuencia": 1.38,
-      "impresiones": 1973
+      "impresiones": 1974
     },
     {
       "clinica": "Neza",
@@ -6118,10 +6118,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 11.52,
+      "gasto": 11.54,
       "cpl": 0,
-      "frecuencia": 1.36,
-      "impresiones": 280
+      "frecuencia": 1.37,
+      "impresiones": 282
     },
     {
       "clinica": "Tlahuac",
@@ -6133,10 +6133,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 7.48,
+      "gasto": 7.55,
       "cpl": 0,
-      "frecuencia": 1.28,
-      "impresiones": 176
+      "frecuencia": 1.29,
+      "impresiones": 177
     },
     {
       "clinica": "Tlahuac",
@@ -6283,10 +6283,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 28.08,
+      "gasto": 28.21,
       "cpl": 0,
-      "frecuencia": 1.44,
-      "impresiones": 501
+      "frecuencia": 1.43,
+      "impresiones": 504
     },
     {
       "clinica": "Balbuena",
@@ -6298,10 +6298,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 23.21,
+      "gasto": 23.22,
       "cpl": 0,
-      "frecuencia": 1.15,
-      "impresiones": 380
+      "frecuencia": 1.14,
+      "impresiones": 381
     },
     {
       "clinica": "Balbuena",
@@ -6313,10 +6313,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 5.68,
+      "gasto": 5.69,
       "cpl": 0,
-      "frecuencia": 1.15,
-      "impresiones": 90
+      "frecuencia": 1.17,
+      "impresiones": 91
     },
     {
       "clinica": "Balbuena",
@@ -6343,10 +6343,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 221.01,
+      "gasto": 221.02,
       "cpl": 0,
       "frecuencia": 1.7,
-      "impresiones": 4007
+      "impresiones": 4008
     },
     {
       "clinica": "Plaza Neza",
@@ -6373,10 +6373,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 217.61,
+      "gasto": 217.76,
       "cpl": 0,
       "frecuencia": 1.53,
-      "impresiones": 4502
+      "impresiones": 4505
     },
     {
       "clinica": "Plaza Neza",
@@ -6388,10 +6388,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 73.65,
+      "gasto": 73.66,
       "cpl": 0,
       "frecuencia": 1.27,
-      "impresiones": 1582
+      "impresiones": 1583
     },
     {
       "clinica": "Ecatepec",
@@ -6478,10 +6478,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 60.73,
+      "gasto": 60.85,
       "cpl": 0,
       "frecuencia": 1.37,
-      "impresiones": 1250
+      "impresiones": 1253
     },
     {
       "clinica": "Chalco",
@@ -6703,10 +6703,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 52.7,
+      "gasto": 52.81,
       "cpl": 0,
       "frecuencia": 1.45,
-      "impresiones": 622
+      "impresiones": 624
     },
     {
       "clinica": "Ecatepec",
@@ -6780,7 +6780,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 16.89,
       "cpl": 0,
-      "frecuencia": 1.19,
+      "frecuencia": 1.18,
       "impresiones": 258
     },
     {
@@ -6855,8 +6855,8 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 11.87,
       "cpl": 0,
-      "frecuencia": 1.28,
-      "impresiones": 141
+      "frecuencia": 1.29,
+      "impresiones": 142
     },
     {
       "clinica": "Tlahuac",
@@ -6913,10 +6913,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 19.64,
+      "gasto": 19.69,
       "cpl": 0,
       "frecuencia": 1.27,
-      "impresiones": 191
+      "impresiones": 192
     },
     {
       "clinica": "Tlahuac",
@@ -6943,10 +6943,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 92.57,
+      "gasto": 92.68,
       "cpl": 0,
-      "frecuencia": 1.29,
-      "impresiones": 1969
+      "frecuencia": 1.3,
+      "impresiones": 1971
     },
     {
       "clinica": "Chalco",
@@ -7003,10 +7003,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 87.57,
+      "gasto": 87.82,
       "cpl": 0,
       "frecuencia": 1.33,
-      "impresiones": 1359
+      "impresiones": 1365
     },
     {
       "clinica": "Plaza Neza",
@@ -7048,10 +7048,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 17.59,
+      "gasto": 17.63,
       "cpl": 0,
       "frecuencia": 1.21,
-      "impresiones": 466
+      "impresiones": 468
     },
     {
       "clinica": "La Moderna",
@@ -7198,10 +7198,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-17",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 10.57,
+      "gasto": 10.58,
       "cpl": 0,
       "frecuencia": 1.22,
-      "impresiones": 161
+      "impresiones": 162
     },
     {
       "clinica": "La Moderna",
@@ -7408,10 +7408,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 1.07,
+      "gasto": 1.08,
       "cpl": 0,
-      "frecuencia": 1.05,
-      "impresiones": 20
+      "frecuencia": 1.11,
+      "impresiones": 21
     },
     {
       "clinica": "Plaza Neza",
@@ -7543,10 +7543,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 9.37,
+      "gasto": 9.39,
       "cpl": 0,
       "frecuencia": 1.28,
-      "impresiones": 276
+      "impresiones": 277
     },
     {
       "clinica": "Chalco",
@@ -7603,10 +7603,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 28.77,
+      "gasto": 28.83,
       "cpl": 0,
       "frecuencia": 1.14,
-      "impresiones": 416
+      "impresiones": 420
     },
     {
       "clinica": "Plaza Neza",
@@ -7618,10 +7618,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 42.96,
+      "gasto": 42.97,
       "cpl": 0,
       "frecuencia": 1.19,
-      "impresiones": 584
+      "impresiones": 585
     },
     {
       "clinica": "Tlahuac",
@@ -7723,10 +7723,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 1.56,
+      "gasto": 1.65,
       "cpl": 0,
-      "frecuencia": 1.06,
-      "impresiones": 17
+      "frecuencia": 1.12,
+      "impresiones": 18
     },
     {
       "clinica": "Balbuena",
@@ -7843,10 +7843,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-24",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 25.78,
+      "gasto": 25.8,
       "cpl": 0,
       "frecuencia": 1.2,
-      "impresiones": 468
+      "impresiones": 470
     },
     {
       "clinica": "Tlahuac",
@@ -7888,10 +7888,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 356,
-      "gasto": 14182.72,
-      "cpl": 39.84,
+      "gasto": 14193.61,
+      "cpl": 39.87,
       "frecuencia": 2.02,
-      "impresiones": 233871
+      "impresiones": 234140
     },
     {
       "clinica": "Coacalco",
@@ -7903,10 +7903,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 46,
-      "gasto": 2760.53,
-      "cpl": 60.01,
+      "gasto": 2762.03,
+      "cpl": 60.04,
       "frecuencia": 1.44,
-      "impresiones": 57657
+      "impresiones": 57679
     },
     {
       "clinica": "Coacalco",
@@ -7918,10 +7918,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 30,
-      "gasto": 1545.88,
-      "cpl": 51.53,
+      "gasto": 1546.33,
+      "cpl": 51.54,
       "frecuencia": 1.77,
-      "impresiones": 24338
+      "impresiones": 24346
     },
     {
       "clinica": "Coacalco",
@@ -7948,10 +7948,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 493.17,
-      "cpl": 82.2,
+      "gasto": 494.01,
+      "cpl": 82.33,
       "frecuencia": 1.35,
-      "impresiones": 7156
+      "impresiones": 7174
     },
     {
       "clinica": "Coacalco",
@@ -7978,10 +7978,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 505.03,
-      "cpl": 126.26,
+      "gasto": 505.81,
+      "cpl": 126.45,
       "frecuencia": 1.34,
-      "impresiones": 5153
+      "impresiones": 5168
     },
     {
       "clinica": "Coacalco",
@@ -8008,10 +8008,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 309.33,
-      "cpl": 103.11,
+      "gasto": 309.4,
+      "cpl": 103.13,
       "frecuencia": 1.38,
-      "impresiones": 3447
+      "impresiones": 3451
     },
     {
       "clinica": "Coacalco",
@@ -8053,10 +8053,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 182.27,
-      "cpl": 60.76,
-      "frecuencia": 1.56,
-      "impresiones": 2293
+      "gasto": 182.88,
+      "cpl": 60.96,
+      "frecuencia": 1.55,
+      "impresiones": 2300
     },
     {
       "clinica": "Coacalco",
@@ -8128,10 +8128,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 64.4,
-      "cpl": 64.4,
+      "gasto": 64.51,
+      "cpl": 64.51,
       "frecuencia": 1.26,
-      "impresiones": 751
+      "impresiones": 752
     },
     {
       "clinica": "Coacalco",
@@ -8143,10 +8143,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 11.24,
+      "gasto": 11.65,
       "cpl": 0,
-      "frecuencia": 1.03,
-      "impresiones": 201
+      "frecuencia": 1.08,
+      "impresiones": 213
     },
     {
       "clinica": "Coacalco",
@@ -8158,10 +8158,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 91.23,
+      "gasto": 91.32,
       "cpl": 0,
       "frecuencia": 1.14,
-      "impresiones": 1236
+      "impresiones": 1238
     },
     {
       "clinica": "Coacalco",
@@ -8188,10 +8188,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 110.05,
+      "gasto": 111.19,
       "cpl": 0,
       "frecuencia": 1.39,
-      "impresiones": 1621
+      "impresiones": 1631
     },
     {
       "clinica": "Tlahuac",
@@ -8203,10 +8203,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-06",
       "es_nuevo": false,
       "leads": 468,
-      "gasto": 37093.41,
-      "cpl": 79.26,
+      "gasto": 37105.51,
+      "cpl": 79.29,
       "frecuencia": 2.02,
-      "impresiones": 914526
+      "impresiones": 914831
     },
     {
       "clinica": "Balbuena",
@@ -8218,10 +8218,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-10",
       "es_nuevo": false,
       "leads": 333,
-      "gasto": 23833.7,
-      "cpl": 71.57,
+      "gasto": 23851.27,
+      "cpl": 71.63,
       "frecuencia": 1.88,
-      "impresiones": 296507
+      "impresiones": 296727
     },
     {
       "clinica": "Neza",
@@ -8254,6 +8254,21 @@ MESES_DATA["2026-12"] = {
       "impresiones": 282428
     },
     {
+      "clinica": "Chalco",
+      "campana": "🟢 CHALCO FEED",
+      "adset": "CHALCO FEED DICIEMBRE",
+      "anuncio": "CHALCO FEED DICIEMBRE",
+      "tipo": "OTRO",
+      "status": "ACTIVE",
+      "created": "2026-12-10",
+      "es_nuevo": false,
+      "leads": 253,
+      "gasto": 23672.85,
+      "cpl": 93.57,
+      "frecuencia": 2.85,
+      "impresiones": 527683
+    },
+    {
       "clinica": "Coacalco",
       "campana": "🟢 COACALCO FEED",
       "adset": "COACALCO FEED DICIEMBRE",
@@ -8263,25 +8278,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 253,
-      "gasto": 20789.61,
-      "cpl": 82.17,
+      "gasto": 20799.68,
+      "cpl": 82.21,
       "frecuencia": 2.15,
-      "impresiones": 254906
-    },
-    {
-      "clinica": "Chalco",
-      "campana": "🟢 CHALCO FEED",
-      "adset": "CHALCO FEED DICIEMBRE",
-      "anuncio": "CHALCO FEED DICIEMBRE",
-      "tipo": "OTRO",
-      "status": "ACTIVE",
-      "created": "2026-12-10",
-      "es_nuevo": false,
-      "leads": 252,
-      "gasto": 23654.04,
-      "cpl": 93.87,
-      "frecuencia": 2.85,
-      "impresiones": 527303
+      "impresiones": 255111
     },
     {
       "clinica": "Ecatepec",
@@ -8293,10 +8293,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-24",
       "es_nuevo": false,
       "leads": 226,
-      "gasto": 11132.89,
-      "cpl": 49.26,
+      "gasto": 11138.05,
+      "cpl": 49.28,
       "frecuencia": 1.7,
-      "impresiones": 271842
+      "impresiones": 271986
     },
     {
       "clinica": "Chalco",
@@ -8308,10 +8308,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 221,
-      "gasto": 12021.52,
-      "cpl": 54.4,
+      "gasto": 12028.78,
+      "cpl": 54.43,
       "frecuencia": 1.97,
-      "impresiones": 261633
+      "impresiones": 261814
     },
     {
       "clinica": "Tlahuac",
@@ -8323,10 +8323,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 205,
-      "gasto": 11785.95,
-      "cpl": 57.49,
+      "gasto": 11793.74,
+      "cpl": 57.53,
       "frecuencia": 1.88,
-      "impresiones": 291359
+      "impresiones": 291618
     },
     {
       "clinica": "Chalco",
@@ -8338,10 +8338,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 196,
-      "gasto": 12741.8,
-      "cpl": 65.01,
+      "gasto": 12751.21,
+      "cpl": 65.06,
       "frecuencia": 1.96,
-      "impresiones": 363881
+      "impresiones": 364035
     },
     {
       "clinica": "Ecatepec",
@@ -8398,10 +8398,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-14",
       "es_nuevo": false,
       "leads": 93,
-      "gasto": 6158.35,
-      "cpl": 66.22,
+      "gasto": 6161.02,
+      "cpl": 66.25,
       "frecuencia": 1.72,
-      "impresiones": 169608
+      "impresiones": 169705
     },
     {
       "clinica": "Balbuena",
@@ -8443,10 +8443,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-17",
       "es_nuevo": false,
       "leads": 51,
-      "gasto": 1554.96,
-      "cpl": 30.49,
+      "gasto": 1556.5,
+      "cpl": 30.52,
       "frecuencia": 1.72,
-      "impresiones": 29512
+      "impresiones": 29547
     },
     {
       "clinica": "Plaza Neza",
@@ -8908,10 +8908,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 13,
-      "gasto": 1312.33,
-      "cpl": 100.95,
+      "gasto": 1313.16,
+      "cpl": 101.01,
       "frecuencia": 1.51,
-      "impresiones": 34273
+      "impresiones": 34306
     },
     {
       "clinica": "Chalco",
@@ -10545,10 +10545,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 265,
-      "gasto": 13184.7,
-      "cpl": 49.75,
-      "frecuencia": 1.72,
-      "impresiones": 272831
+      "gasto": 13188.14,
+      "cpl": 49.77,
+      "frecuencia": 1.71,
+      "impresiones": 272926
     },
     {
       "clinica": "Claveria",
@@ -10560,10 +10560,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 163,
-      "gasto": 6551.68,
-      "cpl": 40.19,
+      "gasto": 6553.46,
+      "cpl": 40.21,
       "frecuencia": 1.53,
-      "impresiones": 131110
+      "impresiones": 131191
     },
     {
       "clinica": "Claveria",
@@ -10575,10 +10575,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-04",
       "es_nuevo": false,
       "leads": 120,
-      "gasto": 4637.96,
-      "cpl": 38.65,
+      "gasto": 4638.92,
+      "cpl": 38.66,
       "frecuencia": 1.51,
-      "impresiones": 83561
+      "impresiones": 83593
     },
     {
       "clinica": "Claveria",
@@ -10590,10 +10590,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 100,
-      "gasto": 7397.71,
-      "cpl": 73.98,
+      "gasto": 7402.26,
+      "cpl": 74.02,
       "frecuencia": 1.91,
-      "impresiones": 66915
+      "impresiones": 66959
     },
     {
       "clinica": "Claveria",
@@ -10605,10 +10605,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 59,
-      "gasto": 2213.41,
+      "gasto": 2213.87,
       "cpl": 37.52,
       "frecuencia": 1.99,
-      "impresiones": 31112
+      "impresiones": 31120
     },
     {
       "clinica": "Claveria",
@@ -10620,10 +10620,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-09",
       "es_nuevo": false,
       "leads": 58,
-      "gasto": 2082.06,
+      "gasto": 2082.1,
       "cpl": 35.9,
       "frecuencia": 1.29,
-      "impresiones": 44292
+      "impresiones": 44295
     },
     {
       "clinica": "Claveria",
@@ -10635,10 +10635,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-12",
       "es_nuevo": false,
       "leads": 20,
-      "gasto": 680.3,
+      "gasto": 680.33,
       "cpl": 34.02,
       "frecuencia": 1.29,
-      "impresiones": 8476
+      "impresiones": 8477
     },
     {
       "clinica": "Claveria",
@@ -10650,10 +10650,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-28",
       "es_nuevo": false,
       "leads": 17,
-      "gasto": 738.12,
-      "cpl": 43.42,
+      "gasto": 743.22,
+      "cpl": 43.72,
       "frecuencia": 1.24,
-      "impresiones": 9437
+      "impresiones": 9517
     },
     {
       "clinica": "Claveria",
@@ -10740,10 +10740,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 221.81,
-      "cpl": 36.97,
+      "gasto": 222.04,
+      "cpl": 37.01,
       "frecuencia": 2.09,
-      "impresiones": 4064
+      "impresiones": 4066
     },
     {
       "clinica": "Claveria",
@@ -11309,11 +11309,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-08-12",
       "es_nuevo": false,
-      "leads": 264,
-      "gasto": 12709.83,
-      "cpl": 48.14,
-      "frecuencia": 1.51,
-      "impresiones": 286273
+      "leads": 265,
+      "gasto": 12712.56,
+      "cpl": 47.97,
+      "frecuencia": 1.5,
+      "impresiones": 286366
     },
     {
       "clinica": "Valle Dorado",
@@ -11325,10 +11325,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-15",
       "es_nuevo": false,
       "leads": 149,
-      "gasto": 8769.85,
-      "cpl": 58.86,
+      "gasto": 8771.38,
+      "cpl": 58.87,
       "frecuencia": 1.55,
-      "impresiones": 237537
+      "impresiones": 237613
     },
     {
       "clinica": "Valle Dorado",
@@ -11340,10 +11340,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-08",
       "es_nuevo": false,
       "leads": 148,
-      "gasto": 6893.45,
-      "cpl": 46.58,
+      "gasto": 6896.34,
+      "cpl": 46.6,
       "frecuencia": 1.53,
-      "impresiones": 132910
+      "impresiones": 132982
     },
     {
       "clinica": "Valle Dorado",
@@ -11355,10 +11355,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 59,
-      "gasto": 5759.42,
-      "cpl": 97.62,
+      "gasto": 5763.48,
+      "cpl": 97.69,
       "frecuencia": 2.01,
-      "impresiones": 43025
+      "impresiones": 43056
     },
     {
       "clinica": "Valle Dorado",
@@ -11370,10 +11370,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 42,
-      "gasto": 2168.68,
-      "cpl": 51.64,
+      "gasto": 2169.58,
+      "cpl": 51.66,
       "frecuencia": 1.4,
-      "impresiones": 29630
+      "impresiones": 29638
     },
     {
       "clinica": "Valle Dorado",
@@ -11385,10 +11385,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-11",
       "es_nuevo": false,
       "leads": 41,
-      "gasto": 2699.38,
-      "cpl": 65.84,
+      "gasto": 2700.8,
+      "cpl": 65.87,
       "frecuencia": 1.27,
-      "impresiones": 34543
+      "impresiones": 34556
     },
     {
       "clinica": "Valle Dorado",
@@ -11415,10 +11415,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-24",
       "es_nuevo": false,
       "leads": 21,
-      "gasto": 729.45,
-      "cpl": 34.74,
+      "gasto": 729.88,
+      "cpl": 34.76,
       "frecuencia": 1.71,
-      "impresiones": 13575
+      "impresiones": 13580
     },
     {
       "clinica": "Valle Dorado",
@@ -11430,10 +11430,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 14,
-      "gasto": 461.68,
+      "gasto": 461.71,
       "cpl": 32.98,
       "frecuencia": 1.4,
-      "impresiones": 6483
+      "impresiones": 6485
     },
     {
       "clinica": "Valle Dorado",
@@ -11475,10 +11475,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-24",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 528.45,
-      "cpl": 132.11,
+      "gasto": 529.24,
+      "cpl": 132.31,
       "frecuencia": 1.27,
-      "impresiones": 8210
+      "impresiones": 8224
     },
     {
       "clinica": "Valle Dorado",
@@ -11490,10 +11490,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 116.6,
-      "cpl": 29.15,
+      "gasto": 116.62,
+      "cpl": 29.16,
       "frecuencia": 1.3,
-      "impresiones": 2455
+      "impresiones": 2458
     },
     {
       "clinica": "Valle Dorado",
@@ -11505,10 +11505,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-15",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 215.41,
-      "cpl": 71.8,
+      "gasto": 215.43,
+      "cpl": 71.81,
       "frecuencia": 1.58,
-      "impresiones": 2670
+      "impresiones": 2671
     },
     {
       "clinica": "Valle Dorado",
@@ -11580,10 +11580,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 59.08,
-      "cpl": 29.54,
+      "gasto": 59.4,
+      "cpl": 29.7,
       "frecuencia": 1.28,
-      "impresiones": 655
+      "impresiones": 659
     },
     {
       "clinica": "Valle Dorado",
@@ -11610,10 +11610,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 177.21,
-      "cpl": 177.21,
+      "gasto": 177.78,
+      "cpl": 177.78,
       "frecuencia": 1.29,
-      "impresiones": 1715
+      "impresiones": 1728
     },
     {
       "clinica": "Valle Dorado",
@@ -11702,7 +11702,7 @@ MESES_DATA["2026-12"] = {
       "leads": 1,
       "gasto": 16.58,
       "cpl": 16.58,
-      "frecuencia": 1.14,
+      "frecuencia": 1.13,
       "impresiones": 256
     },
     {
@@ -11760,10 +11760,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-19",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 79.36,
+      "gasto": 79.38,
       "cpl": 0,
       "frecuencia": 1.25,
-      "impresiones": 1429
+      "impresiones": 1430
     },
     {
       "clinica": "Valle Dorado",
@@ -11805,10 +11805,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-19",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 26.0,
+      "gasto": 26.01,
       "cpl": 0,
       "frecuencia": 1.38,
-      "impresiones": 499
+      "impresiones": 500
     },
     {
       "clinica": "Valle Dorado",
@@ -11895,10 +11895,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 0.77,
+      "gasto": 0.9,
       "cpl": 0,
-      "frecuencia": 1.12,
-      "impresiones": 9
+      "frecuencia": 1.1,
+      "impresiones": 11
     },
     {
       "clinica": "Valle Dorado",
@@ -12030,10 +12030,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-13",
       "es_nuevo": false,
       "leads": 119,
-      "gasto": 5187.21,
-      "cpl": 43.59,
+      "gasto": 5188.93,
+      "cpl": 43.6,
       "frecuencia": 1.6,
-      "impresiones": 164443
+      "impresiones": 164531
     },
     {
       "clinica": "Pachuca",
@@ -12045,10 +12045,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-14",
       "es_nuevo": false,
       "leads": 54,
-      "gasto": 2854.63,
+      "gasto": 2854.67,
       "cpl": 52.86,
       "frecuencia": 1.48,
-      "impresiones": 91266
+      "impresiones": 91269
     },
     {
       "clinica": "Pachuca",
@@ -12060,10 +12060,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-13",
       "es_nuevo": false,
       "leads": 36,
-      "gasto": 1739.36,
+      "gasto": 1739.44,
       "cpl": 48.32,
       "frecuencia": 1.83,
-      "impresiones": 48028
+      "impresiones": 48033
     },
     {
       "clinica": "Pachuca",
@@ -12165,10 +12165,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-14",
       "es_nuevo": false,
       "leads": 19,
-      "gasto": 546.89,
+      "gasto": 546.91,
       "cpl": 28.78,
       "frecuencia": 1.4,
-      "impresiones": 16443
+      "impresiones": 16446
     },
     {
       "clinica": "Pachuca",
@@ -12240,10 +12240,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-13",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 377.73,
-      "cpl": 41.97,
+      "gasto": 378.15,
+      "cpl": 42.02,
       "frecuencia": 1.63,
-      "impresiones": 6520
+      "impresiones": 6531
     },
     {
       "clinica": "Pachuca",
@@ -12273,7 +12273,7 @@ MESES_DATA["2026-12"] = {
       "gasto": 217.95,
       "cpl": 36.32,
       "frecuencia": 1.77,
-      "impresiones": 4129
+      "impresiones": 4130
     },
     {
       "clinica": "Pachuca",
@@ -12375,10 +12375,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-18",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 89.26,
-      "cpl": 44.63,
+      "gasto": 89.29,
+      "cpl": 44.65,
       "frecuencia": 1.17,
-      "impresiones": 1897
+      "impresiones": 1899
     },
     {
       "clinica": "Pachuca",
@@ -12390,10 +12390,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 123.25,
-      "cpl": 61.62,
+      "gasto": 123.29,
+      "cpl": 61.65,
       "frecuencia": 1.47,
-      "impresiones": 3090
+      "impresiones": 3091
     },
     {
       "clinica": "Pachuca",
@@ -12840,10 +12840,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 175,
-      "gasto": 6461.36,
-      "cpl": 36.92,
+      "gasto": 6465.3,
+      "cpl": 36.94,
       "frecuencia": 1.87,
-      "impresiones": 107073
+      "impresiones": 107155
     },
     {
       "clinica": "Satelite",
@@ -12855,10 +12855,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-22",
       "es_nuevo": false,
       "leads": 141,
-      "gasto": 6129.11,
-      "cpl": 43.47,
+      "gasto": 6130.97,
+      "cpl": 43.48,
       "frecuencia": 1.4,
-      "impresiones": 145476
+      "impresiones": 145531
     },
     {
       "clinica": "Satelite",
@@ -12870,10 +12870,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 102,
-      "gasto": 6116.15,
-      "cpl": 59.96,
+      "gasto": 6117.06,
+      "cpl": 59.97,
       "frecuencia": 1.48,
-      "impresiones": 150553
+      "impresiones": 150590
     },
     {
       "clinica": "Satelite",
@@ -12885,10 +12885,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 70,
-      "gasto": 3590.08,
-      "cpl": 51.29,
+      "gasto": 3590.8,
+      "cpl": 51.3,
       "frecuencia": 1.75,
-      "impresiones": 103848
+      "impresiones": 103876
     },
     {
       "clinica": "Satelite",
@@ -12900,10 +12900,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-22",
       "es_nuevo": false,
       "leads": 62,
-      "gasto": 2975.17,
-      "cpl": 47.99,
+      "gasto": 2976.47,
+      "cpl": 48.01,
       "frecuencia": 1.61,
-      "impresiones": 46855
+      "impresiones": 46902
     },
     {
       "clinica": "Satelite",
@@ -12915,10 +12915,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-14",
       "es_nuevo": false,
       "leads": 62,
-      "gasto": 3224.54,
-      "cpl": 52.01,
+      "gasto": 3225.92,
+      "cpl": 52.03,
       "frecuencia": 1.37,
-      "impresiones": 42494
+      "impresiones": 42514
     },
     {
       "clinica": "Satelite",
@@ -12930,10 +12930,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-07",
       "es_nuevo": false,
       "leads": 58,
-      "gasto": 3492.38,
-      "cpl": 60.21,
+      "gasto": 3493.02,
+      "cpl": 60.22,
       "frecuencia": 1.74,
-      "impresiones": 45445
+      "impresiones": 45457
     },
     {
       "clinica": "Satelite",
@@ -12945,10 +12945,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-22",
       "es_nuevo": false,
       "leads": 54,
-      "gasto": 2838.15,
-      "cpl": 52.56,
+      "gasto": 2841.39,
+      "cpl": 52.62,
       "frecuencia": 2.09,
-      "impresiones": 34548
+      "impresiones": 34571
     },
     {
       "clinica": "Satelite",
@@ -12960,10 +12960,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-11",
       "es_nuevo": false,
       "leads": 40,
-      "gasto": 2494.5,
+      "gasto": 2494.57,
       "cpl": 62.36,
       "frecuencia": 1.21,
-      "impresiones": 66276
+      "impresiones": 66278
     },
     {
       "clinica": "Satelite",
@@ -12975,10 +12975,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-30",
       "es_nuevo": false,
       "leads": 39,
-      "gasto": 1583.71,
+      "gasto": 1583.73,
       "cpl": 40.61,
       "frecuencia": 1.57,
-      "impresiones": 27070
+      "impresiones": 27071
     },
     {
       "clinica": "Satelite",
@@ -12990,10 +12990,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-22",
       "es_nuevo": false,
       "leads": 33,
-      "gasto": 1474.62,
-      "cpl": 44.69,
+      "gasto": 1475.2,
+      "cpl": 44.7,
       "frecuencia": 1.96,
-      "impresiones": 21115
+      "impresiones": 21132
     },
     {
       "clinica": "Satelite",
@@ -13035,10 +13035,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 29,
-      "gasto": 1361.71,
-      "cpl": 46.96,
+      "gasto": 1362.78,
+      "cpl": 46.99,
       "frecuencia": 1.64,
-      "impresiones": 23480
+      "impresiones": 23505
     },
     {
       "clinica": "Satelite",
@@ -13065,10 +13065,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-16",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 554.65,
-      "cpl": 50.42,
+      "gasto": 554.73,
+      "cpl": 50.43,
       "frecuencia": 1.52,
-      "impresiones": 11057
+      "impresiones": 11061
     },
     {
       "clinica": "Satelite",
@@ -13095,10 +13095,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 521.99,
-      "cpl": 87.0,
+      "gasto": 522.32,
+      "cpl": 87.05,
       "frecuencia": 1.69,
-      "impresiones": 10039
+      "impresiones": 10049
     },
     {
       "clinica": "Satelite",
@@ -13110,10 +13110,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 311.34,
-      "cpl": 51.89,
+      "gasto": 312.27,
+      "cpl": 52.04,
       "frecuencia": 1.2,
-      "impresiones": 3502
+      "impresiones": 3511
     },
     {
       "clinica": "Satelite",
@@ -13125,10 +13125,10 @@ MESES_DATA["2026-12"] = {
       "created": "2025-12-22",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 407.0,
-      "cpl": 81.4,
+      "gasto": 407.11,
+      "cpl": 81.42,
       "frecuencia": 1.73,
-      "impresiones": 6259
+      "impresiones": 6261
     },
     {
       "clinica": "Satelite",
@@ -13185,10 +13185,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-23",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 326.76,
+      "gasto": 326.78,
       "cpl": 81.69,
       "frecuencia": 1.71,
-      "impresiones": 4540
+      "impresiones": 4541
     },
     {
       "clinica": "Satelite",
@@ -13200,10 +13200,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 215.42,
-      "cpl": 71.81,
+      "gasto": 215.54,
+      "cpl": 71.85,
       "frecuencia": 1.48,
-      "impresiones": 2347
+      "impresiones": 2351
     },
     {
       "clinica": "Satelite",
@@ -13215,10 +13215,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-24",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 109.62,
-      "cpl": 36.54,
+      "gasto": 109.84,
+      "cpl": 36.61,
       "frecuencia": 1.52,
-      "impresiones": 1179
+      "impresiones": 1181
     },
     {
       "clinica": "Satelite",
@@ -13260,10 +13260,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 427.59,
-      "cpl": 142.53,
+      "gasto": 427.65,
+      "cpl": 142.55,
       "frecuencia": 1.39,
-      "impresiones": 4254
+      "impresiones": 4255
     },
     {
       "clinica": "Satelite",
@@ -13290,10 +13290,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 2,
-      "gasto": 55.87,
-      "cpl": 27.93,
-      "frecuencia": 1.49,
-      "impresiones": 721
+      "gasto": 56.58,
+      "cpl": 28.29,
+      "frecuencia": 1.5,
+      "impresiones": 732
     },
     {
       "clinica": "Satelite",
@@ -13335,10 +13335,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-24",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 85.5,
-      "cpl": 85.5,
+      "gasto": 85.53,
+      "cpl": 85.53,
       "frecuencia": 1.35,
-      "impresiones": 1438
+      "impresiones": 1440
     },
     {
       "clinica": "Satelite",
@@ -13530,10 +13530,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 83.47,
-      "cpl": 83.47,
-      "frecuencia": 1.42,
-      "impresiones": 867
+      "gasto": 83.91,
+      "cpl": 83.91,
+      "frecuencia": 1.43,
+      "impresiones": 878
     },
     {
       "clinica": "Satelite",
@@ -13560,10 +13560,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 97.8,
-      "cpl": 97.8,
+      "gasto": 98.24,
+      "cpl": 98.24,
       "frecuencia": 1.26,
-      "impresiones": 1428
+      "impresiones": 1437
     },
     {
       "clinica": "Satelite",
@@ -13680,10 +13680,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 29.53,
+      "gasto": 30.0,
       "cpl": 0,
       "frecuencia": 1.11,
-      "impresiones": 263
+      "impresiones": 281
     },
     {
       "clinica": "Satelite",
@@ -13770,10 +13770,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 24.39,
+      "gasto": 24.48,
       "cpl": 0,
-      "frecuencia": 1.43,
-      "impresiones": 232
+      "frecuencia": 1.44,
+      "impresiones": 234
     },
     {
       "clinica": "Satelite",
@@ -13860,10 +13860,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 6.14,
+      "gasto": 6.58,
       "cpl": 0,
-      "frecuencia": 1.15,
-      "impresiones": 83
+      "frecuencia": 1.16,
+      "impresiones": 86
     },
     {
       "clinica": "Satelite",
@@ -13890,10 +13890,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 92,
-      "gasto": 5090.25,
-      "cpl": 55.33,
+      "gasto": 5095.27,
+      "cpl": 55.38,
       "frecuencia": 2.14,
-      "impresiones": 146183
+      "impresiones": 146453
     },
     {
       "clinica": "San Juan del Rio",
@@ -13905,10 +13905,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 80,
-      "gasto": 5759.68,
-      "cpl": 72.0,
+      "gasto": 5769.64,
+      "cpl": 72.12,
       "frecuencia": 2.15,
-      "impresiones": 140829
+      "impresiones": 141139
     },
     {
       "clinica": "San Juan del Rio",
@@ -13920,10 +13920,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-10",
       "es_nuevo": false,
       "leads": 63,
-      "gasto": 3283.22,
-      "cpl": 52.11,
+      "gasto": 3290.08,
+      "cpl": 52.22,
       "frecuencia": 1.73,
-      "impresiones": 98074
+      "impresiones": 98381
     },
     {
       "clinica": "San Juan del Rio",
@@ -13950,10 +13950,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 42,
-      "gasto": 3261.5,
-      "cpl": 77.65,
-      "frecuencia": 1.78,
-      "impresiones": 78404
+      "gasto": 3262.03,
+      "cpl": 77.67,
+      "frecuencia": 1.79,
+      "impresiones": 78428
     },
     {
       "clinica": "San Juan del Rio",
@@ -13965,10 +13965,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 35,
-      "gasto": 2660.04,
-      "cpl": 76.0,
-      "frecuencia": 1.72,
-      "impresiones": 109327
+      "gasto": 2662.78,
+      "cpl": 76.08,
+      "frecuencia": 1.71,
+      "impresiones": 109468
     },
     {
       "clinica": "San Juan del Rio",
@@ -13980,10 +13980,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-10",
       "es_nuevo": false,
       "leads": 25,
-      "gasto": 1571.69,
-      "cpl": 62.87,
+      "gasto": 1572.27,
+      "cpl": 62.89,
       "frecuencia": 1.34,
-      "impresiones": 42156
+      "impresiones": 42179
     },
     {
       "clinica": "San Juan del Rio",
@@ -14025,10 +14025,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 17,
-      "gasto": 755.74,
-      "cpl": 44.46,
+      "gasto": 756.82,
+      "cpl": 44.52,
       "frecuencia": 1.74,
-      "impresiones": 16823
+      "impresiones": 16846
     },
     {
       "clinica": "San Juan del Rio",
@@ -14040,10 +14040,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 916.34,
-      "cpl": 57.27,
+      "gasto": 917.65,
+      "cpl": 57.35,
       "frecuencia": 1.78,
-      "impresiones": 22054
+      "impresiones": 22095
     },
     {
       "clinica": "San Juan del Rio",
@@ -14055,10 +14055,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 750.54,
-      "cpl": 46.91,
+      "gasto": 753.1,
+      "cpl": 47.07,
       "frecuencia": 1.53,
-      "impresiones": 23122
+      "impresiones": 23181
     },
     {
       "clinica": "San Juan del Rio",
@@ -14070,10 +14070,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 1076.21,
-      "cpl": 97.84,
-      "frecuencia": 1.41,
-      "impresiones": 33827
+      "gasto": 1077.88,
+      "cpl": 97.99,
+      "frecuencia": 1.4,
+      "impresiones": 33894
     },
     {
       "clinica": "San Juan del Rio",
@@ -14085,10 +14085,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 366.49,
-      "cpl": 36.65,
+      "gasto": 366.56,
+      "cpl": 36.66,
       "frecuencia": 1.43,
-      "impresiones": 7462
+      "impresiones": 7465
     },
     {
       "clinica": "San Juan del Rio",
@@ -14100,10 +14100,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-02",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 748.6,
-      "cpl": 106.94,
+      "gasto": 749.3,
+      "cpl": 107.04,
       "frecuencia": 1.49,
-      "impresiones": 16298
+      "impresiones": 16310
     },
     {
       "clinica": "San Juan del Rio",
@@ -14160,10 +14160,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-02",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 635.97,
-      "cpl": 127.19,
+      "gasto": 636.25,
+      "cpl": 127.25,
       "frecuencia": 1.6,
-      "impresiones": 18196
+      "impresiones": 18205
     },
     {
       "clinica": "San Juan del Rio",
@@ -14175,10 +14175,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 220.89,
-      "cpl": 55.22,
-      "frecuencia": 1.25,
-      "impresiones": 6541
+      "gasto": 220.92,
+      "cpl": 55.23,
+      "frecuencia": 1.26,
+      "impresiones": 6543
     },
     {
       "clinica": "San Juan del Rio",
@@ -14220,10 +14220,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 242.06,
-      "cpl": 80.69,
+      "gasto": 242.09,
+      "cpl": 80.7,
       "frecuencia": 1.33,
-      "impresiones": 5556
+      "impresiones": 5557
     },
     {
       "clinica": "San Juan del Rio",
@@ -14235,10 +14235,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-02",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 171.93,
-      "cpl": 57.31,
+      "gasto": 172.04,
+      "cpl": 57.35,
       "frecuencia": 1.52,
-      "impresiones": 3413
+      "impresiones": 3417
     },
     {
       "clinica": "San Juan del Rio",
@@ -14265,10 +14265,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 63.9,
-      "cpl": 31.95,
+      "gasto": 64.03,
+      "cpl": 32.02,
       "frecuencia": 1.2,
-      "impresiones": 1876
+      "impresiones": 1878
     },
     {
       "clinica": "San Juan del Rio",
@@ -14280,10 +14280,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 186.48,
-      "cpl": 93.24,
+      "gasto": 186.49,
+      "cpl": 93.25,
       "frecuencia": 1.22,
-      "impresiones": 5553
+      "impresiones": 5554
     },
     {
       "clinica": "San Juan del Rio",
@@ -14310,10 +14310,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-02",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 221.55,
-      "cpl": 110.78,
+      "gasto": 221.62,
+      "cpl": 110.81,
       "frecuencia": 1.29,
-      "impresiones": 3879
+      "impresiones": 3880
     },
     {
       "clinica": "San Juan del Rio",
@@ -14325,10 +14325,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-29",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 165.46,
-      "cpl": 82.73,
+      "gasto": 165.55,
+      "cpl": 82.78,
       "frecuencia": 1.38,
-      "impresiones": 5243
+      "impresiones": 5247
     },
     {
       "clinica": "San Juan del Rio",
@@ -14355,10 +14355,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 59.58,
-      "cpl": 29.79,
+      "gasto": 59.59,
+      "cpl": 29.8,
       "frecuencia": 1.3,
-      "impresiones": 1248
+      "impresiones": 1249
     },
     {
       "clinica": "San Juan del Rio",
@@ -14370,10 +14370,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 36.47,
-      "cpl": 36.47,
+      "gasto": 36.49,
+      "cpl": 36.49,
       "frecuencia": 2.0,
-      "impresiones": 888
+      "impresiones": 890
     },
     {
       "clinica": "San Juan del Rio",
@@ -14520,10 +14520,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 70.73,
+      "gasto": 71.53,
       "cpl": 0,
-      "frecuencia": 1.71,
-      "impresiones": 1642
+      "frecuencia": 1.7,
+      "impresiones": 1651
     },
     {
       "clinica": "San Juan del Rio",
@@ -14610,10 +14610,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-30",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 76.55,
+      "gasto": 76.57,
       "cpl": 0,
       "frecuencia": 1.21,
-      "impresiones": 2799
+      "impresiones": 2800
     },
     {
       "clinica": "San Juan del Rio",
@@ -14775,10 +14775,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-10",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 37.58,
+      "gasto": 37.69,
       "cpl": 0,
       "frecuencia": 1.51,
-      "impresiones": 808
+      "impresiones": 813
     },
     {
       "clinica": "San Juan del Rio",
@@ -14895,10 +14895,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-03",
       "es_nuevo": false,
       "leads": 369,
-      "gasto": 7813.25,
-      "cpl": 21.17,
+      "gasto": 7825.38,
+      "cpl": 21.21,
       "frecuencia": 1.58,
-      "impresiones": 246484
+      "impresiones": 246833
     },
     {
       "clinica": "Queretaro",
@@ -14909,11 +14909,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-08-11",
       "es_nuevo": false,
-      "leads": 157,
-      "gasto": 4188.63,
-      "cpl": 26.68,
+      "leads": 158,
+      "gasto": 4192.7,
+      "cpl": 26.54,
       "frecuencia": 1.75,
-      "impresiones": 106762
+      "impresiones": 106922
     },
     {
       "clinica": "Queretaro",
@@ -14925,10 +14925,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 95,
-      "gasto": 6168.83,
-      "cpl": 64.94,
+      "gasto": 6169.95,
+      "cpl": 64.95,
       "frecuencia": 1.65,
-      "impresiones": 102964
+      "impresiones": 102989
     },
     {
       "clinica": "Queretaro",
@@ -14940,10 +14940,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-03",
       "es_nuevo": false,
       "leads": 73,
-      "gasto": 2024.21,
+      "gasto": 2024.25,
       "cpl": 27.73,
       "frecuencia": 1.53,
-      "impresiones": 59783
+      "impresiones": 59785
     },
     {
       "clinica": "Queretaro",
@@ -14955,10 +14955,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 73,
-      "gasto": 1782.81,
-      "cpl": 24.42,
+      "gasto": 1783.17,
+      "cpl": 24.43,
       "frecuencia": 2.07,
-      "impresiones": 35053
+      "impresiones": 35066
     },
     {
       "clinica": "Queretaro",
@@ -14970,10 +14970,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-10",
       "es_nuevo": false,
       "leads": 72,
-      "gasto": 1772.38,
-      "cpl": 24.62,
+      "gasto": 1774.48,
+      "cpl": 24.65,
       "frecuencia": 1.7,
-      "impresiones": 33533
+      "impresiones": 33590
     },
     {
       "clinica": "Queretaro",
@@ -15030,10 +15030,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-03",
       "es_nuevo": false,
       "leads": 14,
-      "gasto": 462.11,
-      "cpl": 33.01,
+      "gasto": 462.44,
+      "cpl": 33.03,
       "frecuencia": 1.36,
-      "impresiones": 10470
+      "impresiones": 10477
     },
     {
       "clinica": "Queretaro",
@@ -15045,10 +15045,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-03",
       "es_nuevo": false,
       "leads": 14,
-      "gasto": 283.83,
-      "cpl": 20.27,
+      "gasto": 283.96,
+      "cpl": 20.28,
       "frecuencia": 1.57,
-      "impresiones": 5866
+      "impresiones": 5868
     },
     {
       "clinica": "Queretaro",
@@ -15060,10 +15060,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-13",
       "es_nuevo": false,
       "leads": 13,
-      "gasto": 2018.15,
-      "cpl": 155.24,
-      "frecuencia": 1.65,
-      "impresiones": 22688
+      "gasto": 2021.38,
+      "cpl": 155.49,
+      "frecuencia": 1.66,
+      "impresiones": 22730
     },
     {
       "clinica": "Queretaro",
@@ -15075,10 +15075,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-03",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 246.88,
-      "cpl": 20.57,
+      "gasto": 246.91,
+      "cpl": 20.58,
       "frecuencia": 1.5,
-      "impresiones": 5853
+      "impresiones": 5855
     },
     {
       "clinica": "Queretaro",
@@ -15180,10 +15180,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 58.93,
-      "cpl": 29.46,
+      "gasto": 58.95,
+      "cpl": 29.48,
       "frecuencia": 1.24,
-      "impresiones": 1785
+      "impresiones": 1787
     },
     {
       "clinica": "Queretaro",
@@ -15659,11 +15659,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-10-05",
       "es_nuevo": false,
-      "leads": 199,
-      "gasto": 10505.46,
-      "cpl": 52.79,
+      "leads": 200,
+      "gasto": 10510.25,
+      "cpl": 52.55,
       "frecuencia": 1.53,
-      "impresiones": 255095
+      "impresiones": 255334
     },
     {
       "clinica": "Tepeyac",
@@ -15674,11 +15674,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-08-13",
       "es_nuevo": false,
-      "leads": 166,
-      "gasto": 9544.5,
-      "cpl": 57.5,
+      "leads": 167,
+      "gasto": 9547.26,
+      "cpl": 57.17,
       "frecuencia": 1.74,
-      "impresiones": 105190
+      "impresiones": 105271
     },
     {
       "clinica": "Tepeyac",
@@ -15690,10 +15690,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 160,
-      "gasto": 6633.26,
+      "gasto": 6633.35,
       "cpl": 41.46,
       "frecuencia": 1.38,
-      "impresiones": 206524
+      "impresiones": 206527
     },
     {
       "clinica": "Tepeyac",
@@ -15720,10 +15720,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-03",
       "es_nuevo": false,
       "leads": 63,
-      "gasto": 2936.9,
-      "cpl": 46.62,
+      "gasto": 2939.1,
+      "cpl": 46.65,
       "frecuencia": 1.57,
-      "impresiones": 62376
+      "impresiones": 62414
     },
     {
       "clinica": "Tepeyac",
@@ -15750,10 +15750,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 54,
-      "gasto": 2627.38,
-      "cpl": 48.66,
-      "frecuencia": 1.39,
-      "impresiones": 32132
+      "gasto": 2631.47,
+      "cpl": 48.73,
+      "frecuencia": 1.38,
+      "impresiones": 32226
     },
     {
       "clinica": "Tepeyac",
@@ -15765,10 +15765,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-03",
       "es_nuevo": false,
       "leads": 46,
-      "gasto": 1306.59,
-      "cpl": 28.4,
-      "frecuencia": 1.2,
-      "impresiones": 33792
+      "gasto": 1312.68,
+      "cpl": 28.54,
+      "frecuencia": 1.21,
+      "impresiones": 34021
     },
     {
       "clinica": "Tepeyac",
@@ -15780,10 +15780,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-25",
       "es_nuevo": false,
       "leads": 45,
-      "gasto": 1618.57,
-      "cpl": 35.97,
+      "gasto": 1619.7,
+      "cpl": 35.99,
       "frecuencia": 1.68,
-      "impresiones": 24915
+      "impresiones": 24953
     },
     {
       "clinica": "Tepeyac",
@@ -15795,10 +15795,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-17",
       "es_nuevo": false,
       "leads": 44,
-      "gasto": 1417.08,
+      "gasto": 1417.18,
       "cpl": 32.21,
       "frecuencia": 1.51,
-      "impresiones": 25974
+      "impresiones": 25978
     },
     {
       "clinica": "Tepeyac",
@@ -15840,10 +15840,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-02",
       "es_nuevo": false,
       "leads": 25,
-      "gasto": 840.13,
+      "gasto": 840.2,
       "cpl": 33.61,
-      "frecuencia": 1.61,
-      "impresiones": 7302
+      "frecuencia": 1.62,
+      "impresiones": 7304
     },
     {
       "clinica": "Tepeyac",
@@ -15885,10 +15885,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 20,
-      "gasto": 553.43,
-      "cpl": 27.67,
+      "gasto": 554.99,
+      "cpl": 27.75,
       "frecuencia": 1.47,
-      "impresiones": 8686
+      "impresiones": 8710
     },
     {
       "clinica": "Tepeyac",
@@ -15915,10 +15915,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-03",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 497.62,
-      "cpl": 49.76,
+      "gasto": 497.65,
+      "cpl": 49.77,
       "frecuencia": 1.29,
-      "impresiones": 13307
+      "impresiones": 13309
     },
     {
       "clinica": "Tepeyac",
@@ -15930,10 +15930,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-05",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 705.6,
-      "cpl": 78.4,
+      "gasto": 706.3,
+      "cpl": 78.48,
       "frecuencia": 1.38,
-      "impresiones": 12873
+      "impresiones": 12896
     },
     {
       "clinica": "Tepeyac",
@@ -15975,10 +15975,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 542.52,
-      "cpl": 67.81,
+      "gasto": 542.53,
+      "cpl": 67.82,
       "frecuencia": 1.25,
-      "impresiones": 4541
+      "impresiones": 4542
     },
     {
       "clinica": "Tepeyac",
@@ -15990,10 +15990,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-15",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 321.52,
+      "gasto": 321.54,
       "cpl": 45.93,
       "frecuencia": 1.48,
-      "impresiones": 5700
+      "impresiones": 5701
     },
     {
       "clinica": "Tepeyac",
@@ -16035,10 +16035,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-05",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 127.61,
-      "cpl": 31.9,
-      "frecuencia": 1.37,
-      "impresiones": 1977
+      "gasto": 127.78,
+      "cpl": 31.95,
+      "frecuencia": 1.36,
+      "impresiones": 1984
     },
     {
       "clinica": "Tepeyac",
@@ -16065,10 +16065,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 266.39,
-      "cpl": 66.6,
-      "frecuencia": 1.38,
-      "impresiones": 4089
+      "gasto": 267.16,
+      "cpl": 66.79,
+      "frecuencia": 1.39,
+      "impresiones": 4106
     },
     {
       "clinica": "Tepeyac",
@@ -16110,10 +16110,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-15",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 138.19,
-      "cpl": 69.09,
+      "gasto": 138.45,
+      "cpl": 69.22,
       "frecuencia": 1.28,
-      "impresiones": 2575
+      "impresiones": 2580
     },
     {
       "clinica": "Tepeyac",
@@ -16215,10 +16215,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 96.04,
-      "cpl": 96.04,
-      "frecuencia": 1.26,
-      "impresiones": 1780
+      "gasto": 96.06,
+      "cpl": 96.06,
+      "frecuencia": 1.25,
+      "impresiones": 1782
     },
     {
       "clinica": "Tepeyac",
@@ -16425,10 +16425,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-19",
       "es_nuevo": false,
       "leads": 291,
-      "gasto": 16476.67,
-      "cpl": 56.62,
+      "gasto": 16482.59,
+      "cpl": 56.64,
       "frecuencia": 1.73,
-      "impresiones": 384051
+      "impresiones": 384287
     },
     {
       "clinica": "Xochimilco",
@@ -16440,10 +16440,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-21",
       "es_nuevo": false,
       "leads": 287,
-      "gasto": 14302.41,
-      "cpl": 49.83,
+      "gasto": 14307.65,
+      "cpl": 49.85,
       "frecuencia": 1.42,
-      "impresiones": 375136
+      "impresiones": 375349
     },
     {
       "clinica": "Xochimilco",
@@ -16455,10 +16455,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 267,
-      "gasto": 12535.57,
-      "cpl": 46.95,
+      "gasto": 12541.56,
+      "cpl": 46.97,
       "frecuencia": 2.19,
-      "impresiones": 193603
+      "impresiones": 193679
     },
     {
       "clinica": "Xochimilco",
@@ -16470,10 +16470,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 34,
-      "gasto": 1474.28,
-      "cpl": 43.36,
+      "gasto": 1474.57,
+      "cpl": 43.37,
       "frecuencia": 1.4,
-      "impresiones": 35723
+      "impresiones": 35730
     },
     {
       "clinica": "Xochimilco",
@@ -16530,10 +16530,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-24",
       "es_nuevo": true,
       "leads": 7,
-      "gasto": 466.64,
-      "cpl": 66.66,
+      "gasto": 467.88,
+      "cpl": 66.84,
       "frecuencia": 1.38,
-      "impresiones": 9692
+      "impresiones": 9707
     },
     {
       "clinica": "Xochimilco",
@@ -16545,10 +16545,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 102.72,
-      "cpl": 20.54,
-      "frecuencia": 1.31,
-      "impresiones": 1447
+      "gasto": 104.11,
+      "cpl": 20.82,
+      "frecuencia": 1.3,
+      "impresiones": 1453
     },
     {
       "clinica": "Xochimilco",
@@ -16650,10 +16650,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 86.52,
-      "cpl": 86.52,
+      "gasto": 86.6,
+      "cpl": 86.6,
       "frecuencia": 1.19,
-      "impresiones": 1168
+      "impresiones": 1171
     },
     {
       "clinica": "Xochimilco",
@@ -16860,10 +16860,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 184,
-      "gasto": 7218.2,
-      "cpl": 39.23,
+      "gasto": 7219.58,
+      "cpl": 39.24,
       "frecuencia": 1.66,
-      "impresiones": 209527
+      "impresiones": 209568
     },
     {
       "clinica": "Cuautitlan",
@@ -16875,10 +16875,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 165,
-      "gasto": 5188.36,
-      "cpl": 31.44,
-      "frecuencia": 1.74,
-      "impresiones": 151350
+      "gasto": 5191.94,
+      "cpl": 31.47,
+      "frecuencia": 1.75,
+      "impresiones": 151444
     },
     {
       "clinica": "Cuautitlan",
@@ -16905,10 +16905,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-28",
       "es_nuevo": false,
       "leads": 153,
-      "gasto": 4345.71,
-      "cpl": 28.4,
+      "gasto": 4349.6,
+      "cpl": 28.43,
       "frecuencia": 1.85,
-      "impresiones": 117534
+      "impresiones": 117636
     },
     {
       "clinica": "Cuautitlan",
@@ -16919,11 +16919,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-07-07",
       "es_nuevo": false,
-      "leads": 145,
-      "gasto": 3420.37,
-      "cpl": 23.59,
+      "leads": 146,
+      "gasto": 3421.31,
+      "cpl": 23.43,
       "frecuencia": 1.78,
-      "impresiones": 68468
+      "impresiones": 68499
     },
     {
       "clinica": "Cuautitlan",
@@ -16935,10 +16935,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 72,
-      "gasto": 4668.27,
-      "cpl": 64.84,
+      "gasto": 4670.26,
+      "cpl": 64.86,
       "frecuencia": 2.68,
-      "impresiones": 56816
+      "impresiones": 56863
     },
     {
       "clinica": "Cuautitlan",
@@ -16980,10 +16980,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 28,
-      "gasto": 685.05,
-      "cpl": 24.47,
+      "gasto": 686.24,
+      "cpl": 24.51,
       "frecuencia": 1.77,
-      "impresiones": 15670
+      "impresiones": 15691
     },
     {
       "clinica": "Cuautitlan",
@@ -16995,10 +16995,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 27,
-      "gasto": 933.69,
+      "gasto": 933.7,
       "cpl": 34.58,
       "frecuencia": 1.81,
-      "impresiones": 16656
+      "impresiones": 16657
     },
     {
       "clinica": "Cuautitlan",
@@ -17010,10 +17010,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-07",
       "es_nuevo": false,
       "leads": 26,
-      "gasto": 855.25,
-      "cpl": 32.89,
+      "gasto": 855.89,
+      "cpl": 32.92,
       "frecuencia": 1.71,
-      "impresiones": 16480
+      "impresiones": 16486
     },
     {
       "clinica": "Cuautitlan",
@@ -17025,10 +17025,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-07",
       "es_nuevo": false,
       "leads": 20,
-      "gasto": 479.02,
+      "gasto": 479.03,
       "cpl": 23.95,
       "frecuencia": 1.55,
-      "impresiones": 10562
+      "impresiones": 10563
     },
     {
       "clinica": "Cuautitlan",
@@ -17040,10 +17040,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-07",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 468.23,
-      "cpl": 29.26,
+      "gasto": 468.29,
+      "cpl": 29.27,
       "frecuencia": 1.66,
-      "impresiones": 7344
+      "impresiones": 7346
     },
     {
       "clinica": "Cuautitlan",
@@ -17085,10 +17085,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-07",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 456.85,
-      "cpl": 38.07,
+      "gasto": 457.36,
+      "cpl": 38.11,
       "frecuencia": 1.74,
-      "impresiones": 7588
+      "impresiones": 7591
     },
     {
       "clinica": "Cuautitlan",
@@ -17100,10 +17100,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-16",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 383.84,
-      "cpl": 31.99,
+      "gasto": 384.05,
+      "cpl": 32.0,
       "frecuencia": 1.57,
-      "impresiones": 8063
+      "impresiones": 8070
     },
     {
       "clinica": "Cuautitlan",
@@ -17115,10 +17115,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-12",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 337.86,
-      "cpl": 30.71,
+      "gasto": 338.44,
+      "cpl": 30.77,
       "frecuencia": 1.28,
-      "impresiones": 5544
+      "impresiones": 5555
     },
     {
       "clinica": "Cuautitlan",
@@ -17130,10 +17130,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-07",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 223.3,
-      "cpl": 22.33,
+      "gasto": 223.5,
+      "cpl": 22.35,
       "frecuencia": 1.68,
-      "impresiones": 3054
+      "impresiones": 3057
     },
     {
       "clinica": "Cuautitlan",
@@ -17145,10 +17145,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-05-28",
       "es_nuevo": false,
       "leads": 9,
-      "gasto": 354.82,
-      "cpl": 39.42,
+      "gasto": 355.2,
+      "cpl": 39.47,
       "frecuencia": 1.59,
-      "impresiones": 5663
+      "impresiones": 5664
     },
     {
       "clinica": "Cuautitlan",
@@ -17370,10 +17370,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 77.26,
-      "cpl": 77.26,
+      "gasto": 77.63,
+      "cpl": 77.63,
       "frecuencia": 1.1,
-      "impresiones": 1860
+      "impresiones": 1864
     },
     {
       "clinica": "Cuautitlan",
@@ -17385,10 +17385,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 23.21,
-      "cpl": 23.21,
+      "gasto": 23.3,
+      "cpl": 23.3,
       "frecuencia": 1.32,
-      "impresiones": 415
+      "impresiones": 416
     },
     {
       "clinica": "Cuautitlan",
@@ -17430,10 +17430,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 48.31,
-      "cpl": 48.31,
+      "gasto": 48.54,
+      "cpl": 48.54,
       "frecuencia": 1.16,
-      "impresiones": 1064
+      "impresiones": 1073
     },
     {
       "clinica": "Cuautitlan",
@@ -17505,10 +17505,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 22.78,
+      "gasto": 23.46,
       "cpl": 0,
-      "frecuencia": 1.08,
-      "impresiones": 493
+      "frecuencia": 1.07,
+      "impresiones": 503
     },
     {
       "clinica": "Cuautitlan",
@@ -17610,10 +17610,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-17",
       "es_nuevo": false,
       "leads": 248,
-      "gasto": 9725.24,
-      "cpl": 39.21,
+      "gasto": 9727.84,
+      "cpl": 39.23,
       "frecuencia": 1.85,
-      "impresiones": 339998
+      "impresiones": 340107
     },
     {
       "clinica": "Nicolas Romero",
@@ -17625,10 +17625,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 166,
-      "gasto": 9386.19,
-      "cpl": 56.54,
+      "gasto": 9388.42,
+      "cpl": 56.56,
       "frecuencia": 2.7,
-      "impresiones": 376829
+      "impresiones": 376952
     },
     {
       "clinica": "Nicolas Romero",
@@ -17640,10 +17640,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 131,
-      "gasto": 5681.47,
-      "cpl": 43.37,
+      "gasto": 5684.49,
+      "cpl": 43.39,
       "frecuencia": 1.96,
-      "impresiones": 173856
+      "impresiones": 173967
     },
     {
       "clinica": "Nicolas Romero",
@@ -17670,10 +17670,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-17",
       "es_nuevo": false,
       "leads": 103,
-      "gasto": 5435.75,
-      "cpl": 52.77,
+      "gasto": 5436.19,
+      "cpl": 52.78,
       "frecuencia": 1.73,
-      "impresiones": 218980
+      "impresiones": 219024
     },
     {
       "clinica": "Nicolas Romero",
@@ -17700,10 +17700,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 46,
-      "gasto": 1649.35,
-      "cpl": 35.86,
+      "gasto": 1651.08,
+      "cpl": 35.89,
       "frecuencia": 1.76,
-      "impresiones": 48640
+      "impresiones": 48705
     },
     {
       "clinica": "Nicolas Romero",
@@ -17730,10 +17730,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-04",
       "es_nuevo": false,
       "leads": 18,
-      "gasto": 728.48,
+      "gasto": 728.5,
       "cpl": 40.47,
       "frecuencia": 1.61,
-      "impresiones": 11305
+      "impresiones": 11306
     },
     {
       "clinica": "Nicolas Romero",
@@ -17745,10 +17745,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-19",
       "es_nuevo": false,
       "leads": 18,
-      "gasto": 1247.66,
-      "cpl": 69.31,
+      "gasto": 1248.52,
+      "cpl": 69.36,
       "frecuencia": 1.41,
-      "impresiones": 41298
+      "impresiones": 41328
     },
     {
       "clinica": "Nicolas Romero",
@@ -17760,10 +17760,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 653.51,
-      "cpl": 54.46,
+      "gasto": 654.34,
+      "cpl": 54.53,
       "frecuencia": 1.71,
-      "impresiones": 20217
+      "impresiones": 20238
     },
     {
       "clinica": "Nicolas Romero",
@@ -17790,10 +17790,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-08",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 371.72,
-      "cpl": 53.1,
+      "gasto": 371.81,
+      "cpl": 53.12,
       "frecuencia": 1.41,
-      "impresiones": 12842
+      "impresiones": 12851
     },
     {
       "clinica": "Nicolas Romero",
@@ -17805,10 +17805,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-04",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 364.97,
-      "cpl": 52.14,
+      "gasto": 365.02,
+      "cpl": 52.15,
       "frecuencia": 1.28,
-      "impresiones": 10755
+      "impresiones": 10759
     },
     {
       "clinica": "Nicolas Romero",
@@ -17850,10 +17850,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-02-24",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 180.69,
+      "gasto": 180.7,
       "cpl": 45.17,
       "frecuencia": 1.36,
-      "impresiones": 7077
+      "impresiones": 7078
     },
     {
       "clinica": "Nicolas Romero",
@@ -17868,7 +17868,7 @@ MESES_DATA["2026-12"] = {
       "gasto": 204.93,
       "cpl": 51.23,
       "frecuencia": 1.35,
-      "impresiones": 4832
+      "impresiones": 4833
     },
     {
       "clinica": "Nicolas Romero",
@@ -17970,10 +17970,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-03-08",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 49.89,
-      "cpl": 49.89,
+      "gasto": 49.9,
+      "cpl": 49.9,
       "frecuencia": 1.31,
-      "impresiones": 1407
+      "impresiones": 1408
     },
     {
       "clinica": "Nicolas Romero",
@@ -18120,10 +18120,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 53.7,
-      "cpl": 53.7,
-      "frecuencia": 1.05,
-      "impresiones": 1104
+      "gasto": 54.08,
+      "cpl": 54.08,
+      "frecuencia": 1.04,
+      "impresiones": 1112
     },
     {
       "clinica": "Nicolas Romero",
@@ -18255,10 +18255,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-09",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 140.55,
+      "gasto": 140.87,
       "cpl": 0,
       "frecuencia": 1.31,
-      "impresiones": 3003
+      "impresiones": 3011
     },
     {
       "clinica": "Nicolas Romero",
@@ -18375,10 +18375,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-10",
       "es_nuevo": false,
       "leads": 71,
-      "gasto": 2455.13,
-      "cpl": 34.58,
+      "gasto": 2455.85,
+      "cpl": 34.59,
       "frecuencia": 1.8,
-      "impresiones": 52028
+      "impresiones": 52064
     },
     {
       "clinica": "Ajusco",
@@ -18390,10 +18390,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-10",
       "es_nuevo": false,
       "leads": 66,
-      "gasto": 3144.48,
-      "cpl": 47.64,
+      "gasto": 3145.53,
+      "cpl": 47.66,
       "frecuencia": 1.49,
-      "impresiones": 72221
+      "impresiones": 72268
     },
     {
       "clinica": "Ajusco",
@@ -18405,10 +18405,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-05",
       "es_nuevo": false,
       "leads": 53,
-      "gasto": 2818.64,
-      "cpl": 53.18,
+      "gasto": 2818.98,
+      "cpl": 53.19,
       "frecuencia": 1.4,
-      "impresiones": 65039
+      "impresiones": 65059
     },
     {
       "clinica": "Ajusco",
@@ -18420,10 +18420,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 52,
-      "gasto": 2551.97,
-      "cpl": 49.08,
+      "gasto": 2552.65,
+      "cpl": 49.09,
       "frecuencia": 1.54,
-      "impresiones": 49059
+      "impresiones": 49072
     },
     {
       "clinica": "Ajusco",
@@ -18435,10 +18435,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-10",
       "es_nuevo": false,
       "leads": 41,
-      "gasto": 1452.87,
+      "gasto": 1453.01,
       "cpl": 35.44,
-      "frecuencia": 1.99,
-      "impresiones": 20459
+      "frecuencia": 2.0,
+      "impresiones": 20464
     },
     {
       "clinica": "Ajusco",
@@ -18449,11 +18449,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-10-06",
       "es_nuevo": false,
-      "leads": 27,
-      "gasto": 819.54,
-      "cpl": 30.35,
-      "frecuencia": 1.77,
-      "impresiones": 13325
+      "leads": 28,
+      "gasto": 820.34,
+      "cpl": 29.3,
+      "frecuencia": 1.76,
+      "impresiones": 13344
     },
     {
       "clinica": "Ajusco",
@@ -18465,10 +18465,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 24,
-      "gasto": 1267.49,
-      "cpl": 52.81,
+      "gasto": 1267.64,
+      "cpl": 52.82,
       "frecuencia": 1.63,
-      "impresiones": 21477
+      "impresiones": 21480
     },
     {
       "clinica": "Ajusco",
@@ -18495,10 +18495,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 19,
-      "gasto": 530.07,
-      "cpl": 27.9,
-      "frecuencia": 1.62,
-      "impresiones": 10479
+      "gasto": 530.36,
+      "cpl": 27.91,
+      "frecuencia": 1.63,
+      "impresiones": 10490
     },
     {
       "clinica": "Ajusco",
@@ -18510,10 +18510,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 444.57,
+      "gasto": 444.69,
       "cpl": 27.79,
       "frecuencia": 1.47,
-      "impresiones": 6570
+      "impresiones": 6574
     },
     {
       "clinica": "Ajusco",
@@ -18540,10 +18540,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 544.25,
+      "gasto": 544.3,
       "cpl": 49.48,
       "frecuencia": 1.75,
-      "impresiones": 7796
+      "impresiones": 7798
     },
     {
       "clinica": "Ajusco",
@@ -18555,10 +18555,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-10",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 281.6,
-      "cpl": 46.93,
-      "frecuencia": 1.72,
-      "impresiones": 3457
+      "gasto": 287.1,
+      "cpl": 47.85,
+      "frecuencia": 1.71,
+      "impresiones": 3485
     },
     {
       "clinica": "Ajusco",
@@ -18645,10 +18645,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 118.8,
-      "cpl": 39.6,
+      "gasto": 118.83,
+      "cpl": 39.61,
       "frecuencia": 1.45,
-      "impresiones": 1780
+      "impresiones": 1782
     },
     {
       "clinica": "Ajusco",
@@ -18675,10 +18675,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-25",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 193.38,
+      "gasto": 193.39,
       "cpl": 96.69,
       "frecuencia": 1.5,
-      "impresiones": 1925
+      "impresiones": 1926
     },
     {
       "clinica": "Ajusco",
@@ -18690,10 +18690,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-10",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 150.1,
-      "cpl": 75.05,
+      "gasto": 150.19,
+      "cpl": 75.09,
       "frecuencia": 1.56,
-      "impresiones": 1762
+      "impresiones": 1765
     },
     {
       "clinica": "Ajusco",
@@ -18735,10 +18735,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-25",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 52.57,
-      "cpl": 52.57,
-      "frecuencia": 1.28,
-      "impresiones": 565
+      "gasto": 52.81,
+      "cpl": 52.81,
+      "frecuencia": 1.27,
+      "impresiones": 573
     },
     {
       "clinica": "Ajusco",
@@ -18795,10 +18795,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 283.0,
-      "cpl": 283.0,
+      "gasto": 283.26,
+      "cpl": 283.26,
       "frecuencia": 1.67,
-      "impresiones": 4343
+      "impresiones": 4344
     },
     {
       "clinica": "Ajusco",
@@ -18825,10 +18825,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-05",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 157.42,
-      "cpl": 157.42,
+      "gasto": 157.45,
+      "cpl": 157.45,
       "frecuencia": 1.41,
-      "impresiones": 2296
+      "impresiones": 2297
     },
     {
       "clinica": "Ajusco",
@@ -18902,7 +18902,7 @@ MESES_DATA["2026-12"] = {
       "leads": 0,
       "gasto": 13.17,
       "cpl": 0,
-      "frecuencia": 1.52,
+      "frecuencia": 1.51,
       "impresiones": 143
     },
     {
@@ -18945,10 +18945,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-06",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 22.86,
+      "gasto": 22.93,
       "cpl": 0,
       "frecuencia": 1.43,
-      "impresiones": 470
+      "impresiones": 472
     },
     {
       "clinica": "Ajusco",
@@ -19035,10 +19035,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 98,
-      "gasto": 3801.16,
+      "gasto": 3801.35,
       "cpl": 38.79,
       "frecuencia": 2.34,
-      "impresiones": 111266
+      "impresiones": 111276
     },
     {
       "clinica": "Cuautla",
@@ -19050,10 +19050,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-07",
       "es_nuevo": false,
       "leads": 82,
-      "gasto": 5194.06,
-      "cpl": 63.34,
+      "gasto": 5198.59,
+      "cpl": 63.4,
       "frecuencia": 2.31,
-      "impresiones": 160530
+      "impresiones": 160616
     },
     {
       "clinica": "Cuautla",
@@ -19065,10 +19065,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 48,
-      "gasto": 1575.24,
+      "gasto": 1575.27,
       "cpl": 32.82,
       "frecuencia": 1.52,
-      "impresiones": 52458
+      "impresiones": 52460
     },
     {
       "clinica": "Cuautla",
@@ -19080,10 +19080,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 45,
-      "gasto": 1625.38,
-      "cpl": 36.12,
+      "gasto": 1627.64,
+      "cpl": 36.17,
       "frecuencia": 1.67,
-      "impresiones": 63413
+      "impresiones": 63522
     },
     {
       "clinica": "Cuautla",
@@ -19110,10 +19110,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-06",
       "es_nuevo": false,
       "leads": 26,
-      "gasto": 835.27,
+      "gasto": 835.49,
       "cpl": 32.13,
       "frecuencia": 1.56,
-      "impresiones": 18039
+      "impresiones": 18052
     },
     {
       "clinica": "Cuautla",
@@ -19140,10 +19140,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 23,
-      "gasto": 1139.87,
+      "gasto": 1139.96,
       "cpl": 49.56,
       "frecuencia": 1.76,
-      "impresiones": 33604
+      "impresiones": 33607
     },
     {
       "clinica": "Cuautla",
@@ -19155,10 +19155,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 20,
-      "gasto": 634.55,
+      "gasto": 634.58,
       "cpl": 31.73,
       "frecuencia": 1.4,
-      "impresiones": 25899
+      "impresiones": 25901
     },
     {
       "clinica": "Cuautla",
@@ -19170,10 +19170,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 20,
-      "gasto": 844.65,
-      "cpl": 42.23,
+      "gasto": 844.91,
+      "cpl": 42.25,
       "frecuencia": 1.63,
-      "impresiones": 25564
+      "impresiones": 25573
     },
     {
       "clinica": "Cuautla",
@@ -19185,10 +19185,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 801.29,
-      "cpl": 50.08,
+      "gasto": 802.38,
+      "cpl": 50.15,
       "frecuencia": 1.53,
-      "impresiones": 45067
+      "impresiones": 45130
     },
     {
       "clinica": "Cuautla",
@@ -19200,10 +19200,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-06",
       "es_nuevo": false,
       "leads": 14,
-      "gasto": 455.59,
-      "cpl": 32.54,
+      "gasto": 456.51,
+      "cpl": 32.61,
       "frecuencia": 1.45,
-      "impresiones": 19561
+      "impresiones": 19583
     },
     {
       "clinica": "Cuautla",
@@ -19230,10 +19230,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 275.91,
-      "cpl": 27.59,
+      "gasto": 276.17,
+      "cpl": 27.62,
       "frecuencia": 1.54,
-      "impresiones": 9153
+      "impresiones": 9155
     },
     {
       "clinica": "Cuautla",
@@ -19275,10 +19275,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 309.04,
-      "cpl": 44.15,
+      "gasto": 309.6,
+      "cpl": 44.23,
       "frecuencia": 1.49,
-      "impresiones": 14008
+      "impresiones": 14034
     },
     {
       "clinica": "Cuautla",
@@ -19290,10 +19290,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-16",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 404.17,
-      "cpl": 57.74,
+      "gasto": 404.3,
+      "cpl": 57.76,
       "frecuencia": 2.07,
-      "impresiones": 12539
+      "impresiones": 12543
     },
     {
       "clinica": "Cuautla",
@@ -19305,10 +19305,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-12",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 296.33,
-      "cpl": 49.39,
-      "frecuencia": 1.45,
-      "impresiones": 11403
+      "gasto": 298.0,
+      "cpl": 49.67,
+      "frecuencia": 1.46,
+      "impresiones": 11420
     },
     {
       "clinica": "Cuautla",
@@ -19380,10 +19380,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 155.14,
-      "cpl": 38.78,
+      "gasto": 155.38,
+      "cpl": 38.84,
       "frecuencia": 1.57,
-      "impresiones": 4769
+      "impresiones": 4775
     },
     {
       "clinica": "Cuautla",
@@ -19410,10 +19410,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 106.8,
-      "cpl": 35.6,
-      "frecuencia": 1.55,
-      "impresiones": 3299
+      "gasto": 107.55,
+      "cpl": 35.85,
+      "frecuencia": 1.56,
+      "impresiones": 3328
     },
     {
       "clinica": "Cuautla",
@@ -19503,7 +19503,7 @@ MESES_DATA["2026-12"] = {
       "gasto": 186.99,
       "cpl": 93.5,
       "frecuencia": 1.74,
-      "impresiones": 5830
+      "impresiones": 5831
     },
     {
       "clinica": "Cuautla",
@@ -19650,10 +19650,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-14",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 40.73,
-      "cpl": 40.73,
+      "gasto": 40.98,
+      "cpl": 40.98,
       "frecuencia": 1.48,
-      "impresiones": 1957
+      "impresiones": 1963
     },
     {
       "clinica": "Cuautla",
@@ -19710,10 +19710,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 72.22,
+      "gasto": 72.52,
       "cpl": 0,
       "frecuencia": 1.43,
-      "impresiones": 3224
+      "impresiones": 3233
     },
     {
       "clinica": "Cuautla",
@@ -19770,10 +19770,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-03",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 45.46,
+      "gasto": 45.49,
       "cpl": 0,
       "frecuencia": 1.62,
-      "impresiones": 1272
+      "impresiones": 1275
     },
     {
       "clinica": "Cuautla",
@@ -19845,10 +19845,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-06",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 40.41,
+      "gasto": 40.42,
       "cpl": 0,
-      "frecuencia": 1.46,
-      "impresiones": 1283
+      "frecuencia": 1.47,
+      "impresiones": 1284
     },
     {
       "clinica": "Cuautla",
@@ -19995,10 +19995,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 16.09,
+      "gasto": 16.1,
       "cpl": 0,
       "frecuencia": 1.29,
-      "impresiones": 444
+      "impresiones": 445
     },
     {
       "clinica": "Lindavista",
@@ -20010,10 +20010,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-18",
       "es_nuevo": false,
       "leads": 464,
-      "gasto": 24039.5,
-      "cpl": 51.81,
+      "gasto": 24050.29,
+      "cpl": 51.83,
       "frecuencia": 1.63,
-      "impresiones": 588526
+      "impresiones": 588886
     },
     {
       "clinica": "Lindavista",
@@ -20085,10 +20085,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 807.59,
-      "cpl": 50.47,
+      "gasto": 808.31,
+      "cpl": 50.52,
       "frecuencia": 1.62,
-      "impresiones": 8249
+      "impresiones": 8262
     },
     {
       "clinica": "Lindavista",
@@ -20130,10 +20130,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 8,
-      "gasto": 541.64,
-      "cpl": 67.7,
+      "gasto": 542.68,
+      "cpl": 67.83,
       "frecuencia": 1.33,
-      "impresiones": 5582
+      "impresiones": 5601
     },
     {
       "clinica": "Lindavista",
@@ -20145,10 +20145,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 703.23,
-      "cpl": 100.46,
+      "gasto": 703.41,
+      "cpl": 100.49,
       "frecuencia": 1.22,
-      "impresiones": 9057
+      "impresiones": 9062
     },
     {
       "clinica": "Lindavista",
@@ -20160,10 +20160,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 529.11,
-      "cpl": 88.19,
+      "gasto": 529.19,
+      "cpl": 88.2,
       "frecuencia": 1.52,
-      "impresiones": 7358
+      "impresiones": 7364
     },
     {
       "clinica": "Lindavista",
@@ -20190,10 +20190,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 395.98,
+      "gasto": 395.99,
       "cpl": 79.2,
       "frecuencia": 1.13,
-      "impresiones": 3291
+      "impresiones": 3292
     },
     {
       "clinica": "Lindavista",
@@ -20205,10 +20205,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 449.87,
-      "cpl": 89.97,
+      "gasto": 450.24,
+      "cpl": 90.05,
       "frecuencia": 1.43,
-      "impresiones": 5444
+      "impresiones": 5450
     },
     {
       "clinica": "Lindavista",
@@ -20220,10 +20220,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 269.82,
-      "cpl": 53.96,
+      "gasto": 269.84,
+      "cpl": 53.97,
       "frecuencia": 1.76,
-      "impresiones": 2402
+      "impresiones": 2404
     },
     {
       "clinica": "Lindavista",
@@ -20280,10 +20280,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 398.51,
-      "cpl": 132.84,
+      "gasto": 399.22,
+      "cpl": 133.07,
       "frecuencia": 1.09,
-      "impresiones": 4393
+      "impresiones": 4395
     },
     {
       "clinica": "Lindavista",
@@ -20340,10 +20340,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 1,
-      "gasto": 211.57,
-      "cpl": 211.57,
+      "gasto": 211.9,
+      "cpl": 211.9,
       "frecuencia": 1.12,
-      "impresiones": 1663
+      "impresiones": 1666
     },
     {
       "clinica": "Lindavista",
@@ -20550,10 +20550,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-15",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 93.26,
+      "gasto": 93.33,
       "cpl": 0,
-      "frecuencia": 1.17,
-      "impresiones": 853
+      "frecuencia": 1.18,
+      "impresiones": 855
     },
     {
       "clinica": "Lindavista",
@@ -20610,10 +20610,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 139.75,
+      "gasto": 140.4,
       "cpl": 0,
       "frecuencia": 1.25,
-      "impresiones": 1549
+      "impresiones": 1554
     },
     {
       "clinica": "Lindavista",
@@ -20655,10 +20655,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 218,
-      "gasto": 15481.33,
-      "cpl": 71.02,
-      "frecuencia": 2.98,
-      "impresiones": 415473
+      "gasto": 15487.08,
+      "cpl": 71.04,
+      "frecuencia": 2.97,
+      "impresiones": 415615
     },
     {
       "clinica": "Ajusco",
@@ -20670,10 +20670,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 172,
-      "gasto": 7800.51,
-      "cpl": 45.35,
+      "gasto": 7810.63,
+      "cpl": 45.41,
       "frecuencia": 1.93,
-      "impresiones": 205626
+      "impresiones": 205831
     },
     {
       "clinica": "Ajusco",
@@ -21090,10 +21090,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 182,
-      "gasto": 9136.48,
-      "cpl": 50.2,
-      "frecuencia": 2.05,
-      "impresiones": 384663
+      "gasto": 9142.0,
+      "cpl": 50.23,
+      "frecuencia": 2.06,
+      "impresiones": 385000
     },
     {
       "clinica": "Mixquiahuala",
@@ -21105,10 +21105,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-02",
       "es_nuevo": false,
       "leads": 155,
-      "gasto": 8660.28,
-      "cpl": 55.87,
+      "gasto": 8662.0,
+      "cpl": 55.88,
       "frecuencia": 2.38,
-      "impresiones": 368016
+      "impresiones": 368152
     },
     {
       "clinica": "Mixquiahuala",
@@ -21120,10 +21120,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-02",
       "es_nuevo": false,
       "leads": 136,
-      "gasto": 7059.08,
+      "gasto": 7059.09,
       "cpl": 51.91,
       "frecuencia": 2.25,
-      "impresiones": 340364
+      "impresiones": 340365
     },
     {
       "clinica": "Ajusco",
@@ -21149,11 +21149,11 @@ MESES_DATA["2026-12"] = {
       "status": "ACTIVE",
       "created": "2026-10-02",
       "es_nuevo": false,
-      "leads": 56,
-      "gasto": 3097.42,
-      "cpl": 55.31,
-      "frecuencia": 2.32,
-      "impresiones": 113715
+      "leads": 57,
+      "gasto": 3098.57,
+      "cpl": 54.36,
+      "frecuencia": 2.33,
+      "impresiones": 113779
     },
     {
       "clinica": "Mixquiahuala",
@@ -21165,10 +21165,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 40,
-      "gasto": 3088.62,
-      "cpl": 77.22,
+      "gasto": 3090.01,
+      "cpl": 77.25,
       "frecuencia": 1.69,
-      "impresiones": 82990
+      "impresiones": 83039
     },
     {
       "clinica": "Pachuca",
@@ -21180,10 +21180,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 29,
-      "gasto": 1220.19,
-      "cpl": 42.08,
+      "gasto": 1225.44,
+      "cpl": 42.26,
       "frecuencia": 1.54,
-      "impresiones": 23156
+      "impresiones": 23227
     },
     {
       "clinica": "Mixquiahuala",
@@ -21195,10 +21195,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-17",
       "es_nuevo": false,
       "leads": 28,
-      "gasto": 1139.65,
-      "cpl": 40.7,
+      "gasto": 1141.43,
+      "cpl": 40.77,
       "frecuencia": 1.75,
-      "impresiones": 49757
+      "impresiones": 49862
     },
     {
       "clinica": "Mixquiahuala",
@@ -21210,10 +21210,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-06-20",
       "es_nuevo": false,
       "leads": 26,
-      "gasto": 1992.59,
-      "cpl": 76.64,
+      "gasto": 1994.64,
+      "cpl": 76.72,
       "frecuencia": 2.0,
-      "impresiones": 64743
+      "impresiones": 64767
     },
     {
       "clinica": "Mixquiahuala",
@@ -21225,10 +21225,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-02",
       "es_nuevo": false,
       "leads": 25,
-      "gasto": 1108.21,
-      "cpl": 44.33,
+      "gasto": 1109.14,
+      "cpl": 44.37,
       "frecuencia": 1.91,
-      "impresiones": 25681
+      "impresiones": 25718
     },
     {
       "clinica": "Mixquiahuala",
@@ -21285,10 +21285,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 15,
-      "gasto": 605.92,
-      "cpl": 40.39,
+      "gasto": 607.79,
+      "cpl": 40.52,
       "frecuencia": 1.55,
-      "impresiones": 13726
+      "impresiones": 13748
     },
     {
       "clinica": "Mixquiahuala",
@@ -21300,10 +21300,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-10-03",
       "es_nuevo": false,
       "leads": 14,
-      "gasto": 946.03,
-      "cpl": 67.57,
+      "gasto": 946.76,
+      "cpl": 67.63,
       "frecuencia": 2.03,
-      "impresiones": 29145
+      "impresiones": 29172
     },
     {
       "clinica": "Mixquiahuala",
@@ -21315,10 +21315,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 12,
-      "gasto": 1040.34,
-      "cpl": 86.69,
+      "gasto": 1041.11,
+      "cpl": 86.76,
       "frecuencia": 1.54,
-      "impresiones": 37057
+      "impresiones": 37078
     },
     {
       "clinica": "Pachuca",
@@ -21330,10 +21330,25 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 12,
-      "gasto": 1055.22,
-      "cpl": 87.94,
+      "gasto": 1056.18,
+      "cpl": 88.02,
       "frecuencia": 1.28,
-      "impresiones": 31581
+      "impresiones": 31636
+    },
+    {
+      "clinica": "Pachuca",
+      "campana": "🔵 PACHUCA - PADECIMIENTOS",
+      "adset": "ESPALDA",
+      "anuncio": "EST _ HERNIA V2 _ 14 MAY",
+      "tipo": "OTRO",
+      "status": "ACTIVE",
+      "created": "2026-12-21",
+      "es_nuevo": true,
+      "leads": 12,
+      "gasto": 573.2,
+      "cpl": 47.77,
+      "frecuencia": 1.32,
+      "impresiones": 20771
     },
     {
       "clinica": "Mixquiahuala",
@@ -21349,21 +21364,6 @@ MESES_DATA["2026-12"] = {
       "cpl": 115.79,
       "frecuencia": 1.46,
       "impresiones": 29394
-    },
-    {
-      "clinica": "Pachuca",
-      "campana": "🔵 PACHUCA - PADECIMIENTOS",
-      "adset": "ESPALDA",
-      "anuncio": "EST _ HERNIA V2 _ 14 MAY",
-      "tipo": "OTRO",
-      "status": "ACTIVE",
-      "created": "2026-12-21",
-      "es_nuevo": true,
-      "leads": 11,
-      "gasto": 571.82,
-      "cpl": 51.98,
-      "frecuencia": 1.31,
-      "impresiones": 20737
     },
     {
       "clinica": "Mixquiahuala",
@@ -21390,10 +21390,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 8,
-      "gasto": 399.88,
-      "cpl": 49.98,
+      "gasto": 400.59,
+      "cpl": 50.07,
       "frecuencia": 1.21,
-      "impresiones": 12850
+      "impresiones": 12883
     },
     {
       "clinica": "Pachuca",
@@ -21405,10 +21405,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 8,
-      "gasto": 434.93,
-      "cpl": 54.37,
-      "frecuencia": 1.42,
-      "impresiones": 10034
+      "gasto": 437.63,
+      "cpl": 54.7,
+      "frecuencia": 1.43,
+      "impresiones": 10118
     },
     {
       "clinica": "Mixquiahuala",
@@ -21435,10 +21435,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 284.91,
+      "gasto": 284.93,
       "cpl": 40.7,
       "frecuencia": 2.11,
-      "impresiones": 8177
+      "impresiones": 8178
     },
     {
       "clinica": "Mixquiahuala",
@@ -21465,10 +21465,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 617.95,
-      "cpl": 123.59,
+      "gasto": 618.61,
+      "cpl": 123.72,
       "frecuencia": 1.3,
-      "impresiones": 17428
+      "impresiones": 17445
     },
     {
       "clinica": "Mixquiahuala",
@@ -21525,10 +21525,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 3,
-      "gasto": 127.66,
-      "cpl": 42.55,
+      "gasto": 128.04,
+      "cpl": 42.68,
       "frecuencia": 1.21,
-      "impresiones": 3860
+      "impresiones": 3876
     },
     {
       "clinica": "Pachuca",
@@ -21540,10 +21540,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 3,
-      "gasto": 225.47,
-      "cpl": 75.16,
+      "gasto": 225.57,
+      "cpl": 75.19,
       "frecuencia": 1.25,
-      "impresiones": 5142
+      "impresiones": 5146
     },
     {
       "clinica": "Mixquiahuala",
@@ -21555,10 +21555,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 3,
-      "gasto": 78.14,
+      "gasto": 78.16,
       "cpl": 26.05,
       "frecuencia": 1.21,
-      "impresiones": 2390
+      "impresiones": 2393
     },
     {
       "clinica": "Mixquiahuala",
@@ -21600,10 +21600,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 2,
-      "gasto": 176.86,
-      "cpl": 88.43,
+      "gasto": 177.64,
+      "cpl": 88.82,
       "frecuencia": 1.5,
-      "impresiones": 4770
+      "impresiones": 4787
     },
     {
       "clinica": "Pachuca",
@@ -21615,10 +21615,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 2,
-      "gasto": 124.21,
-      "cpl": 62.1,
+      "gasto": 124.99,
+      "cpl": 62.49,
       "frecuencia": 1.13,
-      "impresiones": 3336
+      "impresiones": 3337
     },
     {
       "clinica": "Pachuca",
@@ -21630,10 +21630,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 2,
-      "gasto": 264.69,
-      "cpl": 132.34,
+      "gasto": 264.91,
+      "cpl": 132.46,
       "frecuencia": 1.3,
-      "impresiones": 9027
+      "impresiones": 9038
     },
     {
       "clinica": "Mixquiahuala",
@@ -21765,10 +21765,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 153.41,
-      "cpl": 153.41,
+      "gasto": 154.56,
+      "cpl": 154.56,
       "frecuencia": 1.29,
-      "impresiones": 2529
+      "impresiones": 2554
     },
     {
       "clinica": "Pachuca",
@@ -21780,10 +21780,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 214.98,
-      "cpl": 214.98,
+      "gasto": 215.4,
+      "cpl": 215.4,
       "frecuencia": 1.41,
-      "impresiones": 4874
+      "impresiones": 4882
     },
     {
       "clinica": "Mixquiahuala",
@@ -21795,10 +21795,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 29.2,
+      "gasto": 29.23,
       "cpl": 0,
       "frecuencia": 1.32,
-      "impresiones": 1072
+      "impresiones": 1074
     },
     {
       "clinica": "Mixquiahuala",
@@ -21810,10 +21810,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 52.96,
+      "gasto": 53.07,
       "cpl": 0,
       "frecuencia": 1.32,
-      "impresiones": 1469
+      "impresiones": 1472
     },
     {
       "clinica": "Mixquiahuala",
@@ -21825,10 +21825,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-14",
       "es_nuevo": false,
       "leads": 0,
-      "gasto": 79.88,
+      "gasto": 79.9,
       "cpl": 0,
       "frecuencia": 1.34,
-      "impresiones": 2717
+      "impresiones": 2718
     },
     {
       "clinica": "Mixquiahuala",
@@ -21930,10 +21930,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-21",
       "es_nuevo": true,
       "leads": 0,
-      "gasto": 12.01,
+      "gasto": 12.2,
       "cpl": 0,
-      "frecuencia": 1.16,
-      "impresiones": 238
+      "frecuencia": 1.15,
+      "impresiones": 239
     },
     {
       "clinica": "Pachuca",
@@ -22137,31 +22137,31 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ VIDEO AJUSCO / BALBUENA",
       "adset": "VIDEO BALBUENA",
       "leads": 777,
-      "gasto": 50185.83,
-      "cpl": 64.59
+      "gasto": 50211.96,
+      "cpl": 64.62
     },
     {
       "clinica": "Chalco",
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "ESPALDA",
       "leads": 715,
-      "gasto": 48261.18,
-      "cpl": 67.5
+      "gasto": 48292.58,
+      "cpl": 67.54
     },
     {
       "clinica": "Coacalco",
       "campana": "🔵 COACALCO - PADECIMIENTOS",
       "adset": "ESPALDA",
-      "leads": 650,
-      "gasto": 44204.51,
-      "cpl": 68.01
+      "leads": 651,
+      "gasto": 44231.57,
+      "cpl": 67.94
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "HOMBRO",
       "leads": 598,
-      "gasto": 35814.02,
+      "gasto": 35816.01,
       "cpl": 59.89
     },
     {
@@ -22169,15 +22169,15 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 COACALCO - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 502,
-      "gasto": 26727.85,
-      "cpl": 53.24
+      "gasto": 26742.66,
+      "cpl": 53.27
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "HOMBRO CHECK",
       "leads": 461,
-      "gasto": 24477.95,
+      "gasto": 24480.03,
       "cpl": 53.1
     },
     {
@@ -22185,23 +22185,23 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "NEUROPATIA",
       "leads": 414,
-      "gasto": 26735.68,
-      "cpl": 64.58
+      "gasto": 26750.11,
+      "cpl": 64.61
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "NEUROPATIA CHECK",
       "leads": 312,
-      "gasto": 15235.14,
-      "cpl": 48.83
+      "gasto": 15243.73,
+      "cpl": 48.86
     },
     {
       "clinica": "Plaza Neza",
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "HOMBRO",
       "leads": 287,
-      "gasto": 15253.16,
+      "gasto": 15253.17,
       "cpl": 53.15
     },
     {
@@ -22209,95 +22209,95 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 ECATEPEC - PADECIMIENTOS",
       "adset": "Espalda",
       "leads": 247,
-      "gasto": 13243.33,
-      "cpl": 53.62
+      "gasto": 13261.27,
+      "cpl": 53.69
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "RODILLA CHECK",
-      "leads": 232,
-      "gasto": 11372.71,
-      "cpl": 49.02
+      "leads": 233,
+      "gasto": 11391.29,
+      "cpl": 48.89
     },
     {
       "clinica": "Plaza Neza",
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "ESPALDA",
       "leads": 222,
-      "gasto": 14094.63,
-      "cpl": 63.49
+      "gasto": 14114.33,
+      "cpl": 63.58
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "ESPALDA - CHECK",
       "leads": 209,
-      "gasto": 9133.1,
-      "cpl": 43.7
+      "gasto": 9140.55,
+      "cpl": 43.73
     },
     {
       "clinica": "Plaza Neza",
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 197,
-      "gasto": 17800.9,
-      "cpl": 90.36
+      "gasto": 17810.54,
+      "cpl": 90.41
     },
     {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Neuropatia",
       "leads": 182,
-      "gasto": 4278.29,
-      "cpl": 23.51
+      "gasto": 4284.14,
+      "cpl": 23.54
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "NEUROPATIA",
       "leads": 160,
-      "gasto": 8928.2,
-      "cpl": 55.8
+      "gasto": 8928.84,
+      "cpl": 55.81
     },
     {
       "clinica": "Chalco",
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 151,
-      "gasto": 10080.01,
-      "cpl": 66.76
+      "gasto": 10087.42,
+      "cpl": 66.8
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 148,
-      "gasto": 8985.4,
-      "cpl": 60.71
+      "gasto": 8986.02,
+      "cpl": 60.72
     },
     {
       "clinica": "Tlahuac",
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "Hombro",
       "leads": 130,
-      "gasto": 8175.89,
-      "cpl": 62.89
+      "gasto": 8179.94,
+      "cpl": 62.92
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "V1 ORIGINAL Y V3 CORTA",
       "leads": 128,
-      "gasto": 7664.04,
-      "cpl": 59.88
+      "gasto": 7673.6,
+      "cpl": 59.95
     },
     {
       "clinica": "Milpa Alta",
       "campana": "🔵 MILPA ALTA - PADECIMIENTOS",
       "adset": "NEUROPATIA",
       "leads": 125,
-      "gasto": 9729.72,
+      "gasto": 9729.75,
       "cpl": 77.84
     },
     {
@@ -22305,39 +22305,39 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 COACALCO - PADECIMIENTOS",
       "adset": "Tropicalizados",
       "leads": 124,
-      "gasto": 7806.87,
-      "cpl": 62.96
+      "gasto": 7808.82,
+      "cpl": 62.97
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "ESPALDA",
       "leads": 118,
-      "gasto": 5410.77,
-      "cpl": 45.85
+      "gasto": 5414.66,
+      "cpl": 45.89
     },
     {
       "clinica": "Ecatepec",
       "campana": "🔵 ECATEPEC - PADECIMIENTOS",
       "adset": "Neuropatia",
       "leads": 110,
-      "gasto": 5522.81,
-      "cpl": 50.21
+      "gasto": 5528.99,
+      "cpl": 50.26
     },
     {
       "clinica": "Plaza Neza",
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "MIX",
       "leads": 99,
-      "gasto": 5746.55,
-      "cpl": 58.05
+      "gasto": 5749.3,
+      "cpl": 58.07
     },
     {
       "clinica": "Chalco",
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "NEUROPATIA",
       "leads": 88,
-      "gasto": 5027.39,
+      "gasto": 5027.41,
       "cpl": 57.13
     },
     {
@@ -22345,7 +22345,7 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "Neuropatia",
       "leads": 84,
-      "gasto": 7804.91,
+      "gasto": 7805.34,
       "cpl": 92.92
     },
     {
@@ -22353,16 +22353,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Hombro",
       "leads": 81,
-      "gasto": 3832.84,
-      "cpl": 47.32
+      "gasto": 3835.33,
+      "cpl": 47.35
     },
     {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Espalda",
       "leads": 75,
-      "gasto": 2369.15,
-      "cpl": 31.59
+      "gasto": 2373.48,
+      "cpl": 31.65
     },
     {
       "clinica": "Coacalco",
@@ -22385,23 +22385,23 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 MILPA ALTA - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 67,
-      "gasto": 6271.48,
-      "cpl": 93.6
+      "gasto": 6276.77,
+      "cpl": 93.68
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "CERVICALGIA OCT",
       "leads": 67,
-      "gasto": 3551.05,
-      "cpl": 53.0
+      "gasto": 3552.9,
+      "cpl": 53.03
     },
     {
       "clinica": "Milpa Alta",
       "campana": "🔵 MILPA ALTA - PADECIMIENTOS",
       "adset": "HOMBRO",
       "leads": 57,
-      "gasto": 6439.88,
+      "gasto": 6439.91,
       "cpl": 112.98
     },
     {
@@ -22409,40 +22409,40 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 ECATEPEC - PADECIMIENTOS",
       "adset": "Rodilla",
       "leads": 53,
-      "gasto": 2883.88,
-      "cpl": 54.41
+      "gasto": 2884.01,
+      "cpl": 54.42
     },
     {
       "clinica": "Chalco",
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "ESTRÉS Y ANSIEDAD",
       "leads": 48,
-      "gasto": 1517.38,
-      "cpl": 31.61
+      "gasto": 1519.43,
+      "cpl": 31.65
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "NEUROPATÍA · BN3 DIABÉTICA",
       "leads": 37,
-      "gasto": 1922.29,
-      "cpl": 51.95
+      "gasto": 1922.55,
+      "cpl": 51.96
     },
     {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Rodilla",
       "leads": 35,
-      "gasto": 800.36,
-      "cpl": 22.87
+      "gasto": 801.61,
+      "cpl": 22.9
     },
     {
       "clinica": "Milpa Alta",
       "campana": "🔵 MILPA ALTA - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 34,
-      "gasto": 3178.68,
-      "cpl": 93.49
+      "gasto": 3180.03,
+      "cpl": 93.53
     },
     {
       "clinica": "Tlahuac",
@@ -22457,16 +22457,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "MIX",
       "leads": 28,
-      "gasto": 1867.3,
-      "cpl": 66.69
+      "gasto": 1867.94,
+      "cpl": 66.71
     },
     {
       "clinica": "Milpa Alta",
       "campana": "🔵 MILPA ALTA - PADECIMIENTOS",
       "adset": "ESPALDA",
       "leads": 27,
-      "gasto": 2092.51,
-      "cpl": 77.5
+      "gasto": 2092.72,
+      "cpl": 77.51
     },
     {
       "clinica": "Plaza Neza",
@@ -22497,8 +22497,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "Rodilla",
       "leads": 19,
-      "gasto": 2273.48,
-      "cpl": 119.66
+      "gasto": 2274.8,
+      "cpl": 119.73
     },
     {
       "clinica": "Plaza Neza",
@@ -22513,24 +22513,24 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 16,
-      "gasto": 891.44,
-      "cpl": 55.72
+      "gasto": 891.78,
+      "cpl": 55.74
     },
     {
       "clinica": "Tlahuac",
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "Espalda",
       "leads": 15,
-      "gasto": 1932.88,
-      "cpl": 128.86
+      "gasto": 1933.11,
+      "cpl": 128.87
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "CUELLO · BV2 POR QUÉ DUELE",
       "leads": 15,
-      "gasto": 784.43,
-      "cpl": 52.3
+      "gasto": 784.66,
+      "cpl": 52.31
     },
     {
       "clinica": "Ecatepec",
@@ -22545,8 +22545,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 ECATEPEC - PADECIMIENTOS",
       "adset": "V3 TESTIMONIO Y ET6 CÓMO LLEGAR",
       "leads": 14,
-      "gasto": 993.72,
-      "cpl": 70.98
+      "gasto": 994.6,
+      "cpl": 71.04
     },
     {
       "clinica": "Balbuena",
@@ -22561,16 +22561,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "Estrés y ansiedad",
       "leads": 11,
-      "gasto": 636.94,
-      "cpl": 57.9
+      "gasto": 637.13,
+      "cpl": 57.92
     },
     {
       "clinica": "Neza",
       "campana": "🔵 NEZA - PADECIMIENTOS",
       "adset": "CUELLO · NV1 SÍNTOMAS",
       "leads": 10,
-      "gasto": 838.1,
-      "cpl": 83.81
+      "gasto": 839.29,
+      "cpl": 83.93
     },
     {
       "clinica": "Tlahuac",
@@ -22585,8 +22585,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 COACALCO - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 9,
-      "gasto": 1621.12,
-      "cpl": 180.12
+      "gasto": 1621.19,
+      "cpl": 180.13
     },
     {
       "clinica": "Coacalco",
@@ -22609,16 +22609,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 7,
-      "gasto": 837.12,
-      "cpl": 119.59
+      "gasto": 837.83,
+      "cpl": 119.69
     },
     {
       "clinica": "Balbuena",
       "campana": "🔵 BALBUENA - PADECIMIENTOS",
       "adset": "CUELLO · BV1 SÍNTOMAS",
       "leads": 7,
-      "gasto": 846.83,
-      "cpl": 120.98
+      "gasto": 847.78,
+      "cpl": 121.11
     },
     {
       "clinica": "Tlahuac",
@@ -22641,15 +22641,15 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 PLAZA NEZA - PADECIMIENTOS",
       "adset": "ESPOLON",
       "leads": 5,
-      "gasto": 360.92,
-      "cpl": 72.18
+      "gasto": 360.93,
+      "cpl": 72.19
     },
     {
       "clinica": "Chalco",
       "campana": "🔵 CHALCO - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 5,
-      "gasto": 589.04,
+      "gasto": 589.05,
       "cpl": 117.81
     },
     {
@@ -22665,8 +22665,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 TLAHUAC - PADECIMIENTOS",
       "adset": "CÓMO LLEGAR",
       "leads": 4,
-      "gasto": 544.26,
-      "cpl": 136.06
+      "gasto": 544.29,
+      "cpl": 136.07
     },
     {
       "clinica": "Neza",
@@ -22945,24 +22945,24 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 COACALCO ATEMPORAL",
       "adset": "PADECIMIENTOS + RECORRIDOS · 10 KM 25-65+",
       "leads": 428,
-      "gasto": 19200.79,
-      "cpl": 44.86
+      "gasto": 19213.25,
+      "cpl": 44.89
     },
     {
       "clinica": "Coacalco",
       "campana": "🟣 COACALCO ATEMPORAL",
       "adset": "COACALCO · NAVIDAD (hasta 31-dic)",
       "leads": 35,
-      "gasto": 2115.31,
-      "cpl": 60.44
+      "gasto": 2116.65,
+      "cpl": 60.48
     },
     {
       "clinica": "Coacalco",
       "campana": "🟣 COACALCO ATEMPORAL",
       "adset": "COACALCO · 2027 (25-dic al 15-ene)",
       "leads": 6,
-      "gasto": 628.46,
-      "cpl": 104.74
+      "gasto": 629.8,
+      "cpl": 104.97
     },
     {
       "clinica": "Coacalco",
@@ -22977,8 +22977,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 COACALCO ATEMPORAL",
       "adset": "COACALCO · DÍAS LIBRES (17-dic al 6-ene)",
       "leads": 3,
-      "gasto": 292.32,
-      "cpl": 97.44
+      "gasto": 294.07,
+      "cpl": 98.02
     },
     {
       "clinica": "La Moderna",
@@ -23019,55 +23019,55 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 CLAVERÍA ATEMPORAL",
       "adset": "NUEVOS 26 NOV · 7 KM 25-65+",
       "leads": 319,
-      "gasto": 15815.51,
-      "cpl": 49.58
+      "gasto": 15820.61,
+      "cpl": 49.59
     },
     {
       "clinica": "Claveria",
       "campana": "⚪ NOVI CLAVERIA",
       "adset": "ESPALDA - CHECK",
       "leads": 267,
-      "gasto": 13203.99,
-      "cpl": 49.45
+      "gasto": 13207.43,
+      "cpl": 49.47
     },
     {
       "clinica": "Claveria",
       "campana": "⚪ NOVI CLAVERIA",
       "adset": "RODILLA - CHECK",
       "leads": 166,
-      "gasto": 6757.52,
-      "cpl": 40.71
+      "gasto": 6759.3,
+      "cpl": 40.72
     },
     {
       "clinica": "Claveria",
       "campana": "🟢 CLAVERÍA FEED 2",
       "adset": "CLAVERÍA FEED SEPTIEMBRE",
       "leads": 120,
-      "gasto": 4637.96,
-      "cpl": 38.65
+      "gasto": 4638.92,
+      "cpl": 38.66
     },
     {
       "clinica": "Claveria",
       "campana": "🟢 CLAVERÍA FEED",
       "adset": "CLAVERÍA FEED DICIEMBRE",
       "leads": 100,
-      "gasto": 7397.71,
-      "cpl": 73.98
+      "gasto": 7402.26,
+      "cpl": 74.02
     },
     {
       "clinica": "Claveria",
       "campana": "⚪ NOVI CLAVERIA",
       "adset": "NEUROPATIA - CHECK",
       "leads": 93,
-      "gasto": 3207.1,
-      "cpl": 34.48
+      "gasto": 3207.79,
+      "cpl": 34.49
     },
     {
       "clinica": "Claveria",
       "campana": "⚪ NOVI CLAVERIA",
       "adset": "HOMBRO - CHECK",
       "leads": 77,
-      "gasto": 2836.63,
+      "gasto": 2836.67,
       "cpl": 36.84
     },
     {
@@ -23075,7 +23075,7 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 CLAVERÍA ATEMPORAL",
       "adset": "CLAVERÍA · NAVIDAD (hasta 31-dic)",
       "leads": 33,
-      "gasto": 1709.98,
+      "gasto": 1710.01,
       "cpl": 51.82
     },
     {
@@ -23098,73 +23098,73 @@ MESES_DATA["2026-12"] = {
       "clinica": "Valle Dorado",
       "campana": "🟢 VALLE DORADO FEED",
       "adset": "VALLE DORADO FEED AGOSTO",
-      "leads": 306,
-      "gasto": 15056.24,
-      "cpl": 49.2
+      "leads": 307,
+      "gasto": 15059.87,
+      "cpl": 49.05
     },
     {
       "clinica": "Valle Dorado",
       "campana": "⚪ Valle Dorado  NEW",
       "adset": "ESPALDA",
       "leads": 156,
-      "gasto": 7412.31,
-      "cpl": 47.51
+      "gasto": 7415.24,
+      "cpl": 47.53
     },
     {
       "clinica": "Valle Dorado",
       "campana": "⚪ Valle Dorado  NEW",
       "adset": "HOMBRO",
       "leads": 154,
-      "gasto": 9080.49,
-      "cpl": 58.96
+      "gasto": 9082.05,
+      "cpl": 58.97
     },
     {
       "clinica": "Valle Dorado",
       "campana": "⚪ Valle Dorado  NEW",
       "adset": "RODILLA",
       "leads": 66,
-      "gasto": 4800.65,
-      "cpl": 72.74
+      "gasto": 4802.04,
+      "cpl": 72.76
     },
     {
       "clinica": "Valle Dorado",
       "campana": "🟢 VALLE DORADO FEED 2",
       "adset": "VALLE DORADO FEED DICIEMBRE",
       "leads": 59,
-      "gasto": 5759.42,
-      "cpl": 97.62
+      "gasto": 5763.48,
+      "cpl": 97.69
     },
     {
       "clinica": "Valle Dorado",
       "campana": "🟣 VALLE DORADO ATEMPORAL",
       "adset": "VALLE DORADO ZONA 25-65+",
       "leads": 43,
-      "gasto": 2966.43,
-      "cpl": 68.99
+      "gasto": 2967.85,
+      "cpl": 69.02
     },
     {
       "clinica": "Valle Dorado",
       "campana": "⚪ Valle Dorado  NEW",
       "adset": "ESPOLON",
       "leads": 22,
-      "gasto": 842.41,
-      "cpl": 38.29
+      "gasto": 842.84,
+      "cpl": 38.31
     },
     {
       "clinica": "Valle Dorado",
       "campana": "🟣 VALLE DORADO ATEMPORAL",
       "adset": "VALLE DORADO · NAVIDAD (hasta 31-dic)",
       "leads": 6,
-      "gasto": 371.82,
-      "cpl": 61.97
+      "gasto": 372.14,
+      "cpl": 62.02
     },
     {
       "clinica": "Valle Dorado",
       "campana": "🟣 VALLE DORADO ATEMPORAL",
       "adset": "VALLE DORADO · 2027 (25-dic al 15-ene)",
       "leads": 1,
-      "gasto": 17.35,
-      "cpl": 17.35
+      "gasto": 17.48,
+      "cpl": 17.48
     },
     {
       "clinica": "Valle Dorado",
@@ -23195,7 +23195,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "NEUROPATÍA",
       "leads": 182,
-      "gasto": 7512.9,
+      "gasto": 7513.32,
       "cpl": 41.28
     },
     {
@@ -23203,15 +23203,15 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "HOMBRO",
       "leads": 142,
-      "gasto": 5931.75,
-      "cpl": 41.77
+      "gasto": 5933.47,
+      "cpl": 41.79
     },
     {
       "clinica": "Pachuca",
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "ESPALDA",
       "leads": 106,
-      "gasto": 4992.89,
+      "gasto": 4992.95,
       "cpl": 47.1
     },
     {
@@ -23219,7 +23219,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "RODILLA",
       "leads": 62,
-      "gasto": 2324.42,
+      "gasto": 2324.45,
       "cpl": 37.49
     },
     {
@@ -23227,7 +23227,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "ESPOLÓN",
       "leads": 38,
-      "gasto": 1817.48,
+      "gasto": 1817.56,
       "cpl": 47.83
     },
     {
@@ -23235,7 +23235,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ PACHUCA RECUPERADA V2",
       "adset": "PARALISIS",
       "leads": 26,
-      "gasto": 1851.49,
+      "gasto": 1851.53,
       "cpl": 71.21
     },
     {
@@ -23315,7 +23315,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ SATELITE NEW",
       "adset": "HOMBRO - CHECK",
       "leads": 299,
-      "gasto": 14679.62,
+      "gasto": 14682.18,
       "cpl": 49.1
     },
     {
@@ -23323,48 +23323,48 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ SATELITE NEW",
       "adset": "NEUROPATIA",
       "leads": 257,
-      "gasto": 10668.16,
-      "cpl": 41.51
+      "gasto": 10674.49,
+      "cpl": 41.53
     },
     {
       "clinica": "Satelite",
       "campana": "⚪ SATELITE NEW",
       "adset": "RODILLA - CHECK",
       "leads": 125,
-      "gasto": 7050.58,
-      "cpl": 56.4
+      "gasto": 7052.05,
+      "cpl": 56.42
     },
     {
       "clinica": "Satelite",
       "campana": "⚪ SATELITE NEW",
       "adset": "ESPALDA - CHECK",
       "leads": 106,
-      "gasto": 5617.41,
-      "cpl": 52.99
+      "gasto": 5619.09,
+      "cpl": 53.01
     },
     {
       "clinica": "Satelite",
       "campana": "⚪ SATELITE NEW",
       "adset": "TESTIMONIO",
       "leads": 88,
-      "gasto": 4318.39,
-      "cpl": 49.07
+      "gasto": 4322.21,
+      "cpl": 49.12
     },
     {
       "clinica": "Satelite",
       "campana": "⚪ VIDEO SATELITE",
       "adset": "Publicación: \"¿Vives en Ciudad Satélite, cerca del Parque...\"",
       "leads": 70,
-      "gasto": 3870.86,
-      "cpl": 55.3
+      "gasto": 3872.3,
+      "cpl": 55.32
     },
     {
       "clinica": "Satelite",
       "campana": "🟢 SATÉLITE FEED 2",
       "adset": "FEED FIN DE SEMANA 5-6 DIC · SATELITE",
       "leads": 58,
-      "gasto": 3492.38,
-      "cpl": 60.21
+      "gasto": 3493.02,
+      "cpl": 60.22
     },
     {
       "clinica": "Satelite",
@@ -23379,8 +23379,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 SATÉLITE ATEMPORAL",
       "adset": "SATÉLITE · NAVIDAD (hasta 31-dic)",
       "leads": 10,
-      "gasto": 1156.62,
-      "cpl": 115.66
+      "gasto": 1157.55,
+      "cpl": 115.75
     },
     {
       "clinica": "Satelite",
@@ -23427,7 +23427,7 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 SATÉLITE ATEMPORAL",
       "adset": "SATÉLITE · 2027 (25-dic al 15-ene)",
       "leads": 0,
-      "gasto": 41.25,
+      "gasto": 41.72,
       "cpl": 0
     },
     {
@@ -23435,48 +23435,48 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ VIDEO SAN JUAN DEL RIO OCT",
       "adset": "Publicación: \"📍 ¿Vives en San Juan del Río y te duele la...\"",
       "leads": 163,
-      "gasto": 13072.35,
-      "cpl": 80.2
+      "gasto": 13082.31,
+      "cpl": 80.26
     },
     {
       "clinica": "San Juan del Rio",
       "campana": "⚪ SJR - CHECK",
       "adset": "Neuropatia - Check",
       "leads": 147,
-      "gasto": 8791.83,
-      "cpl": 59.81
+      "gasto": 8799.33,
+      "cpl": 59.86
     },
     {
       "clinica": "San Juan del Rio",
       "campana": "⚪ SJR - CHECK",
       "adset": "Hombro - Check",
       "leads": 83,
-      "gasto": 5436.81,
-      "cpl": 65.5
+      "gasto": 5442.48,
+      "cpl": 65.57
     },
     {
       "clinica": "San Juan del Rio",
       "campana": "⚪ SJR - CHECK",
       "adset": "Espalda - Check",
       "leads": 69,
-      "gasto": 3863.86,
-      "cpl": 56.0
+      "gasto": 3870.9,
+      "cpl": 56.1
     },
     {
       "clinica": "San Juan del Rio",
       "campana": "⚪ SJR - CHECK",
       "adset": "Rodilla -  Check",
       "leads": 64,
-      "gasto": 4425.72,
-      "cpl": 69.15
+      "gasto": 4429.8,
+      "cpl": 69.22
     },
     {
       "clinica": "San Juan del Rio",
       "campana": "⚪ SJR - CHECK",
       "adset": "Servicios - Check",
       "leads": 43,
-      "gasto": 3400.67,
-      "cpl": 79.09
+      "gasto": 3401.2,
+      "cpl": 79.1
     },
     {
       "clinica": "San Juan del Rio",
@@ -23499,39 +23499,39 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ QUÉRETARO 2.0 SEP",
       "adset": "HOMBRO",
       "leads": 466,
-      "gasto": 10650.66,
-      "cpl": 22.86
+      "gasto": 10663.36,
+      "cpl": 22.88
     },
     {
       "clinica": "Queretaro",
       "campana": "⚪ QUÉRETARO 2.0 SEP",
       "adset": "NEUROPATIA",
       "leads": 176,
-      "gasto": 3638.41,
-      "cpl": 20.67
+      "gasto": 3640.67,
+      "cpl": 20.69
     },
     {
       "clinica": "Queretaro",
       "campana": "🟢 QUERÉTARO FEED",
       "adset": "QUERÉTARO FEED AGOSTO",
-      "leads": 157,
-      "gasto": 4188.63,
-      "cpl": 26.68
+      "leads": 158,
+      "gasto": 4192.7,
+      "cpl": 26.54
     },
     {
       "clinica": "Queretaro",
       "campana": "⚪ QUERÉTARO NOVIEMBRE",
       "adset": "QUERÉTARO 8 KM 25-65+",
       "leads": 131,
-      "gasto": 9839.38,
-      "cpl": 75.11
+      "gasto": 9844.44,
+      "cpl": 75.15
     },
     {
       "clinica": "Queretaro",
       "campana": "⚪ QUÉRETARO 2.0 SEP",
       "adset": "RODILLA",
       "leads": 76,
-      "gasto": 1920.48,
+      "gasto": 1920.84,
       "cpl": 25.27
     },
     {
@@ -23546,57 +23546,57 @@ MESES_DATA["2026-12"] = {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "Hombro",
-      "leads": 426,
-      "gasto": 19879.26,
-      "cpl": 46.66
+      "leads": 427,
+      "gasto": 19891.12,
+      "cpl": 46.58
     },
     {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "TEPEYAC CLÍNICA (videos nov)",
       "leads": 404,
-      "gasto": 13019.22,
-      "cpl": 32.23
+      "gasto": 13023.32,
+      "cpl": 32.24
     },
     {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "Neuropatia",
       "leads": 223,
-      "gasto": 7884.61,
+      "gasto": 7885.5,
       "cpl": 35.36
     },
     {
       "clinica": "Tepeyac",
       "campana": "🟢 TEPEYAC FEED",
       "adset": "TEPEYAC FEED AGOSTO",
-      "leads": 166,
-      "gasto": 9544.5,
-      "cpl": 57.5
+      "leads": 167,
+      "gasto": 9547.26,
+      "cpl": 57.17
     },
     {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "Rodilla",
       "leads": 105,
-      "gasto": 3660.3,
-      "cpl": 34.86
+      "gasto": 3661.86,
+      "cpl": 34.87
     },
     {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "MIX",
       "leads": 86,
-      "gasto": 3972.75,
-      "cpl": 46.19
+      "gasto": 3974.98,
+      "cpl": 46.22
     },
     {
       "clinica": "Tepeyac",
       "campana": "⚪ Tepeyac - Jun",
       "adset": "Espalda",
       "leads": 72,
-      "gasto": 2641.19,
-      "cpl": 36.68
+      "gasto": 2642.65,
+      "cpl": 36.7
     },
     {
       "clinica": "Tepeyac",
@@ -23619,24 +23619,24 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ Video Xochimilco",
       "adset": "Publicación: \"¡Atención Zona Sur! ¿Ese dolor de espalda...\"",
       "leads": 344,
-      "gasto": 17302.52,
-      "cpl": 50.3
+      "gasto": 17308.05,
+      "cpl": 50.31
     },
     {
       "clinica": "Xochimilco",
       "campana": "⚪ XOCHIMILCO NOVIEMBRE",
       "adset": "XOCHIMILCO ZONA 25-65+",
       "leads": 299,
-      "gasto": 15410.99,
-      "cpl": 51.54
+      "gasto": 15419.7,
+      "cpl": 51.57
     },
     {
       "clinica": "Xochimilco",
       "campana": "🟢 XOCHIMILCO FEED",
       "adset": "XOCHIMILCO FEED SEPTIEMBRE",
       "leads": 291,
-      "gasto": 16476.67,
-      "cpl": 56.62
+      "gasto": 16482.59,
+      "cpl": 56.64
     },
     {
       "clinica": "Xochimilco",
@@ -23651,31 +23651,31 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ Cuautitlán / Directo NUEVO",
       "adset": "Directo",
       "leads": 979,
-      "gasto": 29330.63,
-      "cpl": 29.96
+      "gasto": 29343.71,
+      "cpl": 29.97
     },
     {
       "clinica": "Cuautitlan",
       "campana": "🟢 CUAUTITLÁN FEED",
       "adset": "CUAUTITLÁN FEED DICIEMBRE",
       "leads": 72,
-      "gasto": 4668.27,
-      "cpl": 64.84
+      "gasto": 4670.26,
+      "cpl": 64.86
     },
     {
       "clinica": "Cuautitlan",
       "campana": "🟣 CUAUTITLÁN ATEMPORAL",
       "adset": "CUAUTITLAN 18 KM 25-65+",
       "leads": 55,
-      "gasto": 1592.63,
-      "cpl": 28.96
+      "gasto": 1593.21,
+      "cpl": 28.97
     },
     {
       "clinica": "Cuautitlan",
       "campana": "⚪ VIDEO CUAUTITLAN OCT",
       "adset": "Publicación: \"📍 Cuautitlán Izcalli 🔥 Tu primera sesión pasa de...\"",
       "leads": 49,
-      "gasto": 1045.93,
+      "gasto": 1046.3,
       "cpl": 21.35
     },
     {
@@ -23683,8 +23683,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 CUAUTITLÁN ATEMPORAL",
       "adset": "CUAUTITLÁN · NAVIDAD (hasta 31-dic)",
       "leads": 34,
-      "gasto": 1181.17,
-      "cpl": 34.74
+      "gasto": 1181.41,
+      "cpl": 34.75
     },
     {
       "clinica": "Cuautitlan",
@@ -23707,7 +23707,7 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 CUAUTITLÁN ATEMPORAL",
       "adset": "CUAUTITLÁN · 2027 (25-dic al 15-ene)",
       "leads": 0,
-      "gasto": 38.41,
+      "gasto": 39.09,
       "cpl": 0
     },
     {
@@ -23715,48 +23715,48 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ NICOLAS ROMERO NEW - Copia",
       "adset": "HOMBRO",
       "leads": 289,
-      "gasto": 12228.3,
-      "cpl": 42.31
+      "gasto": 12231.05,
+      "cpl": 42.32
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "⚪ NICOLAS ROMERO NEW - Copia",
       "adset": "ESPALDA",
       "leads": 200,
-      "gasto": 10989.26,
-      "cpl": 54.95
+      "gasto": 10992.34,
+      "cpl": 54.96
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "⚪ NICOLAS ROMERO NEW - Copia",
       "adset": "NEUROPATIA",
       "leads": 194,
-      "gasto": 8159.34,
-      "cpl": 42.06
+      "gasto": 8161.07,
+      "cpl": 42.07
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "🟢 NICOLÁS ROMERO FEED",
       "adset": "NICOLÁS ROMERO FEED DICIEMBRE",
       "leads": 131,
-      "gasto": 5681.47,
-      "cpl": 43.37
+      "gasto": 5684.49,
+      "cpl": 43.39
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "⚪ NICOLAS ROMERO NEW - Copia",
       "adset": "RODILLA",
       "leads": 116,
-      "gasto": 6737.77,
-      "cpl": 58.08
+      "gasto": 6738.22,
+      "cpl": 58.09
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "🟣 NICOLÁS ROMERO ATEMPORAL",
       "adset": "Publicación: \"📍 Nicolás Romero, ¿cuánto tiempo llevas...\"",
       "leads": 94,
-      "gasto": 4782.51,
-      "cpl": 50.88
+      "gasto": 4783.37,
+      "cpl": 50.89
     },
     {
       "clinica": "Nicolas Romero",
@@ -23771,87 +23771,87 @@ MESES_DATA["2026-12"] = {
       "campana": "🟣 NICOLÁS ROMERO ATEMPORAL",
       "adset": "NICOLÁS ROMERO · NAVIDAD (hasta 31-dic)",
       "leads": 1,
-      "gasto": 469.33,
-      "cpl": 469.33
+      "gasto": 469.65,
+      "cpl": 469.65
     },
     {
       "clinica": "Nicolas Romero",
       "campana": "🟣 NICOLÁS ROMERO ATEMPORAL",
       "adset": "NICOLÁS ROMERO · 2027 (25-dic al 15-ene)",
       "leads": 1,
-      "gasto": 82.59,
-      "cpl": 82.59
+      "gasto": 82.97,
+      "cpl": 82.97
     },
     {
       "clinica": "Ajusco",
       "campana": "⚪ Lulu AJUS",
       "adset": "NEU",
       "leads": 184,
-      "gasto": 6643.08,
-      "cpl": 36.1
+      "gasto": 6644.53,
+      "cpl": 36.11
     },
     {
       "clinica": "Ajusco",
       "campana": "⚪ Lulu AJUS",
       "adset": "HOM",
       "leads": 143,
-      "gasto": 7165.86,
-      "cpl": 50.11
+      "gasto": 7167.88,
+      "cpl": 50.13
     },
     {
       "clinica": "Ajusco",
       "campana": "⚪ Lulu AJUS",
       "adset": "ESP",
       "leads": 77,
-      "gasto": 3771.96,
-      "cpl": 48.99
+      "gasto": 3778.26,
+      "cpl": 49.07
     },
     {
       "clinica": "Ajusco",
       "campana": "⚪ Lulu AJUS",
       "adset": "ROD",
-      "leads": 58,
-      "gasto": 2969.55,
-      "cpl": 51.2
+      "leads": 59,
+      "gasto": 2970.63,
+      "cpl": 50.35
     },
     {
       "clinica": "Cuautla",
       "campana": "⚪ CUAUTLA NUEVA",
       "adset": "Espalda",
       "leads": 187,
-      "gasto": 6827.78,
-      "cpl": 36.51
+      "gasto": 6833.94,
+      "cpl": 36.55
     },
     {
       "clinica": "Cuautla",
       "campana": "⚪ CUAUTLA NUEVA",
       "adset": "Neuropatia",
       "leads": 155,
-      "gasto": 6829.64,
-      "cpl": 44.06
+      "gasto": 6830.8,
+      "cpl": 44.07
     },
     {
       "clinica": "Cuautla",
       "campana": "🟢 CUAUTLA FEED",
       "adset": "CUAUTLA FEED DICIEMBRE",
       "leads": 82,
-      "gasto": 5194.06,
-      "cpl": 63.34
+      "gasto": 5198.59,
+      "cpl": 63.4
     },
     {
       "clinica": "Cuautla",
       "campana": "⚪ CUAUTLA NUEVA",
       "adset": "Rodilla",
       "leads": 61,
-      "gasto": 2881.51,
-      "cpl": 47.24
+      "gasto": 2883.45,
+      "cpl": 47.27
     },
     {
       "clinica": "Cuautla",
       "campana": "⚪ CUAUTLA NUEVA",
       "adset": "Hombro",
       "leads": 54,
-      "gasto": 1868.39,
+      "gasto": 1868.42,
       "cpl": 34.6
     },
     {
@@ -23875,7 +23875,7 @@ MESES_DATA["2026-12"] = {
       "campana": "⚪ CUAUTLA NUEVA",
       "adset": "Fisio",
       "leads": 0,
-      "gasto": 18.43,
+      "gasto": 18.44,
       "cpl": 0
     },
     {
@@ -23891,8 +23891,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA FEED NOVIEMBRE",
       "leads": 464,
-      "gasto": 24039.5,
-      "cpl": 51.81
+      "gasto": 24050.29,
+      "cpl": 51.83
     },
     {
       "clinica": "Lindavista",
@@ -23915,8 +23915,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · NEUROPATÍA",
       "leads": 17,
-      "gasto": 896.6,
-      "cpl": 52.74
+      "gasto": 897.32,
+      "cpl": 52.78
     },
     {
       "clinica": "Lindavista",
@@ -23931,48 +23931,48 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · CLÍNICA",
       "leads": 11,
-      "gasto": 798.82,
-      "cpl": 72.62
+      "gasto": 799.21,
+      "cpl": 72.66
     },
     {
       "clinica": "Lindavista",
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · CUELLO",
       "leads": 11,
-      "gasto": 784.21,
-      "cpl": 71.29
+      "gasto": 785.25,
+      "cpl": 71.39
     },
     {
       "clinica": "Lindavista",
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · RODILLA",
       "leads": 7,
-      "gasto": 745.15,
-      "cpl": 106.45
+      "gasto": 745.56,
+      "cpl": 106.51
     },
     {
       "clinica": "Lindavista",
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · POSTOPERATORIO",
       "leads": 7,
-      "gasto": 702.33,
-      "cpl": 100.33
+      "gasto": 703.41,
+      "cpl": 100.49
     },
     {
       "clinica": "Lindavista",
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · ESPALDA Y CIÁTICA",
       "leads": 7,
-      "gasto": 736.34,
-      "cpl": 105.19
+      "gasto": 736.42,
+      "cpl": 105.2
     },
     {
       "clinica": "Lindavista",
       "campana": "🔵 LINDAVISTA PADECIMIENTOS",
       "adset": "LINDAVISTA · HOMBRO",
       "leads": 4,
-      "gasto": 727.33,
-      "cpl": 181.83
+      "gasto": 728.69,
+      "cpl": 182.17
     },
     {
       "clinica": "Lindavista",
@@ -23987,15 +23987,15 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Espalda",
       "leads": 270,
-      "gasto": 15111.89,
-      "cpl": 55.97
+      "gasto": 15120.6,
+      "cpl": 56.0
     },
     {
       "clinica": "Mixquiahuala",
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Rodilla",
       "leads": 177,
-      "gasto": 10357.48,
+      "gasto": 10358.28,
       "cpl": 58.52
     },
     {
@@ -24003,8 +24003,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Hombro",
       "leads": 156,
-      "gasto": 8862.89,
-      "cpl": 56.81
+      "gasto": 8864.72,
+      "cpl": 56.83
     },
     {
       "clinica": "Ajusco",
@@ -24018,81 +24018,81 @@ MESES_DATA["2026-12"] = {
       "clinica": "Mixquiahuala",
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Neuropatia",
-      "leads": 84,
-      "gasto": 4375.19,
-      "cpl": 52.09
+      "leads": 85,
+      "gasto": 4377.27,
+      "cpl": 51.5
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "NEUROPATÍA",
       "leads": 57,
-      "gasto": 2663.37,
-      "cpl": 46.73
+      "gasto": 2674.07,
+      "cpl": 46.91
     },
     {
       "clinica": "Mixquiahuala",
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Publico Nuevo (radio 10km, edad 22-65)",
       "leads": 51,
-      "gasto": 4362.32,
-      "cpl": 85.54
+      "gasto": 4363.71,
+      "cpl": 85.56
     },
     {
       "clinica": "Mixquiahuala",
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Quiropractica",
       "leads": 29,
-      "gasto": 1673.23,
+      "gasto": 1673.28,
       "cpl": 57.7
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "ESPALDA",
-      "leads": 28,
-      "gasto": 1912.2,
-      "cpl": 68.29
+      "leads": 29,
+      "gasto": 1915.51,
+      "cpl": 66.05
     },
     {
       "clinica": "Mixquiahuala",
       "campana": "🔵 MIXQUIAHUALA - PADECIMIENTOS",
       "adset": "Servicios / Testimonios",
       "leads": 26,
-      "gasto": 1992.59,
-      "cpl": 76.64
+      "gasto": 1994.64,
+      "cpl": 76.72
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "RODILLA",
       "leads": 16,
-      "gasto": 637.67,
-      "cpl": 39.85
+      "gasto": 638.76,
+      "cpl": 39.92
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "HOMBRO",
       "leads": 2,
-      "gasto": 287.26,
-      "cpl": 143.63
+      "gasto": 288.41,
+      "cpl": 144.21
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "PARALISIS",
       "leads": 2,
-      "gasto": 291.39,
-      "cpl": 145.69
+      "gasto": 291.61,
+      "cpl": 145.81
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "ESPOLÓN",
       "leads": 1,
-      "gasto": 220.99,
-      "cpl": 220.99
+      "gasto": 221.41,
+      "cpl": 221.41
     }
   ],
   "diario_sedes": {
@@ -24197,12 +24197,12 @@ MESES_DATA["2026-12"] = {
       "leads": 318
     },
     "2026-12-26": {
-      "gasto": 25324.06,
+      "gasto": 25324.13,
       "leads": 538
     },
     "2026-12-27": {
-      "gasto": 12652.06,
-      "leads": 247
+      "gasto": 12973.92,
+      "leads": 250
     }
   },
   "diario_franquicias": {
@@ -25620,7 +25620,7 @@ MESES_DATA["2026-12"] = {
         "leads": 26
       },
       "San Juan del Rio": {
-        "gasto": 1460.88,
+        "gasto": 1460.95,
         "leads": 18
       },
       "Queretaro": {
@@ -25658,19 +25658,19 @@ MESES_DATA["2026-12"] = {
     },
     "2026-12-26": {
       "Mixquiahuala": {
-        "gasto": 1307.39,
+        "gasto": 1307.57,
         "leads": 23
       },
       "Pachuca": {
-        "gasto": 1897.12,
+        "gasto": 1898.15,
         "leads": 35
       },
       "Claveria": {
-        "gasto": 983.99,
+        "gasto": 984.15,
         "leads": 24
       },
       "Valle Dorado": {
-        "gasto": 1493.58,
+        "gasto": 1493.59,
         "leads": 28
       },
       "Satelite": {
@@ -25678,7 +25678,7 @@ MESES_DATA["2026-12"] = {
         "leads": 18
       },
       "San Juan del Rio": {
-        "gasto": 1852.52,
+        "gasto": 1852.65,
         "leads": 22
       },
       "Queretaro": {
@@ -25686,7 +25686,7 @@ MESES_DATA["2026-12"] = {
         "leads": 29
       },
       "Tepeyac": {
-        "gasto": 2591.73,
+        "gasto": 2591.91,
         "leads": 35
       },
       "Xochimilco": {
@@ -25694,7 +25694,7 @@ MESES_DATA["2026-12"] = {
         "leads": 37
       },
       "Cuautitlan": {
-        "gasto": 1359.77,
+        "gasto": 1359.78,
         "leads": 39
       },
       "Nicolas Romero": {
@@ -25716,59 +25716,59 @@ MESES_DATA["2026-12"] = {
     },
     "2026-12-27": {
       "Mixquiahuala": {
-        "gasto": 1088.32,
-        "leads": 23
+        "gasto": 1106.09,
+        "leads": 24
       },
       "Pachuca": {
-        "gasto": 1371.02,
-        "leads": 29
+        "gasto": 1395.16,
+        "leads": 30
       },
       "Claveria": {
-        "gasto": 689.0,
+        "gasto": 705.43,
         "leads": 16
       },
       "Valle Dorado": {
-        "gasto": 1155.1,
-        "leads": 25
+        "gasto": 1170.96,
+        "leads": 26
       },
       "Satelite": {
-        "gasto": 1221.94,
+        "gasto": 1242.22,
         "leads": 20
       },
       "San Juan del Rio": {
-        "gasto": 1818.2,
+        "gasto": 1852.78,
         "leads": 18
       },
       "Queretaro": {
-        "gasto": 1005.0,
-        "leads": 40
+        "gasto": 1029.45,
+        "leads": 41
       },
       "Tepeyac": {
-        "gasto": 1795.54,
-        "leads": 37
+        "gasto": 1820.22,
+        "leads": 39
       },
       "Xochimilco": {
-        "gasto": 1008.55,
-        "leads": 24
+        "gasto": 1028.71,
+        "leads": 25
       },
       "Cuautitlan": {
-        "gasto": 952.35,
-        "leads": 36
+        "gasto": 969.28,
+        "leads": 37
       },
       "Nicolas Romero": {
-        "gasto": 1087.55,
+        "gasto": 1098.35,
         "leads": 20
       },
       "Ajusco": {
-        "gasto": 854.46,
-        "leads": 24
+        "gasto": 875.43,
+        "leads": 25
       },
       "Cuautla": {
-        "gasto": 453.91,
+        "gasto": 467.74,
         "leads": 17
       },
       "Lindavista": {
-        "gasto": 705.36,
+        "gasto": 721.23,
         "leads": 11
       }
     }
@@ -25950,18 +25950,18 @@ MESES_DATA["2026-12"] = {
       "freq_x_gasto": 14983.6008
     },
     "2026-12-26": {
-      "gasto": 14010.06,
+      "gasto": 14010.29,
       "leads": 276,
-      "impressions": 387380,
+      "impressions": 387419,
       "clicks": 5590,
-      "freq_x_gasto": 18819.0831
+      "freq_x_gasto": 18821.2835
     },
     "2026-12-27": {
-      "gasto": 7183.29,
-      "leads": 96,
-      "impressions": 219775,
-      "clicks": 3120,
-      "freq_x_gasto": 8403.3718
+      "gasto": 7343.46,
+      "leads": 97,
+      "impressions": 224219,
+      "clicks": 3176,
+      "freq_x_gasto": 8579.9445
     }
   },
   "diario_gerontologia": {
@@ -26066,19 +26066,19 @@ MESES_DATA["2026-12"] = {
       "leads": 151
     },
     "2026-12-26": {
-      "gasto": 2301.75,
+      "gasto": 2301.79,
       "leads": 155
     },
     "2026-12-27": {
-      "gasto": 1194.2,
-      "leads": 100
+      "gasto": 1223.8,
+      "leads": 105
     }
   },
   "complementos": {
     "Promociones": {
       "leads_mes": 3147,
-      "gasto_mes": 113387.04,
-      "cpl": 36.03
+      "gasto_mes": 113438.36,
+      "cpl": 36.05
     }
   },
   "top_ads_complementos": [
@@ -26092,10 +26092,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-18",
       "es_nuevo": false,
       "leads": 1259,
-      "gasto": 33047.3,
+      "gasto": 33052.73,
       "cpl": 26.25,
       "frecuencia": 1.78,
-      "impresiones": 552760
+      "impresiones": 552897
     },
     {
       "clinica": "Tlahuac",
@@ -26107,10 +26107,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-06",
       "es_nuevo": false,
       "leads": 468,
-      "gasto": 37093.41,
-      "cpl": 79.26,
+      "gasto": 37105.51,
+      "cpl": 79.29,
       "frecuencia": 2.02,
-      "impresiones": 914526
+      "impresiones": 914831
     },
     {
       "clinica": "Balbuena",
@@ -26122,10 +26122,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-10",
       "es_nuevo": false,
       "leads": 333,
-      "gasto": 23833.7,
-      "cpl": 71.57,
+      "gasto": 23851.27,
+      "cpl": 71.63,
       "frecuencia": 1.88,
-      "impresiones": 296507
+      "impresiones": 296727
     },
     {
       "clinica": "Neza",
@@ -26152,10 +26152,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-15",
       "es_nuevo": false,
       "leads": 279,
-      "gasto": 8531.84,
-      "cpl": 30.58,
+      "gasto": 8537.64,
+      "cpl": 30.6,
       "frecuencia": 1.38,
-      "impresiones": 160465
+      "impresiones": 160620
     },
     {
       "clinica": "Ecatepec",
@@ -26173,6 +26173,21 @@ MESES_DATA["2026-12"] = {
       "impresiones": 282428
     },
     {
+      "clinica": "Chalco",
+      "campana": "🟢 CHALCO FEED",
+      "adset": "CHALCO FEED DICIEMBRE",
+      "anuncio": "CHALCO FEED DICIEMBRE",
+      "tipo": "OTRO",
+      "status": "ACTIVE",
+      "created": "2026-12-10",
+      "es_nuevo": false,
+      "leads": 253,
+      "gasto": 23672.85,
+      "cpl": 93.57,
+      "frecuencia": 2.85,
+      "impresiones": 527683
+    },
+    {
       "clinica": "Coacalco",
       "campana": "🟢 COACALCO FEED",
       "adset": "COACALCO FEED DICIEMBRE",
@@ -26182,25 +26197,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 253,
-      "gasto": 20789.61,
-      "cpl": 82.17,
+      "gasto": 20799.68,
+      "cpl": 82.21,
       "frecuencia": 2.15,
-      "impresiones": 254906
-    },
-    {
-      "clinica": "Chalco",
-      "campana": "🟢 CHALCO FEED",
-      "adset": "CHALCO FEED DICIEMBRE",
-      "anuncio": "CHALCO FEED DICIEMBRE",
-      "tipo": "OTRO",
-      "status": "ACTIVE",
-      "created": "2026-12-10",
-      "es_nuevo": false,
-      "leads": 252,
-      "gasto": 23654.04,
-      "cpl": 93.87,
-      "frecuencia": 2.85,
-      "impresiones": 527303
+      "impresiones": 255111
     },
     {
       "clinica": "Ecatepec",
@@ -26212,10 +26212,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-24",
       "es_nuevo": false,
       "leads": 226,
-      "gasto": 11132.89,
-      "cpl": 49.26,
+      "gasto": 11138.05,
+      "cpl": 49.28,
       "frecuencia": 1.7,
-      "impresiones": 271842
+      "impresiones": 271986
     },
     {
       "clinica": "Chalco",
@@ -26227,10 +26227,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 221,
-      "gasto": 12021.52,
-      "cpl": 54.4,
+      "gasto": 12028.78,
+      "cpl": 54.43,
       "frecuencia": 1.97,
-      "impresiones": 261633
+      "impresiones": 261814
     },
     {
       "clinica": "Pachuca",
@@ -26242,10 +26242,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 218,
-      "gasto": 15481.33,
-      "cpl": 71.02,
-      "frecuencia": 2.98,
-      "impresiones": 415473
+      "gasto": 15487.08,
+      "cpl": 71.04,
+      "frecuencia": 2.97,
+      "impresiones": 415615
     },
     {
       "clinica": "Promociones",
@@ -26257,10 +26257,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 216,
-      "gasto": 8925.43,
-      "cpl": 41.32,
+      "gasto": 8930.53,
+      "cpl": 41.35,
       "frecuencia": 1.67,
-      "impresiones": 160304
+      "impresiones": 160395
     },
     {
       "clinica": "Promociones",
@@ -26272,10 +26272,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 213,
-      "gasto": 5991.29,
-      "cpl": 28.13,
+      "gasto": 5994.2,
+      "cpl": 28.14,
       "frecuencia": 1.65,
-      "impresiones": 103837
+      "impresiones": 103890
     },
     {
       "clinica": "Tlahuac",
@@ -26287,10 +26287,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-05",
       "es_nuevo": false,
       "leads": 205,
-      "gasto": 11785.95,
-      "cpl": 57.49,
+      "gasto": 11793.74,
+      "cpl": 57.53,
       "frecuencia": 1.88,
-      "impresiones": 291359
+      "impresiones": 291618
     },
     {
       "clinica": "Chalco",
@@ -26302,10 +26302,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 196,
-      "gasto": 12741.8,
-      "cpl": 65.01,
+      "gasto": 12751.21,
+      "cpl": 65.06,
       "frecuencia": 1.96,
-      "impresiones": 363881
+      "impresiones": 364035
     },
     {
       "clinica": "Promociones",
@@ -26317,10 +26317,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-22",
       "es_nuevo": false,
       "leads": 188,
-      "gasto": 4852.72,
+      "gasto": 4853.19,
       "cpl": 25.81,
       "frecuencia": 1.65,
-      "impresiones": 75820
+      "impresiones": 75843
     },
     {
       "clinica": "Ajusco",
@@ -26332,10 +26332,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-10",
       "es_nuevo": false,
       "leads": 172,
-      "gasto": 7800.51,
-      "cpl": 45.35,
+      "gasto": 7810.63,
+      "cpl": 45.41,
       "frecuencia": 1.93,
-      "impresiones": 205626
+      "impresiones": 205831
     },
     {
       "clinica": "Promociones",
@@ -26377,10 +26377,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 124,
-      "gasto": 4641.75,
-      "cpl": 37.43,
+      "gasto": 4643.8,
+      "cpl": 37.45,
       "frecuencia": 1.58,
-      "impresiones": 96278
+      "impresiones": 96343
     },
     {
       "clinica": "Promociones",
@@ -26392,10 +26392,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 124,
-      "gasto": 2167.34,
+      "gasto": 2167.4,
       "cpl": 17.48,
       "frecuencia": 1.36,
-      "impresiones": 31569
+      "impresiones": 31571
     },
     {
       "clinica": "Ecatepec",
@@ -26467,10 +26467,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-14",
       "es_nuevo": false,
       "leads": 93,
-      "gasto": 6158.35,
-      "cpl": 66.22,
+      "gasto": 6161.02,
+      "cpl": 66.25,
       "frecuencia": 1.72,
-      "impresiones": 169608
+      "impresiones": 169705
     },
     {
       "clinica": "Promociones",
@@ -26482,10 +26482,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 91,
-      "gasto": 2581.57,
-      "cpl": 28.37,
-      "frecuencia": 1.42,
-      "impresiones": 54420
+      "gasto": 2583.49,
+      "cpl": 28.39,
+      "frecuencia": 1.43,
+      "impresiones": 54457
     },
     {
       "clinica": "Balbuena",
@@ -26542,10 +26542,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-07-17",
       "es_nuevo": false,
       "leads": 51,
-      "gasto": 1554.96,
-      "cpl": 30.49,
+      "gasto": 1556.5,
+      "cpl": 30.52,
       "frecuencia": 1.72,
-      "impresiones": 29512
+      "impresiones": 29547
     },
     {
       "clinica": "Promociones",
@@ -26557,10 +26557,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 51,
-      "gasto": 2352.02,
-      "cpl": 46.12,
+      "gasto": 2352.8,
+      "cpl": 46.13,
       "frecuencia": 1.51,
-      "impresiones": 40473
+      "impresiones": 40487
     },
     {
       "clinica": "Promociones",
@@ -26572,10 +26572,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 49,
-      "gasto": 980.19,
-      "cpl": 20.0,
+      "gasto": 983.84,
+      "cpl": 20.08,
       "frecuencia": 1.32,
-      "impresiones": 17968
+      "impresiones": 18066
     },
     {
       "clinica": "Promociones",
@@ -26647,10 +26647,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-01",
       "es_nuevo": false,
       "leads": 41,
-      "gasto": 1258.14,
+      "gasto": 1258.45,
       "cpl": 30.69,
       "frecuencia": 1.53,
-      "impresiones": 22507
+      "impresiones": 22512
     },
     {
       "clinica": "Promociones",
@@ -26662,10 +26662,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 40,
-      "gasto": 1449.93,
-      "cpl": 36.25,
+      "gasto": 1450.21,
+      "cpl": 36.26,
       "frecuencia": 1.36,
-      "impresiones": 25617
+      "impresiones": 25627
     },
     {
       "clinica": "Ecatepec",
@@ -26947,10 +26947,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-18",
       "es_nuevo": false,
       "leads": 21,
-      "gasto": 843.68,
-      "cpl": 40.18,
+      "gasto": 845.35,
+      "cpl": 40.25,
       "frecuencia": 1.34,
-      "impresiones": 15840
+      "impresiones": 15868
     },
     {
       "clinica": "Milpa Alta",
@@ -27127,10 +27127,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-11-18",
       "es_nuevo": false,
       "leads": 16,
-      "gasto": 307.41,
-      "cpl": 19.21,
+      "gasto": 307.86,
+      "cpl": 19.24,
       "frecuencia": 1.51,
-      "impresiones": 6143
+      "impresiones": 6149
     },
     {
       "clinica": "Promociones",
@@ -27262,10 +27262,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-06",
       "es_nuevo": false,
       "leads": 13,
-      "gasto": 1312.33,
-      "cpl": 100.95,
+      "gasto": 1313.16,
+      "cpl": 101.01,
       "frecuencia": 1.51,
-      "impresiones": 34273
+      "impresiones": 34306
     },
     {
       "clinica": "Chalco",
@@ -27337,10 +27337,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 11,
-      "gasto": 3131.63,
-      "cpl": 284.69,
-      "frecuencia": 1.31,
-      "impresiones": 273763
+      "gasto": 3133.25,
+      "cpl": 284.84,
+      "frecuencia": 1.3,
+      "impresiones": 273948
     },
     {
       "clinica": "Balbuena",
@@ -27367,10 +27367,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 10,
-      "gasto": 3131.02,
-      "cpl": 313.1,
+      "gasto": 3132.84,
+      "cpl": 313.28,
       "frecuencia": 1.11,
-      "impresiones": 310017
+      "impresiones": 310241
     },
     {
       "clinica": "Promociones",
@@ -27382,10 +27382,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 10,
-      "gasto": 303.23,
-      "cpl": 30.32,
-      "frecuencia": 1.37,
-      "impresiones": 8103
+      "gasto": 307.89,
+      "cpl": 30.79,
+      "frecuencia": 1.36,
+      "impresiones": 8239
     },
     {
       "clinica": "Ecatepec",
@@ -27502,10 +27502,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-08-06",
       "es_nuevo": false,
       "leads": 7,
-      "gasto": 313.98,
-      "cpl": 44.85,
+      "gasto": 314.26,
+      "cpl": 44.89,
       "frecuencia": 1.27,
-      "impresiones": 5768
+      "impresiones": 5771
     },
     {
       "clinica": "Promociones",
@@ -27637,10 +27637,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-04",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 166.13,
-      "cpl": 27.69,
+      "gasto": 166.38,
+      "cpl": 27.73,
       "frecuencia": 1.55,
-      "impresiones": 2941
+      "impresiones": 2943
     },
     {
       "clinica": "Promociones",
@@ -27697,10 +27697,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 6,
-      "gasto": 3133.99,
-      "cpl": 522.33,
+      "gasto": 3135.56,
+      "cpl": 522.59,
       "frecuencia": 1.41,
-      "impresiones": 277631
+      "impresiones": 277806
     },
     {
       "clinica": "Tlahuac",
@@ -27802,10 +27802,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 5,
-      "gasto": 3139.28,
-      "cpl": 627.86,
+      "gasto": 3140.77,
+      "cpl": 628.15,
       "frecuencia": 1.42,
-      "impresiones": 253290
+      "impresiones": 253450
     },
     {
       "clinica": "Tlahuac",
@@ -27907,10 +27907,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 4,
-      "gasto": 3117.45,
-      "cpl": 779.36,
+      "gasto": 3119.38,
+      "cpl": 779.85,
       "frecuencia": 1.3,
-      "impresiones": 230737
+      "impresiones": 230903
     },
     {
       "clinica": "Promociones",
@@ -27922,10 +27922,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 4,
-      "gasto": 149.08,
-      "cpl": 37.27,
-      "frecuencia": 1.2,
-      "impresiones": 3378
+      "gasto": 151.19,
+      "cpl": 37.8,
+      "frecuencia": 1.21,
+      "impresiones": 3413
     },
     {
       "clinica": "Promociones",
@@ -28072,10 +28072,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-16",
       "es_nuevo": false,
       "leads": 3,
-      "gasto": 3148.77,
-      "cpl": 1049.59,
+      "gasto": 3151.09,
+      "cpl": 1050.36,
       "frecuencia": 1.13,
-      "impresiones": 319322
+      "impresiones": 319608
     },
     {
       "clinica": "Promociones",
@@ -28087,10 +28087,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 3,
-      "gasto": 129.95,
-      "cpl": 43.32,
-      "frecuencia": 1.28,
-      "impresiones": 2813
+      "gasto": 130.3,
+      "cpl": 43.43,
+      "frecuencia": 1.27,
+      "impresiones": 2823
     },
     {
       "clinica": "Promociones",
@@ -28147,10 +28147,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-09-22",
       "es_nuevo": false,
       "leads": 2,
-      "gasto": 81.75,
-      "cpl": 40.88,
+      "gasto": 82.32,
+      "cpl": 41.16,
       "frecuencia": 1.12,
-      "impresiones": 1027
+      "impresiones": 1033
     },
     {
       "clinica": "Chalco",
@@ -28852,10 +28852,10 @@ MESES_DATA["2026-12"] = {
       "created": "2026-12-22",
       "es_nuevo": true,
       "leads": 1,
-      "gasto": 38.61,
-      "cpl": 38.61,
-      "frecuencia": 1.21,
-      "impresiones": 454
+      "gasto": 40.08,
+      "cpl": 40.08,
+      "frecuencia": 1.22,
+      "impresiones": 465
     },
     {
       "clinica": "Promociones",
@@ -29659,40 +29659,40 @@ MESES_DATA["2026-12"] = {
       "campana": "🟡 Pauta Organico 1.0",
       "adset": "PROMOCIONES CDMX",
       "leads": 1761,
-      "gasto": 48207.7,
-      "cpl": 27.38
+      "gasto": 48235.49,
+      "cpl": 27.39
     },
     {
       "clinica": "Tlahuac",
       "campana": "🟢 TLAHUAC FEED",
       "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
       "leads": 676,
-      "gasto": 49400.87,
-      "cpl": 73.08
+      "gasto": 49420.76,
+      "cpl": 73.11
     },
     {
       "clinica": "Promociones",
       "campana": "🟡 Pauta Organico 2.0",
       "adset": "PROMOCIONES ZONAS SEDES (TEPEYAC 1)",
       "leads": 604,
-      "gasto": 19002.26,
-      "cpl": 31.46
+      "gasto": 19010.61,
+      "cpl": 31.47
     },
     {
       "clinica": "Promociones",
       "campana": "🟡 Pauta Organico 2.0",
       "adset": "PROMOCIONES EDOMEX - Copia",
       "leads": 375,
-      "gasto": 11984.31,
-      "cpl": 31.96
+      "gasto": 11987.7,
+      "cpl": 31.97
     },
     {
       "clinica": "Balbuena",
       "campana": "🟢 BALBUENA FEED",
       "adset": "Publicación: \"¿Eres de Balbuena, Moctezuma o alrededores? 📍\"",
       "leads": 361,
-      "gasto": 25707.14,
-      "cpl": 71.21
+      "gasto": 25724.71,
+      "cpl": 71.26
     },
     {
       "clinica": "Ecatepec",
@@ -29711,59 +29711,59 @@ MESES_DATA["2026-12"] = {
       "cpl": 49.74
     },
     {
+      "clinica": "Chalco",
+      "campana": "🟢 CHALCO FEED",
+      "adset": "CHALCO FEED DICIEMBRE",
+      "leads": 253,
+      "gasto": 23672.85,
+      "cpl": 93.57
+    },
+    {
       "clinica": "Coacalco",
       "campana": "🟢 COACALCO FEED",
       "adset": "COACALCO FEED DICIEMBRE",
       "leads": 253,
-      "gasto": 20789.61,
-      "cpl": 82.17
-    },
-    {
-      "clinica": "Chalco",
-      "campana": "🟢 CHALCO FEED",
-      "adset": "CHALCO FEED DICIEMBRE",
-      "leads": 252,
-      "gasto": 23654.04,
-      "cpl": 93.87
+      "gasto": 20799.68,
+      "cpl": 82.21
     },
     {
       "clinica": "Ecatepec",
       "campana": "🟢 ECATEPEC FEED",
       "adset": "Publicación: \"¿Vives con dolor en Ecatepec? 📍\"",
       "leads": 249,
-      "gasto": 12914.96,
-      "cpl": 51.87
+      "gasto": 12920.12,
+      "cpl": 51.89
     },
     {
       "clinica": "Chalco",
       "campana": "🟢 CHALCO FEED 2",
       "adset": "CHALCO CN2 NEUROPATIA - FEED DIC",
       "leads": 221,
-      "gasto": 12021.52,
-      "cpl": 54.4
+      "gasto": 12028.78,
+      "cpl": 54.43
     },
     {
       "clinica": "Pachuca",
       "campana": "🟢 PACHUCA FEED",
       "adset": "PACHUCA PR1 RECORRIDO - FEED DIC",
       "leads": 218,
-      "gasto": 15481.33,
-      "cpl": 71.02
+      "gasto": 15487.08,
+      "cpl": 71.04
     },
     {
       "clinica": "Chalco",
       "campana": "🟢 CHALCO FEED 2",
       "adset": "CHALCO CR1 CR2 RECORRIDOS - FEED DIC",
       "leads": 209,
-      "gasto": 14054.13,
-      "cpl": 67.24
+      "gasto": 14064.37,
+      "cpl": 67.29
     },
     {
       "clinica": "Promociones",
       "campana": "🟡 Pauta Organico 2.0",
       "adset": "PROMOCIONES CDMX",
       "leads": 206,
-      "gasto": 5563.38,
+      "gasto": 5564.42,
       "cpl": 27.01
     },
     {
@@ -29771,8 +29771,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟢 AJUSCO FEED",
       "adset": "AJUSCO FEED DICIEMBRE",
       "leads": 172,
-      "gasto": 7800.51,
-      "cpl": 45.35
+      "gasto": 7810.63,
+      "cpl": 45.41
     },
     {
       "clinica": "Ecatepec",
@@ -29827,8 +29827,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟢 MILPA ALTA FEED",
       "adset": "Publicación: \"¿Eres de Milpa Alta? y ese dolor todavía no...\"",
       "leads": 93,
-      "gasto": 6158.35,
-      "cpl": 66.22
+      "gasto": 6161.02,
+      "cpl": 66.25
     },
     {
       "clinica": "Balbuena",
@@ -29867,8 +29867,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟢 NEZA FEED",
       "adset": "Publicación: \"Recupera tu bienestar sin salir de Neza. 🏃‍♂️✨\"",
       "leads": 51,
-      "gasto": 1554.96,
-      "cpl": 30.49
+      "gasto": 1556.5,
+      "cpl": 30.52
     },
     {
       "clinica": "Chalco",
@@ -30115,16 +30115,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🟡 THRUPLAY SEÑOR JUAN (FER 8299)",
       "adset": "🟡 THRUPLAY SEÑOR JUAN (FER 8299)",
       "leads": 11,
-      "gasto": 3131.63,
-      "cpl": 284.69
+      "gasto": 3133.25,
+      "cpl": 284.84
     },
     {
       "clinica": "Promociones",
       "campana": "🟡 THRUPLAY PRIMERA VALORACIÓN 2 (FER 8299)",
       "adset": "🟡 THRUPLAY PRIMERA VALORACIÓN 2 (FER 8299)",
       "leads": 10,
-      "gasto": 3131.02,
-      "cpl": 313.1
+      "gasto": 3132.84,
+      "cpl": 313.28
     },
     {
       "clinica": "Ecatepec",
@@ -30195,8 +30195,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟡 THRUPLAY QUIROPRÁCTICA AJUSTE (FER 8299)",
       "adset": "🟡 THRUPLAY QUIROPRÁCTICA AJUSTE (FER 8299)",
       "leads": 6,
-      "gasto": 3133.99,
-      "cpl": 522.33
+      "gasto": 3135.56,
+      "cpl": 522.59
     },
     {
       "clinica": "Tlahuac",
@@ -30211,16 +30211,16 @@ MESES_DATA["2026-12"] = {
       "campana": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
       "adset": "🟡 THRUPLAY MOLESTIAS (FER 8299)",
       "leads": 5,
-      "gasto": 3139.28,
-      "cpl": 627.86
+      "gasto": 3140.77,
+      "cpl": 628.15
     },
     {
       "clinica": "Promociones",
       "campana": "🟡 THRUPLAY PRIMERA VALORACIÓN 1 (FER 8299)",
       "adset": "🟡 THRUPLAY PRIMERA VALORACIÓN 1 (FER 8299)",
       "leads": 4,
-      "gasto": 3117.45,
-      "cpl": 779.36
+      "gasto": 3119.38,
+      "cpl": 779.85
     },
     {
       "clinica": "Ecatepec",
@@ -30243,8 +30243,8 @@ MESES_DATA["2026-12"] = {
       "campana": "🟡 THRUPLAY VOLVER A MOVERME (FER 8299)",
       "adset": "🟡 THRUPLAY VOLVER A MOVERME (FER 8299)",
       "leads": 3,
-      "gasto": 3148.77,
-      "cpl": 1049.59
+      "gasto": 3151.09,
+      "cpl": 1050.36
     },
     {
       "clinica": "Neza",
@@ -30348,7 +30348,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Hombro",
-      "gasto_mes": 3832.84,
+      "gasto_mes": 3835.33,
       "leads_mes": 81,
       "cuenta": "Laura"
     },
@@ -30356,7 +30356,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Espalda",
-      "gasto_mes": 2369.15,
+      "gasto_mes": 2373.48,
       "leads_mes": 75,
       "cuenta": "Laura"
     },
@@ -30364,7 +30364,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Rodilla",
-      "gasto_mes": 800.36,
+      "gasto_mes": 801.61,
       "leads_mes": 35,
       "cuenta": "Laura"
     },
@@ -30372,7 +30372,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "La Moderna",
       "campana": "🔵 LA MODERNA - PADECIMIENTOS",
       "adset": "Neuropatia",
-      "gasto_mes": 4278.29,
+      "gasto_mes": 4284.14,
       "leads_mes": 182,
       "cuenta": "Laura"
     },
@@ -30380,15 +30380,15 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "ESPALDA",
-      "gasto_mes": 1912.2,
-      "leads_mes": 28,
+      "gasto_mes": 1915.51,
+      "leads_mes": 29,
       "cuenta": "Laura"
     },
     {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "RODILLA",
-      "gasto_mes": 637.67,
+      "gasto_mes": 638.76,
       "leads_mes": 16,
       "cuenta": "Laura"
     },
@@ -30396,7 +30396,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "HOMBRO",
-      "gasto_mes": 287.26,
+      "gasto_mes": 288.41,
       "leads_mes": 2,
       "cuenta": "Laura"
     },
@@ -30404,7 +30404,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "NEUROPATÍA",
-      "gasto_mes": 2663.37,
+      "gasto_mes": 2674.07,
       "leads_mes": 57,
       "cuenta": "Laura"
     },
@@ -30412,7 +30412,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "ESPOLÓN",
-      "gasto_mes": 220.99,
+      "gasto_mes": 221.41,
       "leads_mes": 1,
       "cuenta": "Laura"
     },
@@ -30420,7 +30420,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🔵 PACHUCA - PADECIMIENTOS",
       "adset": "PARALISIS",
-      "gasto_mes": 291.39,
+      "gasto_mes": 291.61,
       "leads_mes": 2,
       "cuenta": "Laura"
     },
@@ -30476,7 +30476,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Pachuca",
       "campana": "🟢 PACHUCA FEED",
       "adset": "PACHUCA PR1 RECORRIDO - FEED DIC",
-      "gasto_mes": 15481.33,
+      "gasto_mes": 15487.08,
       "leads_mes": 218,
       "cuenta": "Promociones"
     },
@@ -30524,7 +30524,7 @@ MESES_DATA["2026-12"] = {
       "clinica": "Ajusco",
       "campana": "🟢 AJUSCO FEED",
       "adset": "AJUSCO FEED DICIEMBRE",
-      "gasto_mes": 7800.51,
+      "gasto_mes": 7810.63,
       "leads_mes": 172,
       "cuenta": "Promociones"
     }
@@ -35370,24 +35370,24 @@ MESES_DATA["2026-12"] = {
       "Plaza Neza": {
         "leads": 47,
         "gasto": 3173.44,
-        "impressions": 106609,
+        "impressions": 106610,
         "clicks": 1227,
-        "freq_x_gasto": 3806.8856
+        "freq_x_gasto": 3806.9196
       },
       "Neza": {
         "leads": 19,
         "gasto": 1168.02,
         "impressions": 35523,
         "clicks": 610,
-        "freq_x_gasto": 1387.3569,
+        "freq_x_gasto": 1386.9571,
         "gasto_compl": 66.82
       },
       "Balbuena": {
         "leads": 90,
         "gasto": 4088.03,
-        "impressions": 102403,
+        "impressions": 102404,
         "clicks": 1587,
-        "freq_x_gasto": 6000.5283,
+        "freq_x_gasto": 6000.5854,
         "gasto_compl": 1278.37
       },
       "Mixquiahuala": {
@@ -35400,9 +35400,9 @@ MESES_DATA["2026-12"] = {
       "Chalco": {
         "leads": 67,
         "gasto": 2523.18,
-        "impressions": 148302,
+        "impressions": 148303,
         "clicks": 2242,
-        "freq_x_gasto": 6348.9052,
+        "freq_x_gasto": 6348.9404,
         "gasto_compl": 2554.9
       },
       "Coacalco": {
@@ -35475,10 +35475,10 @@ MESES_DATA["2026-12"] = {
       },
       "San Juan del Rio": {
         "leads": 18,
-        "gasto": 1460.88,
-        "impressions": 49056,
+        "gasto": 1460.95,
+        "impressions": 49057,
         "clicks": 596,
-        "freq_x_gasto": 2055.7343
+        "freq_x_gasto": 2055.8737
       },
       "Queretaro": {
         "leads": 29,
@@ -35548,9 +35548,9 @@ MESES_DATA["2026-12"] = {
       "Taller Baile": {
         "leads": 122,
         "gasto": 602.26,
-        "impressions": 15105,
+        "impressions": 15106,
         "clicks": 932,
-        "freq_x_gasto": 677.8792
+        "freq_x_gasto": 677.9237
       },
       "Consulta Gerontologia": {
         "leads": 16,
@@ -35571,165 +35571,165 @@ MESES_DATA["2026-12"] = {
       "Plaza Neza": {
         "leads": 65,
         "gasto": 4550.18,
-        "impressions": 147077,
-        "clicks": 1756,
-        "freq_x_gasto": 5501.1395
+        "impressions": 147081,
+        "clicks": 1757,
+        "freq_x_gasto": 5501.2755
       },
       "Neza": {
         "leads": 36,
         "gasto": 1345.29,
-        "impressions": 49425,
+        "impressions": 49428,
         "clicks": 688,
-        "freq_x_gasto": 1546.5213,
+        "freq_x_gasto": 1546.5918,
         "gasto_compl": 72.8
       },
       "Balbuena": {
         "leads": 150,
-        "gasto": 5564.26,
-        "impressions": 122795,
+        "gasto": 5564.33,
+        "impressions": 122806,
         "clicks": 1873,
-        "freq_x_gasto": 8244.3651,
+        "freq_x_gasto": 8243.1357,
         "gasto_compl": 1599.81
       },
       "Mixquiahuala": {
         "leads": 23,
-        "gasto": 1307.39,
-        "impressions": 42065,
+        "gasto": 1307.57,
+        "impressions": 42071,
         "clicks": 520,
-        "freq_x_gasto": 1598.1983
+        "freq_x_gasto": 1598.6267
       },
       "Chalco": {
         "leads": 108,
         "gasto": 3735.41,
-        "impressions": 197755,
+        "impressions": 197770,
         "clicks": 3099,
-        "freq_x_gasto": 8655.8748,
+        "freq_x_gasto": 8656.502,
         "gasto_compl": 3111.57
       },
       "Coacalco": {
         "leads": 115,
         "gasto": 4874.18,
-        "impressions": 151735,
-        "clicks": 2040,
-        "freq_x_gasto": 7302.567,
+        "impressions": 151747,
+        "clicks": 2041,
+        "freq_x_gasto": 7302.8247,
         "gasto_compl": 1388.53
       },
       "Tlahuac": {
         "leads": 42,
         "gasto": 759.29,
-        "impressions": 66766,
+        "impressions": 66768,
         "clicks": 835,
-        "freq_x_gasto": 2884.0136,
+        "freq_x_gasto": 2884.0104,
         "gasto_compl": 1688.57
       },
       "Milpa Alta": {
         "leads": 13,
         "gasto": 567.29,
-        "impressions": 20440,
+        "impressions": 20441,
         "clicks": 282,
-        "freq_x_gasto": 824.0323,
+        "freq_x_gasto": 824.0773,
         "gasto_compl": 128.43
       },
       "Ecatepec": {
         "leads": 80,
         "gasto": 2462.65,
-        "impressions": 84761,
+        "impressions": 84773,
         "clicks": 1219,
-        "freq_x_gasto": 3578.0319,
+        "freq_x_gasto": 3578.5406,
         "gasto_compl": 588.74
       },
       "La Moderna": {
         "leads": 62,
         "gasto": 1465.51,
-        "impressions": 39084,
+        "impressions": 39086,
         "clicks": 831,
-        "freq_x_gasto": 1584.0881
+        "freq_x_gasto": 1584.1695
       },
       "Pachuca": {
         "leads": 35,
-        "gasto": 1286.92,
-        "impressions": 48559,
+        "gasto": 1287.72,
+        "impressions": 48562,
         "clicks": 706,
-        "freq_x_gasto": 3362.4913,
-        "gasto_compl": 610.2
+        "freq_x_gasto": 3364.3095,
+        "gasto_compl": 610.43
       },
       "Claveria": {
         "leads": 24,
-        "gasto": 983.99,
-        "impressions": 11590,
+        "gasto": 984.15,
+        "impressions": 11592,
         "clicks": 232,
-        "freq_x_gasto": 1171.4893
+        "freq_x_gasto": 1171.8815
       },
       "Valle Dorado": {
         "leads": 28,
-        "gasto": 1493.58,
-        "impressions": 19303,
+        "gasto": 1493.59,
+        "impressions": 19304,
         "clicks": 349,
-        "freq_x_gasto": 1835.2902
+        "freq_x_gasto": 1835.3981
       },
       "Satelite": {
         "leads": 18,
         "gasto": 1459.02,
-        "impressions": 22312,
+        "impressions": 22313,
         "clicks": 332,
-        "freq_x_gasto": 1879.7576
+        "freq_x_gasto": 1878.7582
       },
       "San Juan del Rio": {
         "leads": 22,
-        "gasto": 1852.52,
-        "impressions": 44761,
+        "gasto": 1852.65,
+        "impressions": 44768,
         "clicks": 467,
-        "freq_x_gasto": 2600.6973
+        "freq_x_gasto": 2601.2873
       },
       "Queretaro": {
         "leads": 29,
         "gasto": 1162.3,
-        "impressions": 18087,
+        "impressions": 18090,
         "clicks": 283,
-        "freq_x_gasto": 1377.1709
+        "freq_x_gasto": 1376.4979
       },
       "Tepeyac": {
         "leads": 35,
-        "gasto": 2591.73,
-        "impressions": 33230,
+        "gasto": 2591.91,
+        "impressions": 33234,
         "clicks": 545,
-        "freq_x_gasto": 3127.3162
+        "freq_x_gasto": 3127.9118
       },
       "Xochimilco": {
         "leads": 37,
         "gasto": 1680.26,
-        "impressions": 32558,
+        "impressions": 32560,
         "clicks": 605,
-        "freq_x_gasto": 2179.6921
+        "freq_x_gasto": 2179.8265
       },
       "Cuautitlan": {
         "leads": 39,
-        "gasto": 1359.77,
-        "impressions": 24996,
+        "gasto": 1359.78,
+        "impressions": 24997,
         "clicks": 449,
-        "freq_x_gasto": 1970.9377
+        "freq_x_gasto": 1971.031
       },
       "Nicolas Romero": {
         "leads": 16,
         "gasto": 1247.34,
-        "impressions": 35096,
+        "impressions": 35101,
         "clicks": 520,
-        "freq_x_gasto": 1763.2673
+        "freq_x_gasto": 1763.5192
       },
       "Ajusco": {
         "leads": 33,
         "gasto": 533.17,
-        "impressions": 31816,
+        "impressions": 31817,
         "clicks": 398,
-        "freq_x_gasto": 1888.9891,
+        "freq_x_gasto": 1889.0653,
         "gasto_compl": 1037.85
       },
       "Cuautla": {
         "leads": 15,
         "gasto": 648.82,
-        "impressions": 22878,
+        "impressions": 22879,
         "clicks": 329,
-        "freq_x_gasto": 945.6396
+        "freq_x_gasto": 945.6811
       },
       "Lindavista": {
         "leads": 24,
@@ -35742,231 +35742,231 @@ MESES_DATA["2026-12"] = {
         "leads": 111,
         "gasto": 0.0,
         "gasto_compl": 3783.56,
-        "impressions": 194340,
+        "impressions": 194368,
         "clicks": 2737,
-        "freq_x_gasto": 4271.5049
+        "freq_x_gasto": 4270.9602
       },
       "Taller Baile": {
         "leads": 99,
         "gasto": 474.01,
-        "impressions": 14432,
+        "impressions": 14436,
         "clicks": 735,
-        "freq_x_gasto": 540.7838
+        "freq_x_gasto": 540.9336
       },
       "Consulta Gerontologia": {
         "leads": 24,
-        "gasto": 900.72,
-        "impressions": 10594,
+        "gasto": 900.76,
+        "impressions": 10596,
         "clicks": 466,
-        "freq_x_gasto": 1048.2507
+        "freq_x_gasto": 1048.4954
       },
       "Otros Gerontología": {
         "leads": 32,
         "gasto": 927.02,
-        "impressions": 12239,
+        "impressions": 12240,
         "clicks": 503,
-        "freq_x_gasto": 1229.0402
+        "freq_x_gasto": 1229.1677
       }
     },
     "2026-12-27": {
       "Plaza Neza": {
         "leads": 39,
-        "gasto": 2296.03,
-        "impressions": 76958,
-        "clicks": 972,
-        "freq_x_gasto": 2746.669
+        "gasto": 2345.46,
+        "impressions": 78849,
+        "clicks": 996,
+        "freq_x_gasto": 2813.7787
       },
       "Neza": {
         "leads": 13,
-        "gasto": 639.07,
-        "impressions": 23812,
-        "clicks": 392,
-        "freq_x_gasto": 741.72,
-        "gasto_compl": 43.15
+        "gasto": 658.81,
+        "impressions": 24407,
+        "clicks": 411,
+        "freq_x_gasto": 759.5825,
+        "gasto_compl": 45.11
       },
       "Balbuena": {
-        "leads": 73,
-        "gasto": 2793.68,
-        "impressions": 78155,
-        "clicks": 1120,
-        "freq_x_gasto": 4003.6213,
-        "gasto_compl": 882.34
+        "leads": 75,
+        "gasto": 2870.78,
+        "impressions": 80124,
+        "clicks": 1149,
+        "freq_x_gasto": 4099.9139,
+        "gasto_compl": 899.91
       },
       "Mixquiahuala": {
-        "leads": 23,
-        "gasto": 1088.32,
-        "impressions": 46318,
-        "clicks": 601,
-        "freq_x_gasto": 1267.5283
+        "leads": 24,
+        "gasto": 1106.09,
+        "impressions": 47191,
+        "clicks": 612,
+        "freq_x_gasto": 1291.332
       },
       "Chalco": {
-        "leads": 47,
-        "gasto": 2010.69,
-        "impressions": 114908,
-        "clicks": 1885,
-        "freq_x_gasto": 4332.612,
-        "gasto_compl": 1640.36
+        "leads": 48,
+        "gasto": 2063.62,
+        "impressions": 117551,
+        "clicks": 1931,
+        "freq_x_gasto": 4412.7763,
+        "gasto_compl": 1676.67
       },
       "Coacalco": {
-        "leads": 50,
-        "gasto": 2426.71,
-        "impressions": 89570,
-        "clicks": 1323,
-        "freq_x_gasto": 3589.0339,
-        "gasto_compl": 745.81
+        "leads": 51,
+        "gasto": 2490.15,
+        "impressions": 91862,
+        "clicks": 1361,
+        "freq_x_gasto": 3674.7475,
+        "gasto_compl": 755.88
       },
       "Tlahuac": {
         "leads": 13,
-        "gasto": 362.13,
-        "impressions": 35057,
-        "clicks": 436,
-        "freq_x_gasto": 1295.8929,
-        "gasto_compl": 773.11
+        "gasto": 369.92,
+        "impressions": 35958,
+        "clicks": 442,
+        "freq_x_gasto": 1331.8334,
+        "gasto_compl": 793.0
       },
       "Milpa Alta": {
         "leads": 5,
-        "gasto": 406.91,
-        "impressions": 17034,
-        "clicks": 242,
-        "freq_x_gasto": 556.3375,
-        "gasto_compl": 74.47
+        "gasto": 415.08,
+        "impressions": 17449,
+        "clicks": 247,
+        "freq_x_gasto": 568.2261,
+        "gasto_compl": 77.14
       },
       "Ecatepec": {
         "leads": 29,
-        "gasto": 1111.27,
-        "impressions": 47163,
-        "clicks": 623,
-        "freq_x_gasto": 1544.5086,
-        "gasto_compl": 283.2
+        "gasto": 1140.61,
+        "impressions": 48357,
+        "clicks": 644,
+        "freq_x_gasto": 1601.5984,
+        "gasto_compl": 288.36
       },
       "La Moderna": {
         "leads": 25,
-        "gasto": 605.57,
-        "impressions": 17841,
-        "clicks": 356,
-        "freq_x_gasto": 655.7384
+        "gasto": 619.49,
+        "impressions": 18238,
+        "clicks": 363,
+        "freq_x_gasto": 664.1387
       },
       "Pachuca": {
-        "leads": 29,
-        "gasto": 954.12,
-        "impressions": 41288,
-        "clicks": 667,
-        "freq_x_gasto": 1636.8949,
-        "gasto_compl": 416.9
+        "leads": 30,
+        "gasto": 972.74,
+        "impressions": 41931,
+        "clicks": 680,
+        "freq_x_gasto": 1665.625,
+        "gasto_compl": 422.42
       },
       "Claveria": {
         "leads": 16,
-        "gasto": 689.0,
-        "impressions": 14564,
-        "clicks": 271,
-        "freq_x_gasto": 788.3256
+        "gasto": 705.43,
+        "impressions": 14908,
+        "clicks": 280,
+        "freq_x_gasto": 811.7757
       },
       "Valle Dorado": {
-        "leads": 25,
-        "gasto": 1155.1,
-        "impressions": 24897,
-        "clicks": 354,
-        "freq_x_gasto": 1423.2669
+        "leads": 26,
+        "gasto": 1170.96,
+        "impressions": 25235,
+        "clicks": 362,
+        "freq_x_gasto": 1446.8581
       },
       "Satelite": {
         "leads": 20,
-        "gasto": 1221.94,
-        "impressions": 23923,
-        "clicks": 387,
-        "freq_x_gasto": 1605.1208
+        "gasto": 1242.22,
+        "impressions": 24361,
+        "clicks": 392,
+        "freq_x_gasto": 1637.8932
       },
       "San Juan del Rio": {
         "leads": 18,
-        "gasto": 1818.2,
-        "impressions": 51068,
-        "clicks": 610,
-        "freq_x_gasto": 2604.686
+        "gasto": 1852.78,
+        "impressions": 52381,
+        "clicks": 622,
+        "freq_x_gasto": 2667.54
       },
       "Queretaro": {
-        "leads": 40,
-        "gasto": 1005.0,
-        "impressions": 23331,
-        "clicks": 351,
-        "freq_x_gasto": 1189.2105
+        "leads": 41,
+        "gasto": 1029.45,
+        "impressions": 23999,
+        "clicks": 363,
+        "freq_x_gasto": 1223.1791
       },
       "Tepeyac": {
-        "leads": 37,
-        "gasto": 1795.54,
-        "impressions": 41476,
-        "clicks": 603,
-        "freq_x_gasto": 2121.8255
+        "leads": 39,
+        "gasto": 1820.22,
+        "impressions": 42282,
+        "clicks": 619,
+        "freq_x_gasto": 2159.7456
       },
       "Xochimilco": {
-        "leads": 24,
-        "gasto": 1008.55,
-        "impressions": 25799,
-        "clicks": 451,
-        "freq_x_gasto": 1227.5708
+        "leads": 25,
+        "gasto": 1028.71,
+        "impressions": 26354,
+        "clicks": 461,
+        "freq_x_gasto": 1262.8393
       },
       "Cuautitlan": {
-        "leads": 36,
-        "gasto": 952.35,
-        "impressions": 25750,
-        "clicks": 450,
-        "freq_x_gasto": 1225.4764
+        "leads": 37,
+        "gasto": 969.28,
+        "impressions": 26144,
+        "clicks": 456,
+        "freq_x_gasto": 1252.6994
       },
       "Nicolas Romero": {
         "leads": 20,
-        "gasto": 1087.55,
-        "impressions": 41764,
-        "clicks": 553,
-        "freq_x_gasto": 1413.5137
+        "gasto": 1098.35,
+        "impressions": 42196,
+        "clicks": 564,
+        "freq_x_gasto": 1434.3276
       },
       "Ajusco": {
-        "leads": 24,
-        "gasto": 320.8,
-        "impressions": 22920,
-        "clicks": 301,
-        "freq_x_gasto": 982.9355,
-        "gasto_compl": 533.66
+        "leads": 25,
+        "gasto": 331.65,
+        "impressions": 23336,
+        "clicks": 308,
+        "freq_x_gasto": 1000.9088,
+        "gasto_compl": 543.78
       },
       "Cuautla": {
         "leads": 17,
-        "gasto": 453.91,
-        "impressions": 19949,
-        "clicks": 310,
-        "freq_x_gasto": 613.4857
+        "gasto": 467.74,
+        "impressions": 20372,
+        "clicks": 318,
+        "freq_x_gasto": 639.3024
       },
       "Lindavista": {
         "leads": 11,
-        "gasto": 705.36,
-        "impressions": 17506,
-        "clicks": 295,
-        "freq_x_gasto": 807.3776
+        "gasto": 721.23,
+        "impressions": 17933,
+        "clicks": 302,
+        "freq_x_gasto": 826.0723
       },
       "Promociones": {
         "leads": 31,
         "gasto": 0.0,
-        "gasto_compl": 1790.29,
-        "impressions": 105526,
-        "clicks": 1410,
-        "freq_x_gasto": 1944.4555
+        "gasto_compl": 1842.17,
+        "impressions": 107648,
+        "clicks": 1437,
+        "freq_x_gasto": 1988.0841
       },
       "Taller Baile": {
-        "leads": 59,
-        "gasto": 249.4,
-        "impressions": 7265,
-        "clicks": 390,
-        "freq_x_gasto": 286.1935
+        "leads": 62,
+        "gasto": 257.43,
+        "impressions": 7482,
+        "clicks": 400,
+        "freq_x_gasto": 295.9119
       },
       "Consulta Gerontologia": {
-        "leads": 24,
-        "gasto": 440.9,
-        "impressions": 9183,
-        "clicks": 310,
-        "freq_x_gasto": 474.3745
+        "leads": 25,
+        "gasto": 450.88,
+        "impressions": 9296,
+        "clicks": 315,
+        "freq_x_gasto": 484.7208
       },
       "Otros Gerontología": {
-        "leads": 17,
-        "gasto": 503.9,
-        "impressions": 8299,
-        "clicks": 348,
-        "freq_x_gasto": 646.6738
+        "leads": 18,
+        "gasto": 515.49,
+        "impressions": 8497,
+        "clicks": 358,
+        "freq_x_gasto": 663.235
       }
     }
   },
@@ -36636,39 +36636,39 @@ MESES_DATA["2026-12"] = {
       }
     },
     "2026-12-27": {
-      "gasto": 1790.29,
+      "gasto": 1841.61,
       "leads": 31,
       "campanas": {
         "🟡 Pauta Organico 1.0": {
-          "gasto": 571.56,
+          "gasto": 599.35,
           "leads": 23
         },
         "🟡 Pauta Organico 2.0": {
-          "gasto": 390.47,
+          "gasto": 403.25,
           "leads": 7
         },
         "🟡 THRUPLAY VOLVER A MOVERME (FER 8299)": {
-          "gasto": 145.39,
+          "gasto": 147.71,
           "leads": 0
         },
         "🟡 THRUPLAY MOLESTIAS (FER 8299)": {
-          "gasto": 142.97,
+          "gasto": 144.46,
           "leads": 1
         },
         "🟡 THRUPLAY PRIMERA VALORACIÓN 1 (FER 8299)": {
-          "gasto": 124.31,
+          "gasto": 126.24,
           "leads": 0
         },
         "🟡 THRUPLAY PRIMERA VALORACIÓN 2 (FER 8299)": {
-          "gasto": 138.92,
+          "gasto": 140.74,
           "leads": 0
         },
         "🟡 THRUPLAY QUIROPRÁCTICA AJUSTE (FER 8299)": {
-          "gasto": 138.65,
+          "gasto": 140.22,
           "leads": 0
         },
         "🟡 THRUPLAY SEÑOR JUAN (FER 8299)": {
-          "gasto": 138.02,
+          "gasto": 139.64,
           "leads": 0
         }
       }
@@ -36676,27 +36676,27 @@ MESES_DATA["2026-12"] = {
   },
   "gerontologia": {
     "Consulta Gerontologia": {
-      "leads_mes": 1444,
-      "gasto_mes": 22428.91,
+      "leads_mes": 1445,
+      "gasto_mes": 22438.93,
       "cpl": 15.53,
       "agendadas": 103,
       "asistidas": 43,
       "meta_cc": 0,
-      "cpa": 521.6
+      "cpa": 521.84
     },
     "Taller Baile": {
-      "leads_mes": 2565,
-      "gasto_mes": 14702.54,
+      "leads_mes": 2568,
+      "gasto_mes": 14710.57,
       "cpl": 5.73,
       "agendadas": 236,
       "asistidas": 71,
       "meta_cc": 0,
-      "cpa": 207.08
+      "cpa": 207.19
     },
     "Otros Gerontología": {
-      "leads_mes": 586,
-      "gasto_mes": 12291.75,
-      "cpl": 20.98,
+      "leads_mes": 587,
+      "gasto_mes": 12303.34,
+      "cpl": 20.96,
       "agendadas": 0,
       "asistidas": 0,
       "meta_cc": 0,
@@ -36909,7 +36909,7 @@ MESES_DATA["2026-12"] = {
     "Ajusco": 1380.85,
     "Promociones 2": 978.51,
     "Claveria": 1006.33,
-    "Valle Dorado": 1243.81,
+    "Valle Dorado": 0.0,
     "Satelite": 1358.43,
     "San Juan del Rio": 1597.74,
     "Queretaro": 1057.12,
@@ -36921,20 +36921,20 @@ MESES_DATA["2026-12"] = {
     "Lindavista": 1352.85
   },
   "gasto_cuentas": {
-    "Laura": 592557.75,
-    "Promociones": 458440.49,
-    "Gerontología": 49430.22
+    "Laura": 592933.2,
+    "Promociones": 458596.18,
+    "Gerontología": 49463.25
   },
   "promociones_organico": {
     "🟡 Pauta Organico 1.0": {
       "leads": 1908,
-      "gasto": 55378.42,
-      "cpl": 29.02
+      "gasto": 55403.47,
+      "cpl": 29.04
     },
     "🟡 Pauta Organico 2.0": {
       "leads": 1193,
-      "gasto": 36797.85,
-      "cpl": 30.84
+      "gasto": 36809.6,
+      "cpl": 30.85
     }
   },
   "reclutamiento": {
