@@ -1408,6 +1408,40 @@ html[data-modo="noche"] .sum-row td{background:rgba(63,122,137,.18)!important;co
 @media (max-width:760px){.sub-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px 14px;padding:2px 4px}
   .sub-tabs::-webkit-scrollbar{display:none}}
 </style>
+<style id="resumen-28dic-css">
+/* 28-dic-2026: «Lo importante hoy» arriba del Resumen */
+.alertas-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:10px;margin-bottom:24px}
+.alertas-top .alert-item{margin:0}
+.alerta-ir{margin-top:7px;background:none;border:0;padding:0;font:inherit;font-size:12px;font-weight:700;color:var(--acento,#3F7A89);cursor:pointer}
+html[data-modo="dia"] .alerta-ir{color:#3F7A89}
+.alerta-ir:hover{text-decoration:underline}
+/* 28-dic-2026 (usuario: «optimiza que se vea bien todo en el celular») */
+@media (max-width:760px){
+  /* las alertas importantes se deslizan de lado en vez de ocupar toda la pantalla */
+  .alertas-top{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:2px 2px 8px;margin:0 -12px 20px;padding-left:12px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .alertas-top::-webkit-scrollbar{display:none}
+  .alertas-top .alert-item{flex:0 0 84%;scroll-snap-align:start}
+  .alertas-top .alert-item:hover{transform:none}
+  /* gráficas de costo y desgloses de gasto a una columna (la regla general las partía en dos de 140 px) */
+  #costosGrid,.charts-row[style]{grid-template-columns:minmax(0,1fr)!important}
+  #costosCard .toggle-btn{padding:6px 11px!important;font-size:11.5px!important}
+  #costosCard select{max-width:100%}
+  .aud-filters select,.aud-filters input{max-width:100%;min-width:0}
+  #geroSedesCard{padding:14px!important}
+  #gastoCuentasSec .chart-card{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #gastoCuentasSec table{font-size:11.5px}
+  #gastoCuentasSec th,#gastoCuentasSec td{padding-left:6px!important;padding-right:6px!important}
+  .sub-tabs{margin-bottom:12px}
+  /* desglose de gasto por sede/franquicia: el CPL se salía de la tarjeta */
+  #gastoSedesDetalle>div>div:first-child,#gastoFranqDetalle>div>div:first-child{min-width:92px!important;font-size:11.5px!important}
+  #gastoSedesDetalle>div>div:nth-child(3),#gastoFranqDetalle>div>div:nth-child(3){min-width:76px!important;font-size:11.5px!important}
+  #gastoSedesDetalle>div>div:nth-child(4),#gastoFranqDetalle>div>div:nth-child(4){min-width:40px!important}
+  #gastoSedesDetalle>div,#gastoFranqDetalle>div{gap:6px!important}
+  /* las parejas lado a lado (hoy, ayer, desgloses) van una debajo de otra */
+  #hoyGrid,[style*="grid-template-columns:1fr 1fr"],[style*="grid-template-columns: 1fr 1fr"]{grid-template-columns:minmax(0,1fr)!important}
+}
+</style>
 </head>
 <body>
 
@@ -1529,6 +1563,7 @@ body:not(.unlocked) #login{display:flex}
 
 <!-- RESUMEN -->
 <div id="tab-resumen" class="tab-panel active">
+  <div id="alertasTop" style="display:none"></div>
   <div class="kpi-row" id="kpiRow"></div>
   <div class="kpi-row" id="kpiRowCplCpa" style="margin-top:-12px;grid-template-columns:repeat(6,minmax(150px,1fr))"></div>
   <div id="geroCpaDetalle"></div>
@@ -1540,14 +1575,16 @@ body:not(.unlocked) #login{display:flex}
       <div class="chart-title">¿Cómo va el costo? CPL y CPA</div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
         <select class="filter-select" id="costosClinica" onchange="renderCostos()"></select>
+        <select class="filter-select" id="costosMes" onchange="renderCostos()" style="display:none" aria-label="Mes"></select>
         <button class="toggle-btn active" onclick="setCostosVista('mes',this)">Por mes</button>
         <button class="toggle-btn" onclick="setCostosVista('semana',this)">Semanas del mes</button>
+        <button class="toggle-btn" onclick="setCostosVista('dia',this)">Por día</button>
       </div>
     </div>
     <div id="costosNota" style="font-size:11.5px;color:var(--text3);margin-bottom:12px;line-height:1.55"></div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
-      <div><div class="kpi-label" style="margin-bottom:6px">CPL · costo por chat</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpl"></canvas></div></div>
-      <div><div class="kpi-label" style="margin-bottom:6px">CPA · costo por paciente que llegó</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpa"></canvas></div></div>
+    <div id="costosGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
+      <div><div class="kpi-label" id="costosTit1" style="margin-bottom:6px">CPL · costo por chat</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpl"></canvas></div></div>
+      <div><div class="kpi-label" id="costosTit2" style="margin-bottom:6px">CPA · costo por paciente que llegó</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpa"></canvas></div></div>
     </div>
   </div>
   <div class="charts-row">
@@ -1589,7 +1626,7 @@ body:not(.unlocked) #login{display:flex}
       <span id="hoySub" style="font-size:11px;color:var(--text3)"></span>
     </div>
     <div id="hoyKpis" style="margin-bottom:14px"></div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+    <div id="hoyGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
       <div class="chart-card" style="padding:16px">
         <div style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px">🏥 Sedes</div>
         <div id="hoySedes"></div>
@@ -2091,6 +2128,13 @@ body:not(.unlocked) #login{display:flex}
       <div id="geroOtrosCard"></div>
       <div style="font-size:10.5px;color:var(--text3);margin-top:8px">Club Gerontología, sesiones sueltas, evaluaciones — sin categoría propia todavía.</div>
     </div>
+  </div>
+
+  <!-- 28-dic-2026: Gero por sede (renderGeroSedes) -->
+  <div class="chart-card" id="geroSedesCard" style="margin-bottom:24px;display:none">
+    <div class="chart-title" style="font-size:14px;font-weight:700;margin-bottom:6px">📍 Gero por sede</div>
+    <div id="geroSedesNota" style="font-size:11.5px;color:var(--text3);margin-bottom:12px;line-height:1.55"></div>
+    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table id="geroSedesTabla" style="width:100%;min-width:640px"></table></div>
   </div>
 
   <div class="table-wrap">
@@ -2976,7 +3020,7 @@ function setCostosVista(v, btn) {
 function costosLlenarSelector() {
   var sel = document.getElementById('costosClinica'); if (!sel || !DATA) return;
   var actual = sel.value;
-  var h = '<option value="">Sedes y Franquicias</option><optgroup label="Sedes">';
+  var h = '<option value="">Sedes y Franquicias</option><option value="g:sedes">Solo Sedes</option><option value="g:franquicias">Solo Franquicias</option><optgroup label="Sedes">';
   listaSedes().forEach(function(x){ h += '<option value="s:' + x + '">' + x + '</option>'; });
   h += '</optgroup><optgroup label="Franquicias">';
   Object.keys(DATA.franquicias || {}).sort().forEach(function(x){ h += '<option value="f:' + x + '">' + x + '</option>'; });
@@ -2993,6 +3037,8 @@ function costosClinicaMes(M, nombre) {
   return v ? {g: v.gasto_mes || 0, l: v.leads_mes || 0, a: v.asistidas || 0} : null;
 }
 function costosQuienes(sel) {
+  if (sel === 'g:sedes') return [{q: 'sedes', nombre: 'Sedes', color: '#3F7A89'}];
+  if (sel === 'g:franquicias') return [{q: 'franquicias', nombre: 'Franquicias', color: '#A7BA8D'}];
   return sel ? [{q: sel, nombre: sel.slice(2), color: sel[0] === 's' ? '#3F7A89' : '#A7BA8D'}]
              : [{q: 'sedes', nombre: 'Sedes', color: '#3F7A89'}, {q: 'franquicias', nombre: 'Franquicias', color: '#A7BA8D'}];
 }
@@ -3075,25 +3121,97 @@ function costosPorSemana(sel) {
   if (!hayAsist) nota += ' <b>El CPA por semana solo está para el mes en curso y aparece desde la próxima actualización.</b>';
   return {labels: labels, cpl: cpl, cpa: cpa, nota: nota};
 }
-function costosChart(id, labels, series) {
+// 28-dic-2026 (usuario: «lo del costo por lead que se vea … por día por mes histórico … entrega de leads»):
+// vista «Por día»: CPL y chats de cada día del mes que se elija, con el mes anterior punteado para comparar.
+function costosMesesLista() {
+  return (window.MESES_DISPONIBLES || []).filter(function(k){ return window.MESES_DATA && MESES_DATA[k]; }).sort();
+}
+function costosMesCorto(k) { return costosMesNombre(+k.slice(5, 7) - 1).slice(0, 3).toLowerCase(); }
+// {día: [gasto, chats]} de un mes. Las cuentas diarias de Sedes no traen Promociones: se reparte en proporción,
+// así que los días suman lo mismo que el mes (gasto_mes / leads_mes). Sin el día de hoy (va a medias).
+function costosDiasMes(M, k, Q) {
+  var dS = M.diario_sedes || {}, dF = M.diario_franquicias || {}, dC = M.diario_por_clinica || {};
+  var act = (M.actualizado || '').split(' ')[0].split('/');
+  var hoyISO = act.length === 3 ? act[2] + '-' + act[1] + '-' + act[0] : '';
+  function gl(f) {
+    if (Q.q === 'sedes') { var v = dS[f] || {}; return [v.gasto || 0, v.leads || 0]; }
+    if (Q.q === 'franquicias') { var t = [0, 0]; Object.keys(dF[f] || {}).forEach(function(c){ var x = dF[f][c] || {}; t[0] += x.gasto || 0; t[1] += x.leads || 0; }); return t; }
+    var n = Q.q.slice(2), y = (Q.q[0] === 's' ? (dC[f] || {})[n] : (dF[f] || {})[n]) || {};
+    return [y.gasto || 0, y.leads || 0];
+  }
+  var fechas = Object.keys(dS).concat(Object.keys(dF)).filter(function(f, i, a){ return a.indexOf(f) === i && f.slice(0, 7) === k; }).sort();
+  var sg = 0, sl = 0; fechas.forEach(function(f){ var x = gl(f); sg += x[0]; sl += x[1]; });
+  var tot = (Q.q === 'sedes' || Q.q === 'franquicias') ? costosGrupoMes(M, Q.q) : (costosClinicaMes(M, Q.nombre) || {g: 0, l: 0});
+  var kg = sg > 0 && tot.g > 0 ? tot.g / sg : 1, kl = sl > 0 && tot.l > 0 ? tot.l / sl : 1, out = {};
+  fechas.forEach(function(f){ if (hoyISO && f >= hoyISO) return; var x = gl(f); out[+f.slice(8, 10)] = [x[0] * kg, x[1] * kl]; });
+  return out;
+}
+function costosPorDia(sel) {
+  var lista = costosMesesLista(), selM = document.getElementById('costosMes');
+  var k = (selM && selM.value) || (DATA.fecha_ayer || '').slice(0, 7);
+  if (lista.indexOf(k) === -1) k = lista[lista.length - 1];
+  var i = lista.indexOf(k), kPrev = i > 0 ? lista[i - 1] : null;
+  var nd = new Date(+k.slice(0, 4), +k.slice(5, 7), 0).getDate(), labels = [];
+  for (var d = 1; d <= nd; d++) labels.push(String(d));
+  var Qs = costosQuienes(sel), cpl = [], chats = [], resumen = [];
+  var $ = function(n){ return '$' + Math.round(n).toLocaleString('es-MX'); };
+  Qs.forEach(function(Q) {
+    var D = costosDiasMes(MESES_DATA[k], k, Q), uno = Qs.length === 1;
+    var nom = uno ? costosMesNombre(+k.slice(5, 7) - 1) : Q.nombre;
+    cpl.push({nombre: nom, color: Q.color, datos: labels.map(function(x){ var v = D[+x]; return v && v[1] > 0 ? v[0] / v[1] : null; })});
+    chats.push({nombre: nom, color: Q.color, datos: labels.map(function(x){ var v = D[+x]; return v ? Math.round(v[1]) : null; })});
+    if (uno && kPrev) {
+      var P = costosDiasMes(MESES_DATA[kPrev], kPrev, Q), np = costosMesNombre(+kPrev.slice(5, 7) - 1);
+      cpl.push({nombre: np, color: Q.color, guion: true, datos: labels.map(function(x){ var v = P[+x]; return v && v[1] > 0 ? v[0] / v[1] : null; })});
+      chats.push({nombre: np, color: Q.color, guion: true, datos: labels.map(function(x){ var v = P[+x]; return v ? Math.round(v[1]) : null; })});
+    }
+    // Resumen del mes: chats, CPL y el mejor y el peor día (sin días casi vacíos, que dan CPL raros)
+    var dias = Object.keys(D).map(Number), tg = 0, tl = 0;
+    dias.forEach(function(x){ tg += D[x][0]; tl += D[x][1]; });
+    if (!tl) return;
+    var prom = tl / dias.length, buenos = dias.filter(function(x){ return D[x][1] >= prom * 0.35; });
+    buenos.sort(function(a, b){ return D[a][0] / D[a][1] - D[b][0] / D[b][1]; });
+    var t = '<b>' + Q.nombre + '</b>: ' + Math.round(tl).toLocaleString('es-MX') + ' chats en ' + dias.length + ' días (' + Math.round(prom).toLocaleString('es-MX') + ' al día), CPL ' + $(tg / tl);
+    if (buenos.length > 2) { var b = buenos[0], w = buenos[buenos.length - 1];
+      t += '; el día más barato fue el ' + b + ' (' + $(D[b][0] / D[b][1]) + ') y el más caro el ' + w + ' (' + $(D[w][0] / D[w][1]) + ')'; }
+    resumen.push(t + '.');
+  });
+  var nota = resumen.join(' ') + ' Cada punto es un día' + (k === lista[lista.length - 1] ? ' ya cerrado (hoy no cuenta porque va a medias)' : '') + '.'
+    + ' Lo de Promociones se reparte entre los días en proporción, así que el mes suma lo mismo que en «Por mes».';
+  nota += Qs.length === 1 ? (kPrev ? ' La línea punteada es ' + costosMesNombre(+kPrev.slice(5, 7) - 1).toLowerCase() + ', el mismo día del mes.' : '')
+                          : ' Elige «Solo Sedes», «Solo Franquicias» o una clínica para compararlo con el mes anterior.';
+  return {labels: labels, cpl: cpl, chats: chats, nota: nota};
+}
+function costosChart(id, labels, series, opt) {
+  opt = opt || {};
   var el = document.getElementById(id); if (!el) return;
   if (chartInst[id]) chartInst[id].destroy();
+  var muchos = labels.length > 16;
+  var dinero = function(v){ return '$' + Math.round(v).toLocaleString('es-MX'); };
   chartInst[id] = new Chart(el.getContext('2d'), {
-    type: 'line',
+    type: opt.barras ? 'bar' : 'line',
     data: {labels: labels, datasets: series.map(function(s) {
-      return {label: s.nombre, data: s.datos, borderColor: s.color, backgroundColor: s.color, pointBackgroundColor: s.color,
-              pointRadius: 4, pointHoverRadius: 6, borderWidth: 2.5, tension: 0.3, spanGaps: true, fill: false};
+      var c = s.guion ? s.color + '99' : s.color;
+      if (opt.barras && !s.guion) return {type: 'bar', label: s.nombre, data: s.datos, backgroundColor: s.color + 'CC',
+        borderRadius: 3, maxBarThickness: 16, order: 2};
+      return {type: 'line', label: s.nombre, data: s.datos, borderColor: c, backgroundColor: c, pointBackgroundColor: c,
+              pointRadius: s.guion ? 0 : (muchos ? 2 : 4), pointHoverRadius: 5, borderWidth: s.guion ? 1.6 : (muchos ? 2 : 2.5),
+              borderDash: s.guion ? [5, 4] : [], tension: 0.3, spanGaps: true, fill: false, order: 1};
     })},
     options: {responsive: true, maintainAspectRatio: false, animation: false,
       interaction: {mode: 'index', intersect: false},
       plugins: {
         legend: {display: series.length > 1, labels: {color: '#6B7480', font: {size: 11}, boxWidth: 12}},
         tooltip: {backgroundColor: 'rgba(5,13,20,0.92)', titleColor: '#6B7480', bodyColor: '#E3EEF0', padding: 10, cornerRadius: 8,
-          callbacks: {label: function(c){ return '  ' + c.dataset.label + ': ' + (c.raw == null ? 'sin dato' : '$' + Math.round(c.raw).toLocaleString('es-MX')); }}}
+          callbacks: {
+            title: function(it){ return muchos && it.length ? 'Día ' + it[0].label : (it[0] ? it[0].label : ''); },
+            label: function(c){ return '  ' + c.dataset.label + ': ' + (c.raw == null ? 'sin dato'
+              : opt.conteo ? Math.round(c.raw).toLocaleString('es-MX') + ' chats' : dinero(c.raw)); }}}
       },
       scales: {
-        x: {ticks: {color: '#6B7480', font: {size: 10}}, grid: {display: false}},
-        y: {ticks: {color: '#6B7480', font: {size: 10}, callback: function(v){ return '$' + Number(v).toLocaleString('es-MX'); }}, grid: {color: 'rgba(63,122,137,0.08)'}}
+        x: {ticks: {color: '#6B7480', font: {size: 10}, autoSkip: true, maxRotation: 0}, grid: {display: false}},
+        y: {beginAtZero: !!opt.barras, ticks: {color: '#6B7480', font: {size: 10},
+            callback: function(v){ return opt.conteo ? Number(v).toLocaleString('es-MX') : dinero(v); }}, grid: {color: 'rgba(63,122,137,0.08)'}}
       }
     }
   });
@@ -3102,10 +3220,155 @@ function renderCostos() {
   if (!DATA || !document.getElementById('chartCostosCpl')) return;
   var selEl = document.getElementById('costosClinica');
   if (selEl && !selEl.options.length) costosLlenarSelector();
-  var r = (typeof costosVista !== 'undefined' && costosVista === 'semana') ? costosPorSemana(selEl ? selEl.value : '') : costosPorMes(selEl ? selEl.value : '');
-  costosChart('chartCostosCpl', r.labels, r.cpl);
-  costosChart('chartCostosCpa', r.labels, r.cpa);
+  var v = typeof costosVista !== 'undefined' ? costosVista : 'mes', sel = selEl ? selEl.value : '';
+  var selM = document.getElementById('costosMes');
+  if (selM) {
+    selM.style.display = v === 'dia' ? '' : 'none';
+    if (!selM.options.length) {
+      var L = costosMesesLista(), ult = L[L.length - 1];
+      selM.innerHTML = L.slice().reverse().map(function(k){ return '<option value="' + k + '">' + costosMesNombre(+k.slice(5, 7) - 1) + ' ' + k.slice(0, 4) + (k === ult ? ' (a hoy)' : '') + '</option>'; }).join('');
+      var mAct = (DATA.fecha_ayer || '').slice(0, 7); if (L.indexOf(mAct) !== -1) selM.value = mAct;
+    }
+  }
+  var t1 = document.getElementById('costosTit1'), t2 = document.getElementById('costosTit2'), r;
+  if (v === 'dia') {
+    r = costosPorDia(sel);
+    if (t1) t1.textContent = 'CPL por día · costo por chat';
+    if (t2) t2.textContent = 'Chats por día · entrega de leads';
+    costosChart('chartCostosCpl', r.labels, r.cpl);
+    costosChart('chartCostosCpa', r.labels, r.chats, {barras: true, conteo: true});
+  } else {
+    r = v === 'semana' ? costosPorSemana(sel) : costosPorMes(sel);
+    if (t1) t1.textContent = 'CPL · costo por chat';
+    if (t2) t2.textContent = 'CPA · costo por paciente que llegó';
+    costosChart('chartCostosCpl', r.labels, r.cpl);
+    costosChart('chartCostosCpa', r.labels, r.cpa);
+  }
   var n = document.getElementById('costosNota'); if (n) n.innerHTML = r.nota;
+}
+
+// 28-dic-2026 (usuario: «que las alertas importantes se vean en la pestaña de resumen»): «Lo importante hoy»,
+// arriba del Resumen: meta de Sedes y Franquicias, clínicas atrasadas, gasto contra tope, CPL de la semana,
+// anuncios cansados y Gero sin citas. Solo del mes en curso; las alertas de siempre siguen abajo.
+function irA(id) {
+  var x = typeof grupoDeTab === 'function' ? grupoDeTab(id) : null;
+  var b = x ? document.querySelector('.nav-item[data-grupo="' + x.g + '"]')
+            : Array.prototype.find.call(document.querySelectorAll('.nav-item'), function(n){ return (n.getAttribute('onclick') || '').indexOf("switchTab('" + id + "'") !== -1; });
+  if (b) { switchTab(id, b); window.scrollTo({top: 0, behavior: 'smooth'}); }
+}
+function alertasImportantes() {
+  var A = [], mes = (DATA.fecha_ayer || '').slice(0, 7);
+  var PA = (window.PROY_ASIST && PROY_ASIST.mes === mes) ? PROY_ASIST : null;
+  var n0 = function(n){ return Math.round(n).toLocaleString('es-MX'); }, $ = function(n){ return '$' + n0(n); };
+  if (PA && PA.totales) {
+    var dr = Math.max(1, (PA.dias_mes || 30) - (PA.corte_dia || 0));
+    [['sedes', 'Sedes'], ['franquicias', 'Franquicias']].forEach(function(g) {
+      var t = PA.totales[g[0]]; if (!t || !t.meta) return;
+      var pct = Math.round(t.proy / t.meta * 100), falta = Math.max(0, t.meta - t.asistidas);
+      if (pct < 95) A.push({tipo: 'crit', icon: '🎯', peso: 200 - pct, ir: 'proyecciones',
+        titulo: g[1] + ': la proyección queda en ' + pct + ' % de la meta',
+        desc: 'Van ' + n0(t.asistidas) + ' pacientes y la proyección es ' + n0(t.proy) + ' contra una meta de ' + n0(t.meta) + '. Para llegar faltan ' + n0(falta) + ', unos ' + n0(falta / dr) + ' por día.'});
+      else if (pct < 100) A.push({tipo: 'warn', icon: '🎯', peso: 60, ir: 'proyecciones',
+        titulo: g[1] + ': casi en la meta (' + pct + ' %)', desc: 'Proyección de ' + n0(t.proy) + ' pacientes contra ' + n0(t.meta) + '. Faltan ' + n0(falta) + ', unos ' + n0(falta / dr) + ' por día.'});
+      else A.push({tipo: 'ok', icon: '🏆', peso: 10, ir: 'proyecciones',
+        titulo: g[1] + ': la proyección pasa la meta (' + pct + ' %)', desc: 'Van ' + n0(t.asistidas) + ' pacientes y la proyección es ' + n0(t.proy) + ' contra una meta de ' + n0(t.meta) + '.'});
+    });
+    var atras = Object.keys(PA.clinicas || {}).map(function(c){ var v = PA.clinicas[c]; return {n: c, pct: v.meta ? Math.round(v.proy / v.meta * 100) : 999}; })
+      .filter(function(x){ return x.pct < 80; }).sort(function(a, b){ return a.pct - b.pct; });
+    if (atras.length) A.push({tipo: 'crit', icon: '📉', peso: 90, ir: 'proyecciones',
+      titulo: atras.length + (atras.length === 1 ? ' clínica va' : ' clínicas van') + ' abajo del 80 % de su meta',
+      desc: atras.slice(0, 5).map(function(x){ return x.n + ' ' + x.pct + ' %'; }).join(' · ') + (atras.length > 5 ? ' y ' + (atras.length - 5) + ' más' : '') + ' (proyección contra meta).'});
+    var G = PA.gasto;
+    if (G && G.cap && G.proyeccion_fin_mes > G.cap * 1.01) A.push({tipo: 'warn', icon: '💸', peso: 70, ir: 'auditoria',
+      titulo: 'Al ritmo de hoy el gasto pasa el tope del mes',
+      desc: 'Proyección de ' + $(G.proyeccion_fin_mes) + ' contra un tope de ' + $(G.cap) + '. Para quedar en el tope alcanzan ' + $(G.margen_diario_disponible) + ' por día los últimos ' + G.dias_restantes + ' días (hoy se gastan ' + $(G.ritmo_diario_actual) + ').'});
+  }
+  // CPL de los últimos 7 días cerrados contra los 7 anteriores
+  if (DATA.diario_sedes && mes === costosMesesLista().slice(-1)[0]) {
+    [{q: 'sedes', nombre: 'Sedes'}, {q: 'franquicias', nombre: 'Franquicias'}].forEach(function(Q) {
+      var D = costosDiasMes(DATA, mes, Q), dias = Object.keys(D).map(Number).sort(function(a, b){ return a - b; });
+      if (dias.length < 14) return;
+      var s = function(arr){ var g = 0, l = 0; arr.forEach(function(d){ g += D[d][0]; l += D[d][1]; }); return l ? g / l : 0; };
+      var a = s(dias.slice(-7)), b = s(dias.slice(-14, -7)); if (!a || !b) return;
+      var cambio = Math.round((a / b - 1) * 100);
+      if (cambio >= 15) A.push({tipo: 'warn', icon: '📈', peso: 50 + cambio, ir: 'diario',
+        titulo: 'El CPL de ' + Q.nombre + ' subió ' + cambio + ' % en la última semana', desc: 'Últimos 7 días cerrados: ' + $(a) + ' por chat; la semana anterior: ' + $(b) + '.'});
+      else if (cambio <= -10) A.push({tipo: 'ok', icon: '📉', peso: 20, ir: 'diario',
+        titulo: 'El CPL de ' + Q.nombre + ' bajó ' + Math.abs(cambio) + ' % en la última semana', desc: 'Últimos 7 días cerrados: ' + $(a) + ' por chat; la semana anterior: ' + $(b) + '.'});
+    });
+  }
+  // Anuncios cansados (Fatiga)
+  if (window.FATIGA_DATA && (FATIGA_DATA.periodo || '').indexOf(mes) === 0) {
+    var dg = FATIGA_DATA.diagnostico || [];
+    var cre = dg.filter(function(x){ return x.veredicto === 'CAMBIAR CREATIVO'; }), pub = dg.filter(function(x){ return x.veredicto === 'RENOVAR PUBLICO'; });
+    if (cre.length + pub.length) {
+      var gas = cre.concat(pub).reduce(function(t, x){ return t + (x.gasto || 0); }, 0);
+      A.push({tipo: 'warn', icon: '🚦', peso: 40, ir: 'fatiga',
+        titulo: (cre.length + pub.length) + ' conjuntos de anuncios están cansados',
+        desc: cre.length + ' piden creativo nuevo y ' + pub.length + ' piden público nuevo; juntos llevan ' + $(gas) + ' este mes.'});
+    }
+  }
+  // Gero: sede con chats pero sin citas en el CC
+  var GS = DATA.gero_por_sede || {};
+  Object.keys(GS).forEach(function(s) {
+    var v = GS[s]; if (s === 'VARIAS SEDES' || s === 'OTRA SEDE' || v.agendadas == null) return;
+    if ((v.leads_mes || 0) >= 50 && !v.agendadas) A.push({tipo: 'warn', icon: '🧓', peso: 30, ir: 'gero',
+      titulo: 'Gero ' + s.charAt(0) + s.slice(1).toLowerCase() + ': hay chats pero ninguna cita',
+      desc: n0(v.leads_mes) + ' chats y ' + $(v.gasto_mes) + ' este mes, pero el CC no tiene citas de Gero en esa sede. Revisar dónde se están agendando.'});
+  });
+  var orden = {crit: 0, warn: 1, ok: 2};
+  return A.sort(function(a, b){ return (orden[a.tipo] - orden[b.tipo]) || (b.peso - a.peso); }).slice(0, 6);
+}
+function renderAlertasTop() {
+  var el = document.getElementById('alertasTop'); if (!el || !DATA) return;
+  var A = alertasImportantes();
+  if (!A.length) { el.innerHTML = ''; el.style.display = 'none'; return; }
+  el.style.display = '';
+  el.innerHTML = '<div class="sec-title" style="margin-bottom:12px">⚡ Lo importante hoy</div><div class="alertas-top">' + A.map(function(a) {
+    return '<div class="alert-item alert-' + a.tipo + '"><span class="alert-icon">' + a.icon + '</span><div style="flex:1;min-width:0">'
+      + '<div class="alert-title">' + a.titulo + '</div><div class="alert-desc">' + a.desc + '</div>'
+      + (a.ir ? '<button type="button" class="alerta-ir" onclick="irA(\'' + a.ir + '\')">Ver detalle →</button>' : '') + '</div></div>';
+  }).join('') + '</div>';
+}
+
+// 28-dic-2026 (usuario: «Sí, Gero por sede»): chats y gasto de Meta por sede, citas y pacientes de las agentes de Gero
+// por el «Local» del CC (DATA.gero_por_sede, lo arma actualizar_meta.py → _gero_por_sede).
+function renderGeroSedes() {
+  var card = document.getElementById('geroSedesCard'); if (!card) return;
+  var G = DATA && DATA.gero_por_sede;
+  if (!G || !Object.keys(G).length) { card.style.display = 'none'; return; }
+  card.style.display = '';
+  var orden = ['BALBUENA', 'COACALCO', 'NEZA', 'ECATEPEC'];
+  var nom = {BALBUENA: 'Balbuena', COACALCO: 'Coacalco', NEZA: 'Neza', ECATEPEC: 'Ecatepec', 'VARIAS SEDES': 'Varias sedes', 'OTRA SEDE': 'Otra sede'};
+  var claves = orden.filter(function(k){ return G[k]; }).concat(Object.keys(G).filter(function(k){ return orden.indexOf(k) === -1; }).sort());
+  var conCitas = claves.some(function(k){ return G[k].agendadas != null; });
+  var $ = function(n){ return '$' + Math.round(n).toLocaleString('es-MX'); }, n0 = function(n){ return Math.round(n).toLocaleString('es-MX'); };
+  var cpa = claves.filter(function(k){ return orden.indexOf(k) !== -1 && G[k].asistidas > 0; }).map(function(k){ return G[k].gasto_mes / G[k].asistidas; });
+  var mejor = cpa.length > 1 ? Math.min.apply(null, cpa) : null;
+  var T = {l: 0, g: 0, a: 0, s: 0}, sinCitas = [];
+  var filas = claves.map(function(k) {
+    var v = G[k], l = v.leads_mes || 0, g = v.gasto_mes || 0, sede = orden.indexOf(k) !== -1;
+    var ag = k === "VARIAS SEDES" ? null : v.agendadas, as = k === "VARIAS SEDES" ? null : v.asistidas;
+    T.l += l; T.g += g; T.a += ag || 0; T.s += as || 0;
+    if (sede && conCitas && l >= 50 && !ag) sinCitas.push(nom[k] || k);
+    var cp = as > 0 && sede ? g / as : null;
+    return '<tr><td style="font-weight:700">' + (nom[k] || k) + (k === 'VARIAS SEDES' ? '<div style="font-size:10.5px;font-weight:500;color:var(--text3)">videos y publicaciones de varias sedes</div>' : '') + '</td>'
+      + '<td>' + n0(l) + '</td><td>' + $(g) + '</td><td>' + (l ? $(g / l) : '—') + '</td>'
+      + (conCitas ? '<td>' + (ag == null ? '—' : n0(ag)) + '</td><td>' + (as == null ? '—' : n0(as)) + '</td>'
+        + '<td>' + (ag ? Math.round(as / ag * 100) + ' %' : '—') + '</td>'
+        + '<td style="font-weight:700">' + (cp == null ? '—' : $(cp) + (mejor != null && Math.abs(cp - mejor) < 0.5 ? ' <span style="font-size:10px;font-weight:700;color:var(--green)">★ el mejor</span>' : '')) + '</td>' : '')
+      + '</tr>';
+  }).join('');
+  var tot = '<tr class="sum-row"><td style="font-weight:800">Total</td><td>' + n0(T.l) + '</td><td>' + $(T.g) + '</td><td>' + (T.l ? $(T.g / T.l) : '—') + '</td>'
+    + (conCitas ? '<td>' + n0(T.a) + '</td><td>' + n0(T.s) + '</td><td>' + (T.a ? Math.round(T.s / T.a * 100) + ' %' : '—') + '</td><td style="font-weight:800">' + (T.s ? $(T.g / T.s) : '—') + '</td>' : '') + '</tr>';
+  document.getElementById('geroSedesTabla').innerHTML = '<thead><tr><th>Sede</th><th>Chats</th><th>Gasto</th><th>Costo por chat</th>'
+    + (conCitas ? '<th>Citas</th><th>Llegaron</th><th>% que llegó</th><th>Costo por paciente</th>' : '') + '</tr></thead><tbody>' + filas + tot + '</tbody>';
+  var f = document.getElementById('filtroGeroFecha');
+  var nota = 'Todo el mes' + (f && f.value ? ' (esta tabla no se parte por día)' : '') + '. Chats y gasto: Meta, por el conjunto de anuncios de cada sede. '
+    + (conCitas ? 'Citas y pacientes: las que crean las agentes de Gero en el CC, por la sede de la cita. El costo por paciente es el gasto de la sede entre los que llegaron.'
+                : 'Las citas por sede salen desde diciembre de 2026.');
+  if (sinCitas.length) nota += ' <b>' + sinCitas.join(' y ') + ' trae chats pero el CC no tiene citas de Gero ahí: revisar dónde se están agendando.</b>';
+  document.getElementById('geroSedesNota').innerHTML = nota;
 }
 
 function renderChartLeads() {
@@ -3284,6 +3547,7 @@ function renderGeroDiario() {
 
 // ── Alertas ──
 function renderAlertas() {
+  try { renderAlertasTop(); } catch (e) { console.error('renderAlertasTop', e); }
   const alertas = generarAlertas();
   document.getElementById('alertFeed').innerHTML = alertas.map(a =>
     `<div class="alert-item alert-${a.tipo}">
@@ -4979,6 +5243,7 @@ function renderGeroFiltros() {
 }
 
 function renderGero() {
+  try { renderGeroSedes(); } catch (e) { console.error('renderGeroSedes', e); }
   // Las 5 categorías reales que arma actualizar_meta.py (ver MAPA_CAMPANAS_GERO
   // y leer_cc_gerontologia) — antes solo se mostraban las primeras 2 y las
   // otras quedaban invisibles en esta pestaña aunque ya se contaban en el
