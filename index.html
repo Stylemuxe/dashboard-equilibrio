@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1798493836"></script>
-<script src="data_meta_2026-06.js?v=1798493836"></script>
-<script src="data_meta_2026-07.js?v=1798493836"></script>
-<script src="data_meta_2026-08.js?v=1798493836"></script>
-<script src="data_meta_2026-09.js?v=1798493836"></script>
-<script src="data_meta_2026-10.js?v=1798493836"></script>
-<script src="data_meta_2026-11.js?v=1798493836"></script>
-<script src="data_meta_2026-12.js?v=1798493836"></script>
-<script src="data_months.js?v=1798493836"></script>
+<script src="data_meta_2026-05.js?v=1798496610"></script>
+<script src="data_meta_2026-06.js?v=1798496610"></script>
+<script src="data_meta_2026-07.js?v=1798496610"></script>
+<script src="data_meta_2026-08.js?v=1798496610"></script>
+<script src="data_meta_2026-09.js?v=1798496610"></script>
+<script src="data_meta_2026-10.js?v=1798496610"></script>
+<script src="data_meta_2026-11.js?v=1798496610"></script>
+<script src="data_meta_2026-12.js?v=1798496610"></script>
+<script src="data_months.js?v=1798496610"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -1326,6 +1326,22 @@ body:not(.unlocked) #login{display:flex}
   <div id="geroCpaDetalle"></div>
   <div id="proyRow"></div>
   <div id="presupuestoPaceCard"></div>
+  <!-- 28-dic-2026 (usuario): "algo que falta es una gráfica de cómo va el CPL en sedes, cómo va el CPA en sedes, también franquicias" -->
+  <div class="chart-card" id="costosCard" style="margin-bottom:20px">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px">
+      <div class="chart-title">¿Cómo va el costo? CPL y CPA</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+        <select class="filter-select" id="costosClinica" onchange="renderCostos()"></select>
+        <button class="toggle-btn active" onclick="setCostosVista('mes',this)">Por mes</button>
+        <button class="toggle-btn" onclick="setCostosVista('semana',this)">Semanas del mes</button>
+      </div>
+    </div>
+    <div id="costosNota" style="font-size:11.5px;color:var(--text3);margin-bottom:12px;line-height:1.55"></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px">
+      <div><div class="kpi-label" style="margin-bottom:6px">CPL · costo por chat</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpl"></canvas></div></div>
+      <div><div class="kpi-label" style="margin-bottom:6px">CPA · costo por paciente que llegó</div><div class="chart-canvas-wrap" style="height:230px"><canvas id="chartCostosCpa"></canvas></div></div>
+    </div>
+  </div>
   <div class="charts-row">
     <div class="chart-card">
       <div class="chart-title" id="tituloLeadsSedes">Leads por Sede</div>
@@ -1997,6 +2013,7 @@ function init() {
   renderAyer();
   renderGastoCuentas();
   renderChartLeads();
+  try { costosLlenarSelector(); renderCostos(); } catch (e) { console.error('renderCostos', e); }
   renderGastoDiario();
   renderAlertas();
   renderSedes();
@@ -2062,7 +2079,7 @@ function switchTab(id, btn) {
   // (el canvas tiene tamaño real) antes de crear/redibujar las gráficas. Sin esto,
   // las gráficas de tabs ocultos se crean con canvas 0×0 y las barras quedan en altura 0.
   setTimeout(function() {
-    if (id === 'resumen')      { renderChartLeads(); renderGastoDiario(); }
+    if (id === 'resumen')      { renderChartLeads(); renderGastoDiario(); try { renderCostos(); } catch (e) { console.error('renderCostos', e); } }
     if (id === 'sedes')        renderSedes();
     if (id === 'franquicias')  renderFranquicias();
     if (id === 'diario')       { renderLeadsFiltros(); renderLeadsDiarios(); renderCplFiltros(); renderDiario(diarioMode); renderGeroDiario(); }
@@ -2203,7 +2220,7 @@ function renderKPIs() {
   if (geroEl) {
     var ORDEN_GERO = ['Consulta Gerontologia', 'Taller Baile', 'Paquete Longevidad', 'Gym Autonomía', 'Evento 18 Oct', 'Otros Gerontología'];
     var geroData = DATA.gerontologia || {};
-    var geroCards = ORDEN_GERO.filter(function(c){ return geroData[c]; }).map(function(c) {
+    var geroCards = ORDEN_GERO.filter(function(c){ return geroData[c] && (geroData[c].leads_mes||0) > 0; }).map(function(c) {   /* 28-dic-2026: sin chats no hay CPA que comparar (videos) */
       var v = geroData[c];
       var asist = v.asistidas || 0;
       var cpa = asist > 0 ? v.gasto_mes / asist : 0;
@@ -2696,6 +2713,157 @@ function renderGastoCuentas() {
   document.getElementById('gastoCuentasBarras').innerHTML = barras;
 }
 
+
+// ── 28-dic-2026: CPL y CPA por mes y por semana (usuario: "algo que falta es una gráfica de cómo va
+// el CPL en sedes, cómo va el CPA en sedes, también franquicias"). Por mes sale de MESES_DATA (todos
+// los data_meta_AAAA-MM.js); por semana, del gasto diario del mes y de las asistidas por día que
+// deja proy_asistidas.py (PROY_ASIST.clinicas[c].asist_dia).
+var costosVista = 'mes';
+// Mayo y junio traen exactamente los mismos asistidos por clínica en el histórico (uno quedó copiado):
+// su CPA no se grafica para no engañar.
+// (funciones y no variables: init() corre antes de que se asignen las variables de esta parte del script)
+function costosSinCpa(k) { return k === '2026-05' || k === '2026-06'; }
+function costosMesNombre(i) { return ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'][i]; }
+function setCostosVista(v, btn) {
+  costosVista = v;
+  document.querySelectorAll('#costosCard .toggle-btn').forEach(function(b){ b.classList.toggle('active', b === btn); });
+  renderCostos();
+}
+function costosLlenarSelector() {
+  var sel = document.getElementById('costosClinica'); if (!sel || !DATA) return;
+  var actual = sel.value;
+  var h = '<option value="">Sedes y Franquicias</option><optgroup label="Sedes">';
+  listaSedes().forEach(function(x){ h += '<option value="s:' + x + '">' + x + '</option>'; });
+  h += '</optgroup><optgroup label="Franquicias">';
+  Object.keys(DATA.franquicias || {}).sort().forEach(function(x){ h += '<option value="f:' + x + '">' + x + '</option>'; });
+  sel.innerHTML = h + '</optgroup>';
+  if (actual && Array.prototype.some.call(sel.options, function(o){ return o.value === actual; })) sel.value = actual;
+}
+function costosGrupoMes(M, grupo) {
+  var G = (M && M[grupo]) || {}, r = {g: 0, l: 0, a: 0};
+  Object.keys(G).forEach(function(k){ var v = G[k] || {}; r.g += v.gasto_mes || 0; r.l += v.leads_mes || 0; r.a += v.asistidas || 0; });
+  return r;
+}
+function costosClinicaMes(M, nombre) {
+  var v = M && ((M.sedes || {})[nombre] || (M.franquicias || {})[nombre]);
+  return v ? {g: v.gasto_mes || 0, l: v.leads_mes || 0, a: v.asistidas || 0} : null;
+}
+function costosQuienes(sel) {
+  return sel ? [{q: sel, nombre: sel.slice(2), color: sel[0] === 's' ? '#3F7A89' : '#A7BA8D'}]
+             : [{q: 'sedes', nombre: 'Sedes', color: '#3F7A89'}, {q: 'franquicias', nombre: 'Franquicias', color: '#A7BA8D'}];
+}
+function costosPorMes(sel) {
+  var todos = (window.MESES_DISPONIBLES || []).slice().sort();
+  var ultimo = todos[todos.length - 1];
+  var mesAct = (DATA.fecha_ayer || '').slice(0, 7);
+  var meses = todos.filter(function(k){ return k <= mesAct && window.MESES_DATA && MESES_DATA[k]; });
+  var labels = meses.map(function(k){ return costosMesNombre(+k.slice(5, 7) - 1).slice(0, 3) + (k === ultimo ? ' (a hoy)' : ''); });
+  var cpl = [], cpa = [];
+  costosQuienes(sel).forEach(function(Q) {
+    var dl = [], da = [];
+    meses.forEach(function(k) {
+      var M = MESES_DATA[k];
+      var r = (Q.q === 'sedes' || Q.q === 'franquicias') ? costosGrupoMes(M, Q.q) : costosClinicaMes(M, Q.nombre);
+      dl.push(r && r.l > 0 ? r.g / r.l : null);
+      da.push(r && r.a > 0 && !costosSinCpa(k) ? r.g / r.a : null);
+    });
+    cpl.push({nombre: Q.nombre, color: Q.color, datos: dl});
+    cpa.push({nombre: Q.nombre, color: Q.color, datos: da});
+  });
+  var nota = '<b>CPL</b> = gasto ÷ chats. <b>CPA</b> = gasto ÷ pacientes que llegaron (asistidos del Contact Center).';
+  if (meses.indexOf(ultimo) !== -1) nota += ' ' + costosMesNombre(+ultimo.slice(5, 7) - 1) + ' va a hoy: todavía faltan pacientes por llegar, así que su CPA va a bajar un poco.';
+  if (meses.some(function(k){ return costosSinCpa(k); })) nota += ' Mayo y junio no tienen CPA: en el histórico traen los mismos asistidos (uno de los dos quedó copiado).';
+  return {labels: labels, cpl: cpl, cpa: cpa, nota: nota};
+}
+function costosPorSemana(sel) {
+  var mes = (DATA.fecha_ayer || '').slice(0, 7);
+  var act = (DATA.actualizado || '').split(' ')[0].split('/');
+  var hoyISO = act.length === 3 ? act[2] + '-' + act[1] + '-' + act[0] : '';
+  var dS = DATA.diario_sedes || {}, dF = DATA.diario_franquicias || {}, dC = DATA.diario_por_clinica || {};
+  var fechas = Object.keys(dS).concat(Object.keys(dF)).filter(function(f, i, a) {
+    return a.indexOf(f) === i && f.slice(0, 7) === mes && (!hoyISO || f < hoyISO);   // solo días cerrados
+  }).sort();
+  var PA = (window.PROY_ASIST && window.PROY_ASIST.mes === mes) ? window.PROY_ASIST : null;
+  var hayAsist = !!(PA && Object.keys(PA.clinicas || {}).some(function(c){ return PA.clinicas[c].asist_dia; }));
+  function gl(f, q) {
+    if (q === 'sedes') { var v = dS[f] || {}; return [v.gasto || 0, v.leads || 0]; }
+    if (q === 'franquicias') { var t = [0, 0]; Object.keys(dF[f] || {}).forEach(function(c){ var x = dF[f][c] || {}; t[0] += x.gasto || 0; t[1] += x.leads || 0; }); return t; }
+    var n = q.slice(2), y = (q[0] === 's' ? (dC[f] || {})[n] : (dF[f] || {})[n]) || {};
+    return [y.gasto || 0, y.leads || 0];
+  }
+  function asist(dia, q) {
+    if (!hayAsist) return 0;
+    var t = 0;
+    Object.keys(PA.clinicas).forEach(function(c) {
+      var v = PA.clinicas[c];
+      var toca = (q === 'sedes' || q === 'franquicias') ? v.grupo === q : c === q.slice(2);
+      if (toca && v.asist_dia) t += v.asist_dia[String(dia)] || 0;
+    });
+    return t;
+  }
+  var sem = [];
+  fechas.forEach(function(f){ var d = +f.slice(8, 10), w = Math.floor((d - 1) / 7); (sem[w] = sem[w] || []).push(d); });
+  sem = sem.filter(Boolean);
+  var labels = sem.map(function(dd){ return dd[0] + '–' + dd[dd.length - 1]; });
+  var cpl = [], cpa = [];
+  // Las cuentas diarias de Sedes no traen los impulsos de Promociones (~1/3 del gasto de Sedes): se reparten
+  // en proporción a cada día para que las semanas sumen lo mismo que el mes (gasto_mes / leads_mes).
+  var todasF = Object.keys(dS).concat(Object.keys(dF)).filter(function(f, i, a){ return a.indexOf(f) === i && f.slice(0, 7) === mes; });
+  costosQuienes(sel).forEach(function(Q) {
+    var dl = [], da = [];
+    var tot = (Q.q === 'sedes' || Q.q === 'franquicias') ? costosGrupoMes(DATA, Q.q) : (costosClinicaMes(DATA, Q.nombre) || {g: 0, l: 0});
+    var sg = 0, sl = 0;
+    todasF.forEach(function(f){ var x = gl(f, Q.q); sg += x[0]; sl += x[1]; });
+    var kg = sg > 0 && tot.g > 0 ? tot.g / sg : 1, kl = sl > 0 && tot.l > 0 ? tot.l / sl : 1;
+    sem.forEach(function(dd) {
+      var g = 0, l = 0, a = 0;
+      dd.forEach(function(d){ var x = gl(mes + '-' + String(d).padStart(2, '0'), Q.q); g += x[0] * kg; l += x[1] * kl; a += asist(d, Q.q); });
+      dl.push(l > 0 ? g / l : null);
+      da.push(a > 0 ? g / a : null);
+    });
+    cpl.push({nombre: Q.nombre, color: Q.color, datos: dl});
+    cpa.push({nombre: Q.nombre, color: Q.color, datos: da});
+  });
+  var ult = fechas.length ? +fechas[fechas.length - 1].slice(8, 10) : 0;
+  var nota = 'Semanas de ' + costosMesNombre(+mes.slice(5, 7) - 1).toLowerCase() + (ult ? ', días ya cerrados (hasta el ' + ult + ')' : '') + '. '
+    + 'Lo de Promociones se reparte entre los días en proporción, así que las semanas suman lo mismo que el mes. '
+    + 'El CPA de cada semana compara su gasto con los pacientes que llegaron esa semana; como la gente llega unos días después de escribir, se mueve más que el del mes.';
+  if (!hayAsist) nota += ' <b>El CPA por semana solo está para el mes en curso y aparece desde la próxima actualización.</b>';
+  return {labels: labels, cpl: cpl, cpa: cpa, nota: nota};
+}
+function costosChart(id, labels, series) {
+  var el = document.getElementById(id); if (!el) return;
+  if (chartInst[id]) chartInst[id].destroy();
+  chartInst[id] = new Chart(el.getContext('2d'), {
+    type: 'line',
+    data: {labels: labels, datasets: series.map(function(s) {
+      return {label: s.nombre, data: s.datos, borderColor: s.color, backgroundColor: s.color, pointBackgroundColor: s.color,
+              pointRadius: 4, pointHoverRadius: 6, borderWidth: 2.5, tension: 0.3, spanGaps: true, fill: false};
+    })},
+    options: {responsive: true, maintainAspectRatio: false, animation: false,
+      interaction: {mode: 'index', intersect: false},
+      plugins: {
+        legend: {display: series.length > 1, labels: {color: '#6B7480', font: {size: 11}, boxWidth: 12}},
+        tooltip: {backgroundColor: 'rgba(5,13,20,0.92)', titleColor: '#6B7480', bodyColor: '#E3EEF0', padding: 10, cornerRadius: 8,
+          callbacks: {label: function(c){ return '  ' + c.dataset.label + ': ' + (c.raw == null ? 'sin dato' : '$' + Math.round(c.raw).toLocaleString('es-MX')); }}}
+      },
+      scales: {
+        x: {ticks: {color: '#6B7480', font: {size: 10}}, grid: {display: false}},
+        y: {ticks: {color: '#6B7480', font: {size: 10}, callback: function(v){ return '$' + Number(v).toLocaleString('es-MX'); }}, grid: {color: 'rgba(63,122,137,0.08)'}}
+      }
+    }
+  });
+}
+function renderCostos() {
+  if (!DATA || !document.getElementById('chartCostosCpl')) return;
+  var selEl = document.getElementById('costosClinica');
+  if (selEl && !selEl.options.length) costosLlenarSelector();
+  var r = (typeof costosVista !== 'undefined' && costosVista === 'semana') ? costosPorSemana(selEl ? selEl.value : '') : costosPorMes(selEl ? selEl.value : '');
+  costosChart('chartCostosCpl', r.labels, r.cpl);
+  costosChart('chartCostosCpa', r.labels, r.cpa);
+  var n = document.getElementById('costosNota'); if (n) n.innerHTML = r.nota;
+}
+
 function renderChartLeads() {
   // Una sola métrica (leads) por categoría (clínica): un solo tono de marca,
   // no arcoíris — el color no está codificando identidad aquí.
@@ -2899,11 +3067,10 @@ function generarAlertas() {
   // franquicias eficientes
   const mejorFranq = Object.entries(DATA.franquicias).sort((a,b)=>a[1].cpl-b[1].cpl)[0];
   if (mejorFranq) alertas.push({tipo:'ok',icon:'✅',titulo:`Mejor CPL franquicia — ${mejorFranq[0]}`,desc:`CPL de ${fmt(mejorFranq[1].cpl)} con ${fmtN(mejorFranq[1].leads_mes)} leads. Escalar presupuesto.`});
-  // ecatepec destacado
-  if (DATA.sedes['Ecatepec']) {
-    const e = DATA.sedes['Ecatepec'];
-    alertas.push({tipo:'ok',icon:'⭐',titulo:'Ecatepec — Mayor volumen de leads en Sedes',desc:`${fmtN(e.leads_mes)} leads con CPL de ${fmt(e.cpl)}. Mayor volumen del mes.`});
-  }
+  // 28-dic-2026: antes decía siempre «Ecatepec — Mayor volumen de leads» (fijo y falso);
+  // ahora sale la sede que de verdad lleva más leads en el mes.
+  const topSede = Object.entries(DATA.sedes).sort((a,b)=>(b[1].leads_mes||0)-(a[1].leads_mes||0))[0];
+  if (topSede && (topSede[1].leads_mes||0) > 0) alertas.push({tipo:'ok',icon:'⭐',titulo:`${topSede[0]} — Mayor volumen de leads en Sedes`,desc:`${fmtN(topSede[1].leads_mes)} leads con CPL de ${fmt(topSede[1].cpl)}.`});
   return alertas.slice(0,8);
 }
 
@@ -3471,7 +3638,7 @@ function renderAuditoria() {
     var motivos = (c.prioridad_motivos || []).length
       ? c.prioridad_motivos.slice(0, 3).map(function(m) { return '<li>' + m + '</li>'; }).join('')
       : '<li>Sin focos rojos — desempeño en línea</li>';
-    var asistidas = c.irving_asistidas != null ? c.irving_asistidas : c.asistidas;
+    var asistidas = c.asistidas;   /* 28-dic-2026: las de Irvin (DINAMICAS.xlsx) eran de agosto */
     var checklistMatch = c.prioridad_coincide_checklist;
     var alcanzaBadge = c.alcanza_con_ritmo_actual
       ? '<span class="badge ' + (c.alcanza_con_ritmo_actual === 'SÍ' ? 'badge-green' : 'badge-red') + '">' +
@@ -3831,7 +3998,7 @@ function renderTendCplMitades() {
     var t = c.cpl_trend || {};
     var arrow = t.tendencia === 'subiendo' ? '↑' : t.tendencia === 'bajando' ? '↓' : '→';
     var trendColor = t.tendencia === 'subiendo' ? 'var(--pink)' : t.tendencia === 'bajando' ? 'var(--green)' : 'var(--text2)';
-    var asistidas = c.irving_asistidas != null ? c.irving_asistidas : c.asistidas;
+    var asistidas = c.asistidas;   /* 28-dic-2026: las de Irvin (DINAMICAS.xlsx) eran de agosto */
     var alcanzaBadge = c.alcanza_con_ritmo_actual
       ? '<span class="badge ' + (c.alcanza_con_ritmo_actual === 'SÍ' ? 'badge-green' : 'badge-red') + '">' +
         (c.alcanza_con_ritmo_actual === 'SÍ' ? 'Sí' : 'No') + '</span>'
@@ -4613,7 +4780,7 @@ function renderGero() {
   var cpaT = tAsist > 0 ? tGasto/tAsist : 0;
 
   document.getElementById('kpiGero').innerHTML = [
-    {icon:'📥', val:fmtN(tLeads),          label:'Total Leads Gero',   sub:'Consulta + Baile + Longevidad + Gym + Evento + Otros', cls:'c1'},
+    {icon:'📥', val:fmtN(tLeads),          label:'Total Leads Gero',   sub:orden.filter(function(c){ var v=g[c]||{}; return v.leads_mes||v.gasto_mes; }).map(function(c){ return nomGero(c).replace(/ Gerontolog[íi]a$/,''); }).join(' + '), cls:'c1'},
     {icon:'📅', val:fmtN(tAgend),           label:geroDesdeDic?'Citas agendadas':'Agendadas CC', sub:geroDesdeDic?'Por las agentes de Gero':'Citas agendadas', cls:'c3'},
     {icon:'✅', val:fmtN(tAsist),           label:'Asistidas',          sub:'Pacientes que asistieron', cls:'c5'},
     {icon:'📊', val:fmt(cplT),              label:'CPL Promedio',        sub:'Costo por lead',           cls:'c2'},
@@ -4636,6 +4803,9 @@ function renderGero() {
         +'<span style="font-size:13px;font-weight:'+(bold?'800':'600')+';color:var(--text)">'+val+'</span></div>';
     }
     var el = document.getElementById(elId);
+    // 28-dic-2026: una categoría sin chats, gasto ni citas en el mes no se muestra (ej. Evento 18 Oct en diciembre)
+    var vacia = !(v.leads_mes || v.gasto_mes || v.agendadas || v.asistidas);
+    if (el && el.parentElement) el.parentElement.style.display = vacia ? 'none' : '';
     if (el) el.innerHTML = fila('Leads Meta', fmtN(v.leads_mes||0), true)
       + fila('Gasto del mes', fmt(v.gasto_mes||0), false)
       + fila('CPL', fmt(v.cpl||0), false)
@@ -4652,12 +4822,21 @@ function renderGero() {
   miniCard('Gym Autonomía',         'geroGymCard',         'violet');
   miniCard('Evento 18 Oct',         'geroEventoCard',      'pink');
   miniCard('Otros Gerontología',    'geroOtrosCard',       'teal');
+  // 28-dic-2026: desde diciembre «Otros» son solo videos (ThruPlay) y publicaciones promocionadas
+  var oc = document.getElementById('geroOtrosCard');
+  if (oc) {
+    if (oc.previousElementSibling) oc.previousElementSibling.textContent = geroDesdeDic ? '🎬 Videos y publicaciones' : '📋 Otros Gerontología';
+    if (oc.nextElementSibling) oc.nextElementSibling.textContent = geroDesdeDic
+      ? 'Videos de valoración (ThruPlay) y publicaciones promocionadas: buscan que la gente vea, no que escriba; por eso no traen chats ni citas.'
+      : 'Club Gerontología, sesiones sueltas, evaluaciones — sin categoría propia todavía.';
+  }
 
   // Tabla resumen
   var html = '';
   var tL2=0, tG2=0, tA2=0, tAg2=0;
   orden.forEach(function(c) {
     var v = g[c] || {};
+    if (!(v.leads_mes || v.gasto_mes || v.agendadas || v.asistidas)) return;   /* 28-dic-2026: sin filas en cero */
     tL2+=v.leads_mes||0; tG2+=v.gasto_mes||0; tA2+=v.asistidas||0; tAg2+=v.agendadas||0;
     var conv = (v.leads_mes||0)>0 ? ((v.asistidas||0)/(v.leads_mes||1)*100).toFixed(1)+'%' : '—';
     var convC = (v.leads_mes||0)>0 ? ((v.asistidas||0)/(v.leads_mes||1)*100>=5?'var(--green)':'var(--yellow)') : 'var(--text3)';
@@ -4678,7 +4857,7 @@ function renderGero() {
   document.getElementById('tablaGero').innerHTML = html;
 
   // Charts
-  var nombresG = orden.filter(function(c){ return g[c]; });
+  var nombresG = orden.filter(function(c){ return g[c] && ((g[c].leads_mes||0) > 0 || (g[c].gasto_mes||0) > 0); });
   var coloresG = ['#5795a0','#f5643c','#f2c342','#b1b526','#53bbc9','#ff378d'];  // paleta Autonomía con Sentido
   mkChart('chartLeadsGero','bar', nombresG, nombresG.map(function(c){return (g[c]||{}).leads_mes||0;}), coloresG, 'Leads');
   mkChart('chartCplGero',  'bar', nombresG, nombresG.map(function(c){return (g[c]||{}).cpl||0;}),      coloresG, 'CPL $');
