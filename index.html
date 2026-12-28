@@ -515,8 +515,8 @@ th{color:var(--petroleo)}
   r.setAttribute('data-modo', qm || g || 'dia');
   /* colores de Sedes / Franquicias según modo y temporada, leídos al dibujar (los paneles les agregan transparencia en hex) */
   function cv(n, d){ var v = getComputedStyle(r).getPropertyValue(n).trim(); return /^#[0-9a-fA-F]{6}$/.test(v) ? v : d; }
-  window.colAcento = function(){ return cv('--acento', '#8EC5FF'); };
-  window.colSec = function(){ return cv('--purple', '#C9D7E3'); };
+  window.colAcento = function(){ return cv('--col-sede', cv('--acento', '#8EC5FF')); };
+  window.colSec = function(){ return cv('--col-franq', cv('--purple', '#C9D7E3')); };
   document.addEventListener('DOMContentLoaded', function(){
     var bt = document.createElement('button'); bt.id = 'btnModo'; bt.type = 'button';
     function pinta(){ var dia = r.getAttribute('data-modo') === 'dia'; bt.textContent = dia ? '🌙' : '☀️';
@@ -665,7 +665,7 @@ option{color:#0F1720;background:#EEF3F7}
 }
 /* ── Modo día «Haven» (referencia: Dashboard v62 de CodeXr; pedido del usuario el 4-dic-2026).
    Lienzo Beige Marfil, tarjetas marfil claro sin vidrio ni foto, texto Carbón y acentos de marca
-   (Azul Petróleo, Azul Profundo, Verde Oliva). De noche sigue Pinea con su foto por temporada.
+   (Azul Petróleo, Azul Profundo, Verde Oliva). De noche sigue Pinea con su foto por temporada (desde el 28-dic-2026 lo tapa el bloque «noche-eth»).
    data-modo lo pone el script del <head>; el botón ☀️/🌙 lo cambia y se recuerda. ── */
 html[data-modo="dia"]{
   --bg:#F4EDE3; --text:#1E1E1E; --text2:#55524C; --text3:#77726A;
@@ -1191,6 +1191,210 @@ html :is(button,select,input,a,[tabindex]):focus-visible{outline:2px solid var(-
     if (document.body.classList.contains('unlocked')) entrar();
     else R.classList.remove('mo-intro-pre');
     requestAnimationFrame(pildora);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arranque); else arranque();
+})();
+</script>
+<style id="noche-eth">
+/* ══ Modo noche «ETH en movimiento» (28-dic-2026, a pedido del usuario: «Sí, como modo noche»).
+   Toma el estilo y las animaciones de la presentación «Google en diciembre» (fondo oscuro con luces que flotan,
+   rejilla que se desvanece, partículas, tarjetas con línea de color arriba, cortinilla diagonal al cambiar de pestaña)
+   y lo pasa a los colores del manual: fondo Carbón con Azul Profundo, Sedes en Azul Petróleo, Franquicias en Verde Oliva,
+   texto Beige Marfil y Gris Perla. Reemplaza a Pinea solo de noche; el modo día (Haven) no cambia.
+   Para volver a Pinea basta con borrar este bloque y el script «noche-eth-js». ══ */
+html[data-modo="noche"]{
+  --bg:#1E2632; --bg2:rgba(244,237,227,.05); --bg3:rgba(244,237,227,.09);
+  --card:rgba(244,237,227,.04); --card2:rgba(244,237,227,.07);
+  --border:rgba(244,237,227,.09); --border2:rgba(244,237,227,.2);
+  --text:#F4EDE3; --text2:rgba(218,218,218,.84); --text3:rgba(218,218,218,.6);
+  --acento:#A7BA8D; --acento-rgb:167,186,141; --col-sede:#3F7A89; --col-franq:#A7BA8D;
+  --hielo2:#DADADA; --violet:#DADADA; --purple:#DADADA; --teal:#DADADA; --profundo:#DADADA;
+  --marfil:#F4EDE3; --oliva:#A7BA8D; --carbon:#1E1E1E;
+  --green:#A7BA8D; --gold:#E2C07A; --yellow:#E2C07A; --pink:#EE9A86;
+  --success-light:rgba(167,186,141,.14); --warning-light:rgba(226,192,122,.12);
+  --danger-light:rgba(238,154,134,.14); --info-light:rgba(63,122,137,.2);
+  --primary-50:rgba(63,122,137,.14); --primary-100:rgba(63,122,137,.22);
+  --radius:24px;
+  --shadow:0 26px 60px -34px rgba(0,0,0,.85), inset 0 1px 0 rgba(244,237,227,.06);
+  --glass:linear-gradient(180deg,rgba(244,237,227,.055),rgba(244,237,227,.022));
+}
+html[data-modo="noche"] *{font-family:'Montserrat',system-ui,-apple-system,sans-serif!important}
+html[data-modo="noche"],html[data-modo="noche"] body{background:#1E2632!important}
+html[data-modo="noche"] body::before{animation:none!important;background:
+  radial-gradient(1200px 680px at 62% -12%,rgba(31,58,95,.75),transparent 70%),
+  linear-gradient(180deg,#1F2A38 0%,#1E2632 46%,#1E1E1E 100%)!important}
+
+/* ── Fondo vivo: luces que flotan, rejilla y partículas (los pone el script) ── */
+#nocheFondo{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
+html[data-modo="noche"] #nocheFondo{display:block}
+#nocheFondo .nb{position:absolute;border-radius:50%;will-change:transform}
+#nocheFondo .nb1{width:78vmax;height:78vmax;left:-26vmax;top:-34vmax;
+  background:radial-gradient(circle,rgba(63,122,137,.42) 0%,rgba(63,122,137,.14) 38%,transparent 68%);
+  animation:nbA 26s ease-in-out infinite alternate}
+#nocheFondo .nb2{width:74vmax;height:74vmax;right:-30vmax;bottom:-38vmax;
+  background:radial-gradient(circle,rgba(167,186,141,.16) 0%,rgba(167,186,141,.06) 40%,transparent 68%);
+  animation:nbB 30s ease-in-out infinite alternate}
+#nocheFondo .nb3{width:56vmax;height:56vmax;left:38%;top:30%;
+  background:radial-gradient(circle,rgba(31,58,95,.55),transparent 66%);animation:nbC 36s ease-in-out infinite alternate}
+@keyframes nbA{to{transform:translate(16vmax,11vmax) scale(1.15)}}
+@keyframes nbB{to{transform:translate(-14vmax,-10vmax) scale(1.1)}}
+@keyframes nbC{to{transform:translate(-18vmax,8vmax) scale(.9)}}
+#nocheFondo .nrej{position:absolute;inset:0;
+  background-image:linear-gradient(rgba(244,237,227,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(244,237,227,.035) 1px,transparent 1px);
+  background-size:72px 72px;-webkit-mask-image:radial-gradient(ellipse at 58% 32%,#000 18%,transparent 74%);
+  mask-image:radial-gradient(ellipse at 58% 32%,#000 18%,transparent 74%)}
+#nocheFondo canvas{position:absolute;inset:0;width:100%;height:100%}
+
+/* ── Cortinilla diagonal al cambiar de pestaña (cubre solo el área de contenido) ── */
+#nocheBarrido{position:fixed;top:0;bottom:0;left:0;width:100%;z-index:1500;pointer-events:none;overflow:hidden;display:none}
+#nocheBarrido i{position:absolute;top:-15vh;height:130vh;left:calc(-20% - 30vh);width:calc(140% + 60vh);
+  transform:translateX(-130%) skewX(-14deg)}
+#nocheBarrido i:nth-child(1){background:#3F7A89}
+#nocheBarrido i:nth-child(2){background:#A7BA8D}
+#nocheBarrido i:nth-child(3){background:#1E2632}
+
+/* ── Paneles: vidrio oscuro translúcido sin desenfoque (deja ver las luces del fondo) ── */
+html[data-modo="noche"] :is(.kpi-card,.card,.aud-card,.chart-card,.table-wrap,.pace-card,.aud-box,#login-card),
+html[data-modo="noche"] #proyRow>div{
+  background:linear-gradient(180deg,rgba(244,237,227,.055),rgba(244,237,227,.022))!important;
+  border:1px solid rgba(244,237,227,.09)!important;border-radius:24px!important;
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  box-shadow:0 26px 60px -34px rgba(0,0,0,.85),inset 0 1px 0 rgba(244,237,227,.06)!important;color:#F4EDE3}
+/* KPI: línea de color arriba con brillo y un degradado que baja (Petróleo y Oliva alternados) */
+html[data-modo="noche"] .kpi-card{
+  background:linear-gradient(180deg,rgba(63,122,137,.22),rgba(63,122,137,0) 60%),rgba(244,237,227,.035)!important}
+html[data-modo="noche"] .kpi-card:nth-child(even){
+  background:linear-gradient(180deg,rgba(167,186,141,.15),rgba(167,186,141,0) 60%),rgba(244,237,227,.035)!important}
+html[data-modo="noche"] .kpi-card::after{display:block!important;height:3px!important;
+  background:linear-gradient(90deg,#3F7A89,rgba(63,122,137,.35))!important;box-shadow:0 0 18px 1px rgba(63,122,137,.85)}
+html[data-modo="noche"] .kpi-card:nth-child(even)::after{background:linear-gradient(90deg,#A7BA8D,rgba(167,186,141,.3))!important;
+  box-shadow:0 0 18px 1px rgba(167,186,141,.6)}
+html[data-modo="noche"] :is(.kpi-card,.chart-card,.aud-card,.pace-card):hover{border-color:rgba(167,186,141,.32)!important;
+  box-shadow:0 30px 70px -34px rgba(0,0,0,.9),0 0 0 1px rgba(167,186,141,.12),inset 0 1px 0 rgba(244,237,227,.08)!important}
+
+/* ── Letra: cifras gruesas y apretadas, etiquetas en frase normal ── */
+html[data-modo="noche"] :is(.kpi-val,.pace-stat .val,.top-ad-leads),html[data-modo="noche"] #tab-gero .kpi-val{
+  font-weight:800!important;letter-spacing:-.035em!important;color:#F4EDE3!important;font-variant-numeric:tabular-nums}
+html[data-modo="noche"] .kpi-label{color:rgba(218,218,218,.82)!important;text-transform:none!important;letter-spacing:0!important;
+  font-size:12.5px!important;font-weight:700!important}
+html[data-modo="noche"] :is(.kpi-sub,.header-title p,.topbar-title p,.header-date){color:rgba(218,218,218,.62)!important}
+html[data-modo="noche"] .kpi-icon{background:rgba(63,122,137,.22)!important;border:1px solid rgba(63,122,137,.45)!important;
+  box-shadow:0 0 18px -4px rgba(63,122,137,.8)}
+html[data-modo="noche"] .kpi-card:nth-child(even) .kpi-icon{background:rgba(167,186,141,.16)!important;
+  border-color:rgba(167,186,141,.4)!important;box-shadow:0 0 18px -4px rgba(167,186,141,.6)}
+html[data-modo="noche"] :is(.header-title h1,.topbar-title h2,.sidebar-brand h1){color:#F4EDE3!important;font-weight:800!important;
+  letter-spacing:-.03em!important}
+/* Títulos de sección como «etiqueta» con un punto que brilla */
+html[data-modo="noche"] .sec-title{color:#F4EDE3!important;font-size:15px!important;font-weight:800!important;
+  letter-spacing:-.01em!important;text-transform:none!important}
+html[data-modo="noche"] .sec-title::before{width:11px!important;height:11px!important;border-radius:50%!important;flex:none;
+  background:#A7BA8D!important;box-shadow:0 0 14px #A7BA8D,0 0 0 4px rgba(167,186,141,.14)}
+html[data-modo="noche"] :is(.chart-title,.pace-title){color:rgba(218,218,218,.86)!important;font-size:13px!important;font-weight:700!important;
+  letter-spacing:0!important;text-transform:none!important}
+html[data-modo="noche"] th{color:rgba(218,218,218,.62)!important;border-bottom:1px solid rgba(244,237,227,.12)!important;letter-spacing:.06em!important}
+html[data-modo="noche"] td{border-bottom-color:rgba(244,237,227,.06)!important}
+html[data-modo="noche"] tbody tr:hover td{background:rgba(63,122,137,.12)}
+
+/* ── Menú, barra superior y controles ── */
+html[data-modo="noche"] .sidebar{background:rgba(24,30,38,.78)!important;border-right:1px solid rgba(244,237,227,.07)!important}
+html[data-modo="noche"] :is(.topbar,.header){background:rgba(30,38,50,.55)!important;border-bottom:1px solid rgba(244,237,227,.07)!important}
+html[data-modo="noche"] .nav-item{color:rgba(244,237,227,.72)}
+html[data-modo="noche"] .nav-item:hover{background:rgba(244,237,227,.07)!important;color:#F4EDE3}
+html[data-modo="noche"] :is(.nav-item.active,.nav-item.gero-nav.active){color:#F4EDE3!important}
+html[data-modo="noche"]:not(.mo-pill-on) :is(.nav-item.active,.nav-item.gero-nav.active){
+  background:linear-gradient(90deg,#3F7A89,rgba(63,122,137,.5))!important;box-shadow:0 8px 26px -10px rgba(63,122,137,.95)!important}
+html[data-modo="noche"] .mo-pill{background:linear-gradient(90deg,#3F7A89,rgba(63,122,137,.5));box-shadow:0 8px 26px -10px rgba(63,122,137,.95)}
+html[data-modo="noche"] :is(select,input,textarea,.filter-select,.tab-btn,.toggle-btn){background:rgba(244,237,227,.05)!important;
+  border:1px solid rgba(244,237,227,.12)!important;color:#F4EDE3!important}
+html[data-modo="noche"] select option{background:#1E2632;color:#F4EDE3}
+html[data-modo="noche"] :is(.tab-btn.active,.toggle-btn.active,#login-card button){background:#3F7A89!important;border-color:#3F7A89!important;
+  color:#F4EDE3!important;box-shadow:0 6px 20px -8px rgba(63,122,137,.95)!important}
+html[data-modo="noche"] #btnModo{background:rgba(30,38,50,.85)!important;border:1px solid rgba(244,237,227,.14)!important;
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.8),0 0 22px -6px rgba(63,122,137,.7)!important}
+html[data-modo="noche"] #login{background:radial-gradient(1100px 620px at 60% -10%,rgba(31,58,95,.8),transparent 70%),
+  linear-gradient(180deg,#1F2A38,#1E1E1E)!important}
+html[data-modo="noche"] .sum-row td{background:rgba(63,122,137,.18)!important;color:#F4EDE3!important}
+@media (max-width:760px){
+  html[data-modo="noche"] #proyRow>div{background:linear-gradient(180deg,rgba(244,237,227,.06),rgba(244,237,227,.03))!important}
+}
+@media (prefers-reduced-motion:reduce){ #nocheFondo .nb{animation:none} }
+</style>
+<script id="noche-eth-js">
+/* ══ Modo noche «ETH en movimiento» (28-dic-2026). Acompaña al bloque <style id="noche-eth">.
+   - Fondo vivo: dos luces (Petróleo y Oliva) que flotan, una de Azul Profundo, rejilla y partículas finas.
+   - Cortinilla diagonal (Petróleo, Oliva y fondo) al cambiar de pestaña con un clic, solo de noche.
+   Con prefers-reduced-motion no hay partículas ni cortinilla. Todo lo demás (cascada, cifras que cuentan,
+   gráficas que crecen, título por palabras) ya lo hace «motion-haven» y sirve igual de noche. ══ */
+(function(){
+  var R = document.documentElement;
+  var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function esNoche(){ return R.getAttribute('data-modo') === 'noche'; }
+
+  function polvo(cv){
+    if (reduce || !cv.getContext) return;
+    var x = cv.getContext('2d'), W = 0, H = 0, P = [], ult = 0;
+    var tonos = ['244,237,227', '244,237,227', '167,186,141', '63,122,137'];
+    function nueva(arriba){ return { x: Math.random() * W, y: arriba ? Math.random() * H : H + 8, r: .5 + Math.random() * 1.5,
+      v: .06 + Math.random() * .22, f: Math.random() * 6.283, a: .1 + Math.random() * .32, c: tonos[Math.floor(Math.random() * 4)] }; }
+    function medir(){
+      var d = Math.min(2, window.devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = Math.round(W * d); cv.height = Math.round(H * d); x.setTransform(d, 0, 0, d, 0, 0);
+      var n = Math.round(Math.min(90, W * H / 21000));
+      while (P.length < n) P.push(nueva(true)); P.length = n;
+    }
+    function cuadro(t){
+      requestAnimationFrame(cuadro);
+      if (!esNoche() || document.hidden || t - ult < 33) return;   // ~30 cuadros por segundo, nada de día
+      ult = t;
+      if (W !== cv.clientWidth || H !== cv.clientHeight) medir();
+      x.clearRect(0, 0, W, H);
+      for (var i = 0; i < P.length; i++) {
+        var p = P[i]; p.y -= p.v; p.f += .012; p.x += Math.sin(p.f) * .14;
+        if (p.y < -8) p = P[i] = nueva(false);
+        x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283);
+        x.fillStyle = 'rgba(' + p.c + ',' + (p.a * (.55 + .45 * Math.sin(p.f * 2))).toFixed(3) + ')'; x.fill();
+      }
+    }
+    requestAnimationFrame(cuadro);
+  }
+
+  function barrer(b, medio, fin){
+    var m = document.querySelector('.main'), r = m ? m.getBoundingClientRect() : null;
+    b.style.left = (r ? Math.max(0, r.left) : 0) + 'px'; b.style.width = (r && r.width ? r.width : innerWidth) + 'px';
+    b.style.display = 'block';
+    var L = b.children, n = L.length, ease = 'cubic-bezier(.76,0,.24,1)', cubrir = 250, paso = 45, salir = 400, sk = ' skewX(-14deg)';
+    for (var i = 0; i < n; i++) L[i].animate([{ transform: 'translateX(-130%)' + sk }, { transform: 'translateX(0)' + sk }],
+      { duration: cubrir, delay: i * paso, easing: ease, fill: 'forwards' });
+    setTimeout(function(){
+      try { medio(); } catch (e) { console.error('switchTab', e); }
+      // salen en orden inverso: el fondo descubre al Oliva, el Oliva al Petróleo y el Petróleo a la pestaña nueva
+      for (var j = 0; j < n; j++) L[n - 1 - j].animate([{ transform: 'translateX(0)' + sk }, { transform: 'translateX(130%)' + sk }],
+        { duration: salir, delay: j * paso, easing: ease, fill: 'forwards' });
+      setTimeout(function(){
+        b.style.display = 'none';
+        for (var k = 0; k < n; k++) (L[k].getAnimations ? L[k].getAnimations() : []).forEach(function(a){ a.cancel(); });
+        fin();
+      }, salir + (n - 1) * paso + 40);
+    }, cubrir + (n - 1) * paso + 20);
+  }
+
+  function arranque(){
+    var f = document.createElement('div'); f.id = 'nocheFondo'; f.setAttribute('aria-hidden', 'true');
+    f.innerHTML = '<div class="nb nb1"></div><div class="nb nb2"></div><div class="nb nb3"></div><div class="nrej"></div><canvas></canvas>';
+    document.body.insertBefore(f, document.body.firstChild);
+    polvo(f.querySelector('canvas'));
+    var b = document.createElement('div'); b.id = 'nocheBarrido'; b.setAttribute('aria-hidden', 'true');
+    b.innerHTML = '<i></i><i></i><i></i>'; document.body.appendChild(b);
+    if (typeof window.switchTab === 'function') {
+      var _sw = window.switchTab, ocupado = false;
+      window.switchTab = function(id, btn){
+        var self = this, args = arguments;
+        if (reduce || ocupado || !btn || !esNoche() || !b.animate || (btn.classList && btn.classList.contains('active')))
+          return _sw.apply(self, args);
+        ocupado = true;
+        barrer(b, function(){ _sw.apply(self, args); }, function(){ ocupado = false; });
+      };
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arranque); else arranque();
 })();
@@ -1986,6 +2190,8 @@ function init() {
       // 4-dic-2026: el mapa se calcula en cada actualización. De noche (Pinea) los colores de marca pasan a los de la temporada;
       // de día (Haven) se quedan los de marca. Al cambiar de modo, renderAll() vuelve a crear las gráficas con los colores originales.
       function mapa(){ var r = document.documentElement; if (r.getAttribute('data-modo') === 'dia') return null;
+        // 28-dic-2026: modo noche «ETH en movimiento»: Petróleo y Oliva se quedan; el Azul Profundo pasa a Gris Perla para que se vea
+        if (document.getElementById('noche-eth')) return [[/31, ?58, ?95/g,"218,218,218"],[/#1F3A5F/gi,"#DADADA"],[/20, ?40, ?70/g,"218,218,218"]];
         var cs = getComputedStyle(r), AR = (cs.getPropertyValue("--acento-rgb") || "142,197,255").trim(), AH = (cs.getPropertyValue("--acento") || "#8EC5FF").trim();
         return [[/63, ?122, ?137/g,AR],[/#3F7A89/gi,AH],[/31, ?58, ?95/g,"201,215,227"],[/#1F3A5F/gi,"#C9D7E3"],
           [/167, ?186, ?141/g,"143,217,182"],[/#A7BA8D/gi,"#8FD9B6"],[/20, ?40, ?70/g,"201,215,227"]]; }
@@ -1996,11 +2202,18 @@ function init() {
             if (Array.isArray(ds[k])) ds[k] = ds[k].map(f); else ds[k] = f(ds[k]); }); }); } }); })();
     // 4-dic-2026: ejes, rejilla y leyendas según modo día / noche (al crear cada gráfica y al cambiar de modo)
     function colModo(){ var dia = document.documentElement.getAttribute('data-modo') === 'dia';
-      return { t: dia ? '#55524C' : '#B4C0CC', g: dia ? 'rgba(30,30,30,0.07)' : 'rgba(255,255,255,0.08)' }; }
+      return { t: dia ? '#55524C' : 'rgba(218,218,218,0.74)', g: dia ? 'rgba(30,30,30,0.07)' : 'rgba(244,237,227,0.07)' }; }
     Chart.register({ id: 'modoEjes', beforeUpdate: function(ch){ var c = colModo(), o = ch.options || {};
       Object.values(o.scales || {}).forEach(function(ax){ if (ax.ticks) ax.ticks.color = c.t; if (ax.grid) ax.grid.color = c.g;
         if (ax.title) ax.title.color = c.t; });
       if (o.plugins && o.plugins.legend && o.plugins.legend.labels) o.plugins.legend.labels.color = c.t; } });
+    // 28-dic-2026: modo noche «ETH en movimiento»: las líneas sin relleno brillan con su propio color
+    Chart.register({ id: 'brilloNoche',
+      beforeDatasetDraw: function(ch, a){ if (document.documentElement.getAttribute('data-modo') !== 'noche') return;
+        var ds = ch.data.datasets[a.index] || {}, ty = ds.type || ch.config.type;
+        if (ty !== 'line' || (ds.fill && ds.fill !== false) || typeof ds.borderColor !== 'string') return;
+        ch.ctx.save(); ch.ctx.shadowColor = ds.borderColor; ch.ctx.shadowBlur = 12; ch.__brillo = true; },
+      afterDatasetDraw: function(ch){ if (ch.__brillo) { ch.ctx.restore(); ch.__brillo = false; } } });
     window.aplicarModoGraficas = function(){ var c = colModo(); Chart.defaults.color = c.t; Chart.defaults.borderColor = c.g;
       Object.values(Chart.instances || {}).forEach(function(ch){ try { ch.update('none'); } catch (e) {} }); };
     window.aplicarModoGraficas();
