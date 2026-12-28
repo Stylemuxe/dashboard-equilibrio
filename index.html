@@ -12,15 +12,15 @@
 <title>Dashboard Meta Ads | Equilibrio Total</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <!-- DATA_BUNDLE_START -->
-<script src="data_meta_2026-05.js?v=1798496610"></script>
-<script src="data_meta_2026-06.js?v=1798496610"></script>
-<script src="data_meta_2026-07.js?v=1798496610"></script>
-<script src="data_meta_2026-08.js?v=1798496610"></script>
-<script src="data_meta_2026-09.js?v=1798496610"></script>
-<script src="data_meta_2026-10.js?v=1798496610"></script>
-<script src="data_meta_2026-11.js?v=1798496610"></script>
-<script src="data_meta_2026-12.js?v=1798496610"></script>
-<script src="data_months.js?v=1798496610"></script>
+<script src="data_meta_2026-05.js?v=1798497484"></script>
+<script src="data_meta_2026-06.js?v=1798497484"></script>
+<script src="data_meta_2026-07.js?v=1798497484"></script>
+<script src="data_meta_2026-08.js?v=1798497484"></script>
+<script src="data_meta_2026-09.js?v=1798497484"></script>
+<script src="data_meta_2026-10.js?v=1798497484"></script>
+<script src="data_meta_2026-11.js?v=1798497484"></script>
+<script src="data_meta_2026-12.js?v=1798497484"></script>
+<script src="data_months.js?v=1798497484"></script>
 <script>
 (function(){
   var d=window.MESES_DISPONIBLES||[];
@@ -1399,6 +1399,15 @@ html[data-modo="noche"] .sum-row td{background:rgba(63,122,137,.18)!important;co
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arranque); else arranque();
 })();
 </script>
+<style id="sub-tabs-css">
+/* 28-dic-2026: barra de sub-pestañas de los grupos Anuncios, Proyecciones y Qué hacer */
+.sub-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;position:relative;z-index:2}
+.sub-tabs[hidden]{display:none}
+.sub-tabs .sub-btn{display:inline-flex;align-items:center;gap:7px;padding:8px 16px!important;font-size:13px!important;
+  font-weight:600!important;cursor:pointer;white-space:nowrap;border-bottom-width:1px;text-transform:none!important;letter-spacing:0!important}
+@media (max-width:760px){.sub-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px 14px;padding:2px 4px}
+  .sub-tabs::-webkit-scrollbar{display:none}}
+</style>
 </head>
 <body>
 
@@ -1484,18 +1493,12 @@ body:not(.unlocked) #login{display:flex}
     <button class="nav-item active" data-title="Resumen" onclick="switchTab('resumen',this)"><span class="nav-ico">📊</span><span>Resumen</span></button>
     <button class="nav-item" data-title="Sedes" onclick="switchTab('sedes',this)"><span class="nav-ico">🏥</span><span>Sedes</span></button>
     <button class="nav-item" data-title="Franquicias" onclick="switchTab('franquicias',this)"><span class="nav-ico">🏢</span><span>Franquicias</span></button>
-    <button class="nav-item" data-title="Ad Sets" onclick="switchTab('adsets',this)"><span class="nav-ico">🎯</span><span>Ad Sets</span></button>
-    <button class="nav-item" data-title="Top Anuncios" onclick="switchTab('anuncios',this)"><span class="nav-ico">📢</span><span>Top Anuncios</span></button>
-    <button class="nav-item" data-title="Proyecciones y escenarios" onclick="switchTab('proyecciones',this)"><span class="nav-ico">🔮</span><span>Proyecciones</span></button>
-    <button class="nav-item" data-title="Fatiga de Anuncios y Públicos" onclick="switchTab('fatiga',this)"><span class="nav-ico">🚦</span><span>Fatiga</span></button>
-    <button class="nav-item" data-title="Auditoría de Campañas" onclick="switchTab('auditoria',this)"><span class="nav-ico">🔍</span><span>Auditoría</span></button>
-    <button class="nav-item" data-title="Optimización — diagnóstico y acción por anuncio" onclick="switchTab('optimizacion',this)"><span class="nav-ico">🧭</span><span>Optimización</span></button>
-    <button class="nav-item" data-title="Plan de Acción" onclick="switchTab('plan',this)"><span class="nav-ico">📋</span><span>Plan de Acción</span></button>
-    <button class="nav-item" data-title="Tendencias" onclick="switchTab('tendencias',this)"><span class="nav-ico">🧭</span><span>Tendencias</span></button>
+    <!-- 28-dic-2026 (usuario: «Sí, junta pestañas»): de 17 pestañas a 9. Anuncios, Proyecciones y Qué hacer juntan
+         varias secciones; se eligen con la barra de sub-pestañas #subTabs. -->
     <button class="nav-item" data-title="Leads &amp; Gasto Diario" onclick="switchTab('diario',this)"><span class="nav-ico">📅</span><span>Leads &amp; Gasto</span></button>
-    <button class="nav-item" data-title="Optimizar" onclick="switchTab('optimizar',this)"><span class="nav-ico">📈</span><span>Optimizar</span></button>
-    <button class="nav-item" data-title="Recomendaciones" onclick="switchTab('recomendaciones',this)"><span class="nav-ico">💡</span><span>Recomendaciones</span></button>
-    <button class="nav-item" data-title="Proyector de Metas" onclick="switchTab('metajunio',this)"><span class="nav-ico">🎯</span><span>Proyector</span></button>
+    <button class="nav-item" data-title="Proyecciones" data-grupo="proyecciones" onclick="abrirGrupo('proyecciones',this)"><span class="nav-ico">🔮</span><span>Proyecciones</span></button>
+    <button class="nav-item" data-title="Anuncios" data-grupo="anuncios" onclick="abrirGrupo('anuncios',this)"><span class="nav-ico">📢</span><span>Anuncios</span></button>
+    <button class="nav-item" data-title="Qué hacer" data-grupo="quehacer" onclick="abrirGrupo('quehacer',this)"><span class="nav-ico">🧭</span><span>Qué hacer</span></button>
   </nav>
 
   <div class="nav-group-label">Otras cuentas</div>
@@ -1522,6 +1525,7 @@ body:not(.unlocked) #login{display:flex}
 <div id="ccStaleBanner"></div>
 
 <div class="content">
+<div id="subTabs" class="sub-tabs" hidden></div>
 
 <!-- RESUMEN -->
 <div id="tab-resumen" class="tab-panel active">
@@ -2281,6 +2285,31 @@ function renderAll() {
   setTimeout(animateKPIs, 100);
 }
 
+// 28-dic-2026 (usuario: «Sí, junta pestañas»): de 17 pestañas a 9. Las secciones no cambian;
+// las que se juntaron se eligen con la barra #subTabs. Se recuerda la última sección de cada grupo.
+// (Funciones y no var: init() corre antes que las asignaciones de más abajo.)
+function gruposTab(){ return {
+  anuncios:     { t: 'Anuncios', subs: [['adsets','Ad Sets','🎯'], ['anuncios','Top anuncios','📢'], ['fatiga','Fatiga','🚦']] },
+  proyecciones: { t: 'Proyecciones', subs: [['proyecciones','Proyecciones y escenarios','🔮'], ['metajunio','Proyector de metas','🎯']] },
+  quehacer:     { t: 'Qué hacer', subs: [['plan','Plan de acción','📋'], ['recomendaciones','Recomendaciones','💡'],
+                  ['optimizacion','Por anuncio','🧭'], ['optimizar','Optimizar','📈'], ['auditoria','Auditoría','🔍'], ['tendencias','Tendencias','📉']] }
+}; }
+function grupoDeTab(id){ var G = gruposTab();
+  for (var g in G) for (var i = 0; i < G[g].subs.length; i++) if (G[g].subs[i][0] === id) return { g: g, t: G[g].t, sub: G[g].subs[i], subs: G[g].subs };
+  return null; }
+function abrirGrupo(g, btn){ var G = gruposTab()[g], ult = null; try { ult = localStorage.getItem('eqdash_sub_' + g); } catch (e) {}
+  var ok = G.subs.some(function(s){ return s[0] === ult; }); switchTab(ok ? ult : G.subs[0][0], btn); }
+function abrirSub(id){ var b = document.querySelector('.nav-list .nav-item.active'); if (b) switchTab(id, b); }
+function pintarSubTabs(id){
+  var el = document.getElementById('subTabs'); if (!el) return;
+  var x = grupoDeTab(id); if (!x) { el.hidden = true; el.innerHTML = ''; return; }
+  try { localStorage.setItem('eqdash_sub_' + x.g, id); } catch (e) {}
+  el.setAttribute('aria-label', x.t); el.hidden = false;
+  el.innerHTML = x.subs.map(function(s){ return '<button type="button" class="tab-btn sub-btn' + (s[0] === id ? ' active' : '') +
+    '" aria-pressed="' + (s[0] === id) + '" onclick="abrirSub(\'' + s[0] + '\')"><span aria-hidden="true">' + s[2] + '</span>' + s[1] + '</button>'; }).join('');
+  var act = el.querySelector('.active'); if (act && el.scrollWidth > el.clientWidth) el.scrollLeft = act.offsetLeft - 8;  // celular: que se vea la elegida
+}
+
 function switchTab(id, btn) {
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
@@ -2288,6 +2317,8 @@ function switchTab(id, btn) {
   btn.classList.add('active');
   var elTitle = document.getElementById('topbarTitle');
   if (elTitle) elTitle.textContent = btn.dataset.title || btn.textContent.trim();
+  var grupoT = grupoDeTab(id); if (elTitle && grupoT) elTitle.textContent = grupoT.t + ' · ' + grupoT.sub[1];
+  pintarSubTabs(id);
   // setTimeout garantiza que el navegador ya hizo el reflow del tab recién visible
   // (el canvas tiene tamaño real) antes de crear/redibujar las gráficas. Sin esto,
   // las gráficas de tabs ocultos se crean con canvas 0×0 y las barras quedan en altura 0.
