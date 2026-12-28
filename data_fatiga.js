@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "28/12/2026 00:56",
+ "actualizado": "28/12/2026 01:07",
  "periodo": "2026-12-01 a 2026-12-28",
  "diagnostico": [
   {
@@ -55,7 +55,7 @@ window.FATIGA_DATA = {
    "adset": "HOMBRO",
    "veredicto": "RENOVAR PUBLICO",
    "freq": 2.05,
-   "gasto": 35862,
+   "gasto": 35863,
    "leads": 601,
    "cpl": 60,
    "pct_nuevos": 7,
@@ -163,7 +163,7 @@ window.FATIGA_DATA = {
    "adset": "Directo",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.98,
-   "gasto": 29580,
+   "gasto": 29581,
    "leads": 1000,
    "cpl": 30,
    "pct_nuevos": 28,
@@ -199,7 +199,7 @@ window.FATIGA_DATA = {
    "adset": "ESPALDA",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.91,
-   "gasto": 49407,
+   "gasto": 49411,
    "leads": 738,
    "cpl": 67,
    "pct_nuevos": 73,
@@ -223,7 +223,7 @@ window.FATIGA_DATA = {
    "adset": "CHALCO FEED DICIEMBRE",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.88,
-   "gasto": 24385,
+   "gasto": 24392,
    "leads": 258,
    "cpl": 95,
    "pct_nuevos": 242,
@@ -247,7 +247,7 @@ window.FATIGA_DATA = {
    "adset": "NEUROPATIA",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.77,
-   "gasto": 27358,
+   "gasto": 27361,
    "leads": 425,
    "cpl": 64,
    "pct_nuevos": 97,
@@ -307,7 +307,7 @@ window.FATIGA_DATA = {
    "adset": "Publicación: \"Vecinos de Tláhuac: el dolor de espalda, rodilla...\"",
    "veredicto": "CAMBIAR CREATIVO",
    "freq": 2.58,
-   "gasto": 50012,
+   "gasto": 50018,
    "leads": 683,
    "cpl": 73,
    "pct_nuevos": 28,
@@ -355,7 +355,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "VIGILAR",
    "freq": 2.47,
-   "gasto": 10422,
+   "gasto": 10423,
    "leads": 155,
    "cpl": 67,
    "pct_nuevos": 125,
@@ -463,7 +463,7 @@ window.FATIGA_DATA = {
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "veredicto": "VIGILAR",
    "freq": 2.28,
-   "gasto": 4975,
+   "gasto": 4978,
    "leads": 0,
    "cpl": null,
    "pct_nuevos": 110,
@@ -475,7 +475,7 @@ window.FATIGA_DATA = {
    "adset": "RODILLA",
    "veredicto": "VIGILAR",
    "freq": 2.24,
-   "gasto": 18233,
+   "gasto": 18236,
    "leads": 204,
    "cpl": 89,
    "pct_nuevos": 221,
@@ -499,7 +499,7 @@ window.FATIGA_DATA = {
    "adset": "XOCHIMILCO ZONA 25-65+",
    "veredicto": "VIGILAR",
    "freq": 2.22,
-   "gasto": 15581,
+   "gasto": 15582,
    "leads": 305,
    "cpl": 51,
    "pct_nuevos": 61,
@@ -525,8 +525,8 @@ window.FATIGA_DATA = {
    "ad": "GERO BAILE BALBUENA HORARIOS CORREGIDOS - 11 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.6,
-   "gasto": 4702,
-   "leads": 865,
+   "gasto": 4704,
+   "leads": 866,
    "cpl": 5
   },
   {
@@ -534,7 +534,7 @@ window.FATIGA_DATA = {
    "ad": "GERO RITMOS BALBUENA V1 RETRO $50 · BOT HORARIO 10A2 - 12 DIC",
    "adset": "BALBUENA · BAILE · BOT",
    "freq": 1.4,
-   "gasto": 651,
+   "gasto": 652,
    "leads": 140,
    "cpl": 5
   },
@@ -606,7 +606,7 @@ window.FATIGA_DATA = {
    "ad": "VID _ NEURO PADECIMIENTO _ OCT",
    "adset": "Neuropatia",
    "freq": 1.53,
-   "gasto": 4302,
+   "gasto": 4303,
    "leads": 187,
    "cpl": 23
   },
@@ -623,7 +623,7 @@ window.FATIGA_DATA = {
    "cuenta": "Cuautitlan",
    "ad": "VID_ RODILLA SINTOMAS _ OCT - 16 OCT",
    "adset": "Directo",
-   "freq": 1.79,
+   "freq": 1.78,
    "gasto": 700,
    "leads": 30,
    "cpl": 23
@@ -751,7 +751,7 @@ window.FATIGA_DATA = {
    "cuenta": "Gerontologia",
    "adset": "ThruPlay · Balbuena, Coacalco y Neza (manual)",
    "freq": 2.28,
-   "gasto": 4975
+   "gasto": 4978
   }
  ]
 };
