@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "01/01/2027 05:36",
+ "actualizado": "01/01/2027 06:19",
  "periodo": "2027-01-01 a 2027-01-01",
  "diagnostico": [],
  "exitosos": [],
