@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "01/01/2027 17:20",
+ "actualizado": "01/01/2027 17:36",
  "periodo": "2027-01-01 a 2027-01-01",
  "diagnostico": [],
  "exitosos": [
@@ -8,8 +8,8 @@ window.FATIGA_DATA = {
    "ad": "VID -  NEUROPATIA",
    "adset": "NEUROPATIA CHECK",
    "freq": 1.17,
-   "gasto": 520,
-   "leads": 19,
+   "gasto": 530,
+   "leads": 20,
    "cpl": 27
   },
   {
@@ -17,9 +17,9 @@ window.FATIGA_DATA = {
    "ad": "Publicación: \"¿Vives en la zona de Balbuena y el dolor ya forma...\"",
    "adset": "VIDEO BALBUENA",
    "freq": 1.09,
-   "gasto": 1562,
+   "gasto": 1583,
    "leads": 16,
-   "cpl": 98
+   "cpl": 99
   }
  ],
  "sin_leads": []
