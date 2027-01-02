@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "02/01/2027 03:37",
+ "actualizado": "02/01/2027 04:21",
  "periodo": "2027-01-01 a 2027-01-02",
  "diagnostico": [],
  "exitosos": [
@@ -7,17 +7,26 @@ window.FATIGA_DATA = {
    "cuenta": "Laura (sedes)",
    "ad": "VID -  NEUROPATIA",
    "adset": "NEUROPATIA CHECK",
-   "freq": 1.17,
-   "gasto": 691,
+   "freq": 1.16,
+   "gasto": 694,
    "leads": 28,
    "cpl": 25
   },
   {
    "cuenta": "Laura (sedes)",
+   "ad": "VIDEO TALÓN · CHALCO · 22 DIC",
+   "adset": "RODILLA",
+   "freq": 1.1,
+   "gasto": 502,
+   "leads": 19,
+   "cpl": 26
+  },
+  {
+   "cuenta": "Laura (sedes)",
    "ad": "VID  _ CERVICALGIA _ SEP",
    "adset": "ESPALDA",
-   "freq": 1.08,
-   "gasto": 739,
+   "freq": 1.09,
+   "gasto": 742,
    "leads": 15,
    "cpl": 49
   },
@@ -25,37 +34,19 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "AJUSCO FEED DICIEMBRE",
    "adset": "AJUSCO FEED DICIEMBRE",
-   "freq": 1.14,
-   "gasto": 1006,
-   "leads": 18,
-   "cpl": 56
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "VID _  CIATICA  _ SEP",
-   "adset": "ESPALDA",
-   "freq": 1.09,
-   "gasto": 1037,
-   "leads": 16,
-   "cpl": 65
-  },
-  {
-   "cuenta": "Laura (sedes)",
-   "ad": "VID - CERVICALGIA - OCT · 17 DIC",
-   "adset": "Espalda",
-   "freq": 1.08,
-   "gasto": 1256,
-   "leads": 19,
-   "cpl": 66
+   "freq": 1.13,
+   "gasto": 1013,
+   "leads": 20,
+   "cpl": 51
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "COACALCO FEED DICIEMBRE",
    "adset": "COACALCO FEED DICIEMBRE",
-   "freq": 1.12,
-   "gasto": 1060,
-   "leads": 15,
-   "cpl": 71
+   "freq": 1.13,
+   "gasto": 1074,
+   "leads": 17,
+   "cpl": 63
   }
  ],
  "sin_leads": []
