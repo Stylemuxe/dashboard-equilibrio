@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "02/01/2027 01:28",
+ "actualizado": "02/01/2027 01:38",
  "periodo": "2027-01-01 a 2027-01-02",
  "diagnostico": [],
  "exitosos": [
@@ -8,7 +8,7 @@ window.FATIGA_DATA = {
    "ad": "VID -  NEUROPATIA",
    "adset": "NEUROPATIA CHECK",
    "freq": 1.17,
-   "gasto": 677,
+   "gasto": 679,
    "leads": 28,
    "cpl": 24
   },
@@ -16,17 +16,17 @@ window.FATIGA_DATA = {
    "cuenta": "Promo/Compl.",
    "ad": "AJUSCO FEED DICIEMBRE",
    "adset": "AJUSCO FEED DICIEMBRE",
-   "freq": 1.15,
-   "gasto": 964,
+   "freq": 1.14,
+   "gasto": 969,
    "leads": 16,
-   "cpl": 60
+   "cpl": 61
   },
   {
    "cuenta": "Laura (sedes)",
    "ad": "VID _  CIATICA  _ SEP",
    "adset": "ESPALDA",
    "freq": 1.08,
-   "gasto": 1023,
+   "gasto": 1025,
    "leads": 16,
    "cpl": 64
   },
@@ -35,7 +35,7 @@ window.FATIGA_DATA = {
    "ad": "VID - CERVICALGIA - OCT · 17 DIC",
    "adset": "Espalda",
    "freq": 1.08,
-   "gasto": 1233,
+   "gasto": 1236,
    "leads": 19,
    "cpl": 65
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "COACALCO FEED DICIEMBRE",
    "adset": "COACALCO FEED DICIEMBRE",
    "freq": 1.12,
-   "gasto": 1034,
+   "gasto": 1038,
    "leads": 15,
    "cpl": 69
   }
