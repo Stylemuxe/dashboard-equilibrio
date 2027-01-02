@@ -1,5 +1,5 @@
 window.FATIGA_DATA = {
- "actualizado": "02/01/2027 04:21",
+ "actualizado": "02/01/2027 04:37",
  "periodo": "2027-01-01 a 2027-01-02",
  "diagnostico": [],
  "exitosos": [
@@ -17,7 +17,7 @@ window.FATIGA_DATA = {
    "ad": "VIDEO TALÓN · CHALCO · 22 DIC",
    "adset": "RODILLA",
    "freq": 1.1,
-   "gasto": 502,
+   "gasto": 503,
    "leads": 19,
    "cpl": 26
   },
@@ -26,16 +26,16 @@ window.FATIGA_DATA = {
    "ad": "VID  _ CERVICALGIA _ SEP",
    "adset": "ESPALDA",
    "freq": 1.09,
-   "gasto": 742,
+   "gasto": 743,
    "leads": 15,
-   "cpl": 49
+   "cpl": 50
   },
   {
    "cuenta": "Promo/Compl.",
    "ad": "AJUSCO FEED DICIEMBRE",
    "adset": "AJUSCO FEED DICIEMBRE",
-   "freq": 1.13,
-   "gasto": 1013,
+   "freq": 1.14,
+   "gasto": 1016,
    "leads": 20,
    "cpl": 51
   },
@@ -44,7 +44,7 @@ window.FATIGA_DATA = {
    "ad": "COACALCO FEED DICIEMBRE",
    "adset": "COACALCO FEED DICIEMBRE",
    "freq": 1.13,
-   "gasto": 1074,
+   "gasto": 1077,
    "leads": 17,
    "cpl": 63
   }
